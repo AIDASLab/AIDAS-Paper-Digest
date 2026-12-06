@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T04:43:46.158Z",
+  "generatedAt": "2026-12-06T03:55:40.380Z",
   "sourceStats": {
-    "seed": 22415,
+    "seed": 22416,
     "paperswithcode": 540,
     "arxiv": 175,
     "huggingface": 78,
     "alphaxiv": 21,
     "twitterSignals": 0,
-    "total": 22416
+    "total": 22419
   },
   "papers": [
     {
@@ -2302,6 +2302,32 @@
       ]
     },
     {
+      "id": "2612.06223",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 96,
+      "paper": "https://arxiv.org/abs/2612.06223",
+      "source": "https://www.alphaxiv.org/abs/2612.06223",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06223.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2610.02202",
       "title": "ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
       "authors": "Sohyeon Kim, Yoonho Lee, Bo Liu, Dayoon Ko, Rulin Shao, Seungone Kim, Graham Neubig, Pang Wei Koh, Aakanksha Chowdhery, Akari Asai, Omar Khattab, Yejin Choi, Gunhee Kim, Chelsea Finn",
@@ -3439,6 +3465,38 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.06207",
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "authors": "Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 95,
+      "paper": "https://arxiv.org/abs/2612.06207",
+      "source": "https://www.alphaxiv.org/abs/2612.06207",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06207.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "papers with code",
+        "No-Reference Image Quality Assessment",
+        "Novel View Synthesis"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
       ]
     },
     {
@@ -7894,32 +7952,6 @@
       "sources": [
         "alphaxiv",
         "huggingface"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.06223",
-      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 94,
-      "paper": "https://arxiv.org/abs/2612.06223",
-      "source": "https://www.alphaxiv.org/abs/2612.06223",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06223.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
       ],
       "category": "Language Modeling",
       "categories": [
@@ -13315,6 +13347,32 @@
       ]
     },
     {
+      "id": "2506.15190",
+      "title": "Learning Reusable Behavioral Motifs for Continuous Animal Behavior Modeling",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 92,
+      "paper": "https://arxiv.org/abs/2506.15190",
+      "source": "https://www.alphaxiv.org/abs/2506.15190",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2506.15190.jpg",
+      "firstSeenAt": "2026-12-06T03:55:40.380Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2610.22322",
       "title": "Learning Self-Orchestration in Decentralized Agent Swarms",
       "authors": "Guowei Xu, Zhenting Qi, Amani Kiruga, Himabindu Lakkaraju, Yilun Du",
@@ -15474,6 +15532,41 @@
       "categories": [
         "Language Modeling",
         "Frontier Training"
+      ]
+    },
+    {
+      "id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, Ryo Hachiuma, Byung-Kwan Lee, Siyi Chen, Valts Blukis, Chiao-An Yang, Sifei Liu, Stan Birchfield, Jan Kautz, Seungryong Kim, Yu-Chiang Frank Wang, Min-Hung Chen",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 91,
+      "paper": "https://arxiv.org/abs/2612.06322",
+      "source": "https://www.alphaxiv.org/abs/2612.06322",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06322.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+      "matchedBy": [
+        "papers with code",
+        "2D Point Tracking",
+        "6D Pose Estimation",
+        "Agents",
+        "Camera Pose Estimation",
+        "vision/multimodal",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Language Modeling"
       ]
     },
     {
@@ -18217,6 +18310,41 @@
       ]
     },
     {
+      "id": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "authors": "Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 90,
+      "paper": "https://arxiv.org/abs/2612.06252",
+      "source": "https://www.alphaxiv.org/abs/2612.06252",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06252.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "matchedBy": [
+        "papers with code",
+        "Robotics",
+        "ACT",
+        "Behavior Cloning",
+        "Diffusion Policy",
+        "robotics",
+        "data / retrieval"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
+        "Data / Retrieval",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2607.19190",
       "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
       "authors": "Guanxiong Chen, Qianjun Xia, Jiawei Peng, Heng Zhang, Bole Ma, Justin Qian, Ziyi Jiao, Bingyang Zhou, Luoxin Ye, Kaifeng Zhang, Kunyi Wang, Weijia Zeng, Yunuo Chen, Pengzhi Yang, Ziqiu Zeng, Huamin Wang, Chao Liu, Alan Yuille, Fan Shi, Changxi Zheng, Yunzhu Li, Chenfanfu Jiang, Peter Yichen Chen",
@@ -18496,7 +18624,7 @@
       "published": "2026-12-02",
       "score": 90,
       "paper": "https://arxiv.org/abs/2612.04257",
-      "source": "https://www.alphaxiv.org/abs/2612.04257",
+      "source": "https://paperswithcode.co/paper/2612.04257",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.04257.jpg",
@@ -20964,41 +21092,6 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.06322",
-      "title": "Agentic Geometric Perception",
-      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen, Ryo Hachiuma, Byung-Kwan Lee, Siyi Chen, Valts Blukis, Chiao-An Yang, Sifei Liu, Stan Birchfield, Jan Kautz, Seungryong Kim, Yu-Chiang Frank Wang, Min-Hung Chen",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 89,
-      "paper": "https://arxiv.org/abs/2612.06322",
-      "source": "https://www.alphaxiv.org/abs/2612.06322",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06322.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
-      "matchedBy": [
-        "papers with code",
-        "2D Point Tracking",
-        "6D Pose Estimation",
-        "Agents",
-        "Camera Pose Estimation",
-        "vision/multimodal",
-        "language modeling"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal",
         "Language Modeling"
       ]
     },
@@ -23581,41 +23674,6 @@
       ]
     },
     {
-      "id": "2612.06252",
-      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-      "authors": "Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 88,
-      "paper": "https://arxiv.org/abs/2612.06252",
-      "source": "https://www.alphaxiv.org/abs/2612.06252",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06252.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
-      "matchedBy": [
-        "papers with code",
-        "Robotics",
-        "ACT",
-        "Behavior Cloning",
-        "Diffusion Policy",
-        "robotics",
-        "data / retrieval"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Robotics",
-      "categories": [
-        "Robotics",
-        "Data / Retrieval",
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2406.07358",
       "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
       "authors": "Teun van der Weij, Felix Hofstätter, Oliver Jaffe, Samuel F. Brown, Francis Rhys Ward",
@@ -24385,6 +24443,38 @@
         "vision/multimodal"
       ],
       "sources": [
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.06280",
+      "title": "IPE: Inverse Physics Engine for Video",
+      "authors": "Nuo Chen, Bangya Liu, Jian Zhang, Guandao Yang, Wuyang Chen, Atlas Wang, Leonidas Guibas, Gordon Wetzstein, Zhiwen Fan",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 88,
+      "paper": "https://arxiv.org/abs/2612.06280",
+      "source": "https://www.alphaxiv.org/abs/2612.06280",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06280.jpg",
+      "firstSeenAt": "2026-12-05T04:18:23.008Z",
+      "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure the kinematic likelihood extracts physical properties exclusively from motion, we introduce counterfactual mid-training, which adapts a pretrained video generator on counterfactual groups of simulated clips sharing an identical initial frame while varying a single attribute. Because both the appearance prior and the kinematic likelihood predict their own variance, the resulting posterior naturally weights each cue by its precision and handles scenes both with and without physical interaction. IPE outperforms the strongest closed-source baseline GPT-6 Astra across most real-world video benchmarks.",
+      "matchedBy": [
+        "papers with code",
+        "Video Understanding",
+        "GPT-6 Astra",
+        "Mid-training",
+        "Qwen3-VL",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "paperswithcode",
+        "huggingface",
         "alphaxiv"
       ],
       "category": "Vision/Multimodal",
@@ -29288,38 +29378,6 @@
       ]
     },
     {
-      "id": "2612.06207",
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "authors": "Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 86,
-      "paper": "https://arxiv.org/abs/2612.06207",
-      "source": "https://www.alphaxiv.org/abs/2612.06207",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06207.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a reference view to a target view; what it lacks is precise camera control. We further analyze camera control fidelity across existing conditioning paradigms and introduce an architecture that accurately routes conditioning signals to their target frames. This design lets a single model handle both sparse-view and continuous-trajectory NVS, closing a longstanding divide between the two. Combining this architecture with carefully designed training and data recipes, our model, ViewNeXt, achieves the best perceptual quality across a wide range of benchmarks and more accurate camera control than geometry-conditioned methods. Remarkably, the entire training curriculum takes only 650 GPU hours, further substantiating our principle.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal",
-        "papers with code",
-        "No-Reference Image Quality Assessment",
-        "Novel View Synthesis"
-      ],
-      "sources": [
-        "arxiv",
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2611.21925",
       "title": "DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding",
       "authors": "Jameson Sandler, Shane Bergsma, Mostafa Elhoushi, Bin Claire Zhang, Gavia Gray, Joel Hestness, Nolan Dey, Ferdinando Fioretto",
@@ -30002,6 +30060,34 @@
       "categories": [
         "Language Modeling",
         "Frontier Training"
+      ]
+    },
+    {
+      "id": "2612.06319",
+      "title": "Learning to Learn Experiential Knowledge",
+      "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman, Akari Asai, Hannaneh Hajishirzi, Luke Zettlemoyer",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 86,
+      "paper": "https://arxiv.org/abs/2612.06319",
+      "source": "https://www.alphaxiv.org/abs/2612.06319",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06319.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -32852,6 +32938,35 @@
       ]
     },
     {
+      "id": "2612.06259",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "authors": "Kehlani Fay, Michael Tolley, Sha Yi, Xiaolong Wang",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 85,
+      "paper": "https://arxiv.org/abs/2612.06259",
+      "source": "https://www.alphaxiv.org/abs/2612.06259",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06259.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware. Real and simulation results are available on our project website.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2610.28559",
       "title": "Large Flow Language Models",
       "authors": "Arnav Chavan, Chanhuyk Lee, Udbhav Bamba, Jaehoon Yoo, Seunghoon Hong, Aditi Raghunathan, Jinwoo Kim",
@@ -34177,8 +34292,8 @@
       "org": "",
       "published": "2026-12-03",
       "score": 85,
-      "paper": "https://arxiv.org/abs/2612.05953",
-      "source": "https://www.alphaxiv.org/abs/2612.05953",
+      "paper": "https://arxiv.org/abs/2612.05953v1",
+      "source": "https://arxiv.org/abs/2612.05953v1",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.05953.jpg",
@@ -36612,6 +36727,32 @@
       ]
     },
     {
+      "id": "2612.06311",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 84,
+      "paper": "https://arxiv.org/abs/2612.06311",
+      "source": "https://www.alphaxiv.org/abs/2612.06311",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06311.jpg",
+      "firstSeenAt": "2026-12-05T04:18:23.008Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2609.20818",
       "title": "SplashSplat: Reconstructing Splashing Liquids from Real-World Multi-View Videos",
       "authors": "Peiyu Liu, Dingxi Zhang, Federico Tombari, Marc Pollefeys, Christina Tsalicoglou, Daniel Barath",
@@ -38526,6 +38667,37 @@
       ]
     },
     {
+      "id": "2612.06316",
+      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+      "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao, Xiwu Chen, Feiyang Tan, Hangning Zhou, Hao Zhao",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 83,
+      "paper": "https://arxiv.org/abs/2612.06316",
+      "source": "https://www.alphaxiv.org/abs/2612.06316",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06316.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
+      "matchedBy": [
+        "arxiv",
+        "serving",
+        "frontier training",
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Serving",
+      "categories": [
+        "Serving",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2610.40495",
       "title": "LucidLyra: Feed-Forward Generative 3D Scene Reconstruction and Joint Understanding via Multi-Task Distillation",
       "authors": "Oliver Hahn, Rodrigo Marcuzzi, Sangeetha Grama Srinivasan, Alessandro Burzio, Sherwin Bahmani, Jiahui Huang, Stefan Roth, Shengyu Huang, Qunjie Zhou, Laura Leal-Taixé",
@@ -39206,32 +39378,6 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.06311",
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 83,
-      "paper": "https://arxiv.org/abs/2612.06311",
-      "source": "https://www.alphaxiv.org/abs/2612.06311",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06311.jpg",
-      "firstSeenAt": "2026-12-05T04:18:23.008Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
       ]
     },
     {
@@ -41164,6 +41310,38 @@
         "Language Modeling",
         "Robotics",
         "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.06161",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "authors": "Jonathan Liu, Alex L. Zhang, Seth Karten",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 82,
+      "paper": "https://arxiv.org/abs/2612.06161",
+      "source": "https://www.alphaxiv.org/abs/2612.06161",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06161.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL$_{min}$ and 34.7% BAL$_{max}$, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL$_{min}$ and 30.9% BAL$_{max}$, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "papers with code",
+        "Continuous Control",
+        "Decision Making"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -44075,6 +44253,42 @@
       ]
     },
     {
+      "id": "2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "authors": "Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 81,
+      "paper": "https://arxiv.org/abs/2612.06090",
+      "source": "https://www.alphaxiv.org/abs/2612.06090",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06090.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning over completed steps, scene state, and immediate subtasks, while modeling future images and actions in both forward and inverse orders to internalize physical dynamics and goal-directed planning. Trained on roughly 18,000 hours of robot demonstrations and three million multimodal question-answer pairs, a single checkpoint executes completely new manipulation tasks zero-shot on its pre-training robots, ARX-ACONE and ARX-LIFT2, across mostly unseen objects and randomized placements without task-specific post-training, and uses visual history to recover from failed grasps. It also adapts via fine-tuning to dexterous embodiments and video demonstrations, and performs well on X2Real, RoboDojo, and WET-OP Bench. We open-source the pretrained model and code.",
+      "matchedBy": [
+        "papers with code",
+        "Classic Reinforcement Learning",
+        "Continuous Control",
+        "Instruction Following",
+        "Robotics",
+        "robotics",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
+        "Vision/Multimodal",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2607.21051",
       "title": "Sample-Efficient Learning from Agent Experience",
       "authors": "Chenhui Gou, Haoqin Tu, Yunhao Fang, Jianfei Cai, Hamid Rezatofighi",
@@ -45830,38 +46044,6 @@
       ]
     },
     {
-      "id": "2612.06280",
-      "title": "IPE: Inverse Physics Engine for Video",
-      "authors": "Nuo Chen, Bangya Liu, Jian Zhang, Guandao Yang, Wuyang Chen, Atlas Wang, Leonidas Guibas, Gordon Wetzstein, Zhiwen Fan",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 80,
-      "paper": "https://arxiv.org/abs/2612.06280",
-      "source": "https://www.alphaxiv.org/abs/2612.06280",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06280.jpg",
-      "firstSeenAt": "2026-12-05T04:18:23.008Z",
-      "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure the kinematic likelihood extracts physical properties exclusively from motion, we introduce counterfactual mid-training, which adapts a pretrained video generator on counterfactual groups of simulated clips sharing an identical initial frame while varying a single attribute. Because both the appearance prior and the kinematic likelihood predict their own variance, the resulting posterior naturally weights each cue by its precision and handles scenes both with and without physical interaction. IPE outperforms the strongest closed-source baseline GPT-6 Astra across most real-world video benchmarks.",
-      "matchedBy": [
-        "papers with code",
-        "Video Understanding",
-        "GPT-6 Astra",
-        "Mid-training",
-        "Qwen3-VL",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2610.18773",
       "title": "Jeva: System One Models from First Principles",
       "authors": "Qi Li, Xinchao Wang",
@@ -47043,6 +47225,38 @@
       "categories": [
         "Language Modeling",
         "Frontier Training"
+      ]
+    },
+    {
+      "id": "2612.06003",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "authors": "Adnen Abdessaied, Ravichandra Addanki, Axel Sauer, Dustin Podell, Robin Rombach",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 80,
+      "paper": "https://arxiv.org/abs/2612.06003",
+      "source": "https://www.alphaxiv.org/abs/2612.06003",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06003.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "hugging face daily",
+        "papers with code",
+        "Code Generation"
+      ],
+      "sources": [
+        "arxiv",
+        "huggingface",
+        "paperswithcode",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -60829,7 +61043,7 @@
     {
       "id": "2611.26358",
       "title": "Beam Model Technical Report",
-      "authors": "Reflection Team, Adam Abdulhamid, Osama Abuelsorour, Yasmin Alameddine, Carlo Alfano, Duarte Alves, Brandon Amos, Selvaraj Anandaraj, Arseni Anisimovich, George Antoniadis, Ioannis Antonoglou, Sheila Babayan, Neeraj Bahl, Märt Bakler, Vidhisha Balachandran, Cameron Banks, Thibaut Barroyer, Navroop Bath, Irwan Bello, Jeremy Berman, Fernanda Bernaldo, Mrityunjay Bhadauria, Sanyam Bhutani, Tolga Bolukbasi, Anudhyan Boral, Joseph Brennan, Ethan Brooks, Sam Buchanan, Anton Bulyenov, John Cai, Catherine Cang, Eason Chan, Elijah Chanakira, Nathan Chandrasekaran, Hao Chen, Hong-You Chen, Jeffrey Chen, Saurav Chhatrapati, Ting-Rui Chiang, Brian Tiger Chow, Aakanksha Chowdhery, Timothy Chung, Rob Claire, John D. Co-Reyes, Anthony Conte, Eduardo Coronado-Montoya, Julien Crozon, Drew Csillag, Joe Cummings, Jeff Da, Samira Daruki, Tim Dawson, Charlie Deck, Arash Delijani, Ousmane Dia, Randy Dodgen, Ryan Douglas, Omar El-Kishky, Ben Ellis, Gamaleldin Elsayed, Simon Fan, Patrick Fernandes, Gabriel Ferns, Nick Fram, Ankush Garg, Florent Gbelidji, Florent Gbelidji, Iaroslav Geraskin, Behrooz Ghorbani, Ivan Glushkov, Neil Gollapudi, Scott Goodfriend, Yoni Gozlan, Christopher Grimm, Suriya Gunasekar, Shruti Gupta, Joel Gustafson, Emre Guven, Jon Hackmann, Jeremy Hadidjojo, Jess Hamrick, Ethan Hellman, Joscha Hoche, Spurthi Amba Hombaiah, Uzair Honda, Zijian Hu, Dzmitry Huba, Nancy Hung, Vladimir Ivanov, Shomik Jain, Mojan Javaheripi, Kevin Martin Jose, Aymen Kallala, Amog Kamsetty, Min Hyung Kang, Steven Kapturowski, Ramtin Keramati, Samuel Kessler, Sabina Kim, Seonghyeon Kim, Ivan Komarov, Agni Kumar, Thanard Kurutach, Jessica Landon, James Larochelle, Michael Laskin, Jonathan Lee, Jonathan Leung, Chenyu Li, Haoran Li, Rongzhao Li, Michelle Light, Boyan Lin, Hai Lin, Xiayue Charles Lin, Michael Linden, Ollie Liu, Wei Liu, Zichang Liu, Brian Lui, Amr Mahdi, Raunak Manjani, Kobe Martin, Lucas Maystre, Francis McCann, Brendan McLaughlin, Isabel Mehta, Alishah Momin, Gerard Moreno-Torres Bertran, Adriana Murga, Swarnashree Mysore Sathyendra, Ashley Nagaki, Vishal Nandavanam, Swaroop Nath, Jake Nations, Angus Ng, Thien Nguyen, Elia Ovalle, Tyler Nichols, Anaelia Ovalle, James Pelly, Michelle Pieszko, Sashank Pisupati, Oleksandr Polozov, Piyush Prasad, Drew Proud, Salman Quazi, Asfandyar Qureshi, Marko Radmilac, Mohit Raghavendra, Vikash Rai, Ralph Recto, Anurag Reddy, Aksel Reedi, Abby Reider, David Renardy, Matthias Reso, Pierre Roux, David Rubinstein, Paul Ruh, Ildar Safarov, Himanshu Sahni, Adrian Samatan, Simon Sandrew, Adriel Saporta, Rohan Savargaonkar, Vlad Savinov, Nick Schank, Jonathon Schwartz, Tim Seah, Ahmad Sharif, Miriam Shlimovich, Hamid Shojanazeri, Yusuf Sindi, Teak Sittipunt, Kurt Smith, Nicolas Sonnerat, Joe Spisak, Raunak Srivastava, Richard Steigerwald, Adam Stein, Stu Stewart, Arnaud Stiegler, Jingtong Su, Alicia Sun, Zoey Sun, Jakub Sygnowski, Douglas Teixeira, Chetan Tekur, Zachary Tellman, Helen Thatcher, Romal Thoppilan, Anil Tolwani, Konstantin Topaloglou-Mundy, Dmitry Ulyumdzhiev, Meet Vadakkanchery, Christopher Vanderschuere, Balaji Varadarajan, Rohan Varma, Balaji Veeramani, Andreas Verdelis, Risto Vuorio, Tom Walshe, Allen Wang, Ewen Wang, Taiyi Wang, Zach Wentz, Peter Wiese, Travis Wilson, Jason Winters, Sam Wiseman, Arvin Wu, Jin Wu, Kai Wu, Kenneth Xu, Mira Yadav, Xianjun Yang, Yao-Yuan Yang, Xiaolan You, Renault Young, Christina Yu, Biao Zhang, Gavin Zhang, Mingrui Zhang, Shenao Zhang, Jiesi Zhao, Mengjun Zhao, Xingchen Zhao, Mike Zhou, Tong Zhou, Zhenpeng Zhou, Tina Zhu",
+      "authors": "Reflection Team, Adam Abdulhamid, Osama Abuelsorour, Yasmin Alameddine, Carlo Alfano, Duarte Alves, Brandon Amos, Selvaraj Anandaraj, Arseni Anisimovich, George Antoniadis, Ioannis Antonoglou, Sheila Babayan, Neeraj Bahl, Märt Bakler, Vidhisha Balachandran, Cameron Banks, Thibaut Barroyer, Navroop Bath, Irwan Bello, Jeremy Berman, Fernanda Bernaldo, Mrityunjay Bhadauria, Sanyam Bhutani, Tolga Bolukbasi, Anudhyan Boral, Joseph Brennan, Ethan Brooks, Sam Buchanan, Anton Bulyenov, John Cai, Catherine Cang, Eason Chan, Elijah Chanakira, Nathan Chandrasekaran, Hao Chen, Hong-You Chen, Jeffrey Chen, Saurav Chhatrapati, Ting-Rui Chiang, Brian Tiger Chow, Aakanksha Chowdhery, Timothy Chung, Rob Claire, John D. Co-Reyes, Anthony Conte, Eduardo Coronado-Montoya, Julien Crozon, Drew Csillag, Joe Cummings, Jeff Da, Samira Daruki, Tim Dawson, Charlie Deck, Arash Delijani, Ousmane Dia, Randy Dodgen, Ryan Douglas, Omar El-Kishky, Ben Ellis, Gamaleldin Elsayed, Simon Fan, Patrick Fernandes, Gabriel Ferns, Nick Fram, Ankush Garg, Florent Gbelidji, Florent Gbelidji, Iaroslav Geraskin, Behrooz Ghorbani, Ivan Glushkov, Neil Gollapudi, Scott Goodfriend, Yoni Gozlan, Christopher Grimm, Suriya Gunasekar, Shruti Gupta, Joel Gustafson, Emre Guven, Jon Hackmann, Jeremy Hadidjojo, Jess Hamrick, Ethan Hellman, Joscha Hoche, Spurthi Amba Hombaiah, Uzair Honda, Zijian Hu, Dzmitry Huba, Nancy Hung, Vladimir Ivanov, Shomik Jain, Mojan Javaheripi, Kevin Martin Jose, Aymen Kallala, Amog Kamsetty, Min Hyung Kang, Steven Kapturowski, Ramtin Keramati, Samuel Kessler, Sabina Kim, Seonghyeon Kim, Ivan Komarov, Agni Kumar, Thanard Kurutach, Jessica Landon, James Larochelle, Michael Laskin, Jonathan Lee, Jonathan Leung, Chenyu Li, Haoran Li, Rongzhao Li, Michelle Light, Boyan Lin, Hai Lin, Xiayue Charles Lin, Michael Linden, Ollie Liu, Wei Liu, Zichang Liu, Brian Lui, Amr Mahdi, Raunak Manjani, Kobe Martin, Lucas Maystre, Francis McCann, Brendan McLaughlin, Isabel Mehta, Alishah Momin, Gerard Moreno-Torres Bertran, Adriana Murga, Swarnashree Mysore Sathyendra, Ashley Nagaki, Vishal Nandavanam, Swaroop Nath, Jake Nations, Angus Ng, Thien Nguyen, Tyler Nichols, Elia Ovalle, Anaelia Ovalle, James Pelly, Michelle Pieszko, Sashank Pisupati, Oleksandr Polozov, Piyush Prasad, Drew Proud, Salman Quazi, Asfandyar Qureshi, Marko Radmilac, Mohit Raghavendra, Vikash Rai, Ralph Recto, Anurag Reddy, Aksel Reedi, Abby Reider, David Renardy, Matthias Reso, Pierre Roux, David Rubinstein, Paul Ruh, Ildar Safarov, Himanshu Sahni, Adrian Samatan, Simon Sandrew, Adriel Saporta, Rohan Savargaonkar, Vlad Savinov, Nick Schank, Jonathon Schwartz, Tim Seah, Ahmad Sharif, Miriam Shlimovich, Hamid Shojanazeri, Yusuf Sindi, Teak Sittipunt, Kurt Smith, Nicolas Sonnerat, Joe Spisak, Raunak Srivastava, Richard Steigerwald, Adam Stein, Stu Stewart, Arnaud Stiegler, Jingtong Su, Alicia Sun, Zoey Sun, Jakub Sygnowski, Douglas Teixeira, Chetan Tekur, Zachary Tellman, Helen Thatcher, Romal Thoppilan, Anil Tolwani, Konstantin Topaloglou-Mundy, Dmitry Ulyumdzhiev, Meet Vadakkanchery, Christopher Vanderschuere, Balaji Varadarajan, Rohan Varma, Balaji Veeramani, Andreas Verdelis, Risto Vuorio, Tom Walshe, Allen Wang, Ewen Wang, Taiyi Wang, Zach Wentz, Peter Wiese, Travis Wilson, Jason Winters, Sam Wiseman, Arvin Wu, Jin Wu, Kai Wu, Kenneth Xu, Mira Yadav, Xianjun Yang, Yao-Yuan Yang, Xiaolan You, Renault Young, Christina Yu, Biao Zhang, Gavin Zhang, Mingrui Zhang, Shenao Zhang, Jiesi Zhao, Mengjun Zhao, Xingchen Zhao, Mike Zhou, Tong Zhou, Zhenpeng Zhou, Tina Zhu",
       "org": "",
       "published": "2026-11-19",
       "score": 78,
@@ -123692,38 +123906,6 @@
       ]
     },
     {
-      "id": "2612.06161",
-      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-      "authors": "Jonathan Liu, Alex L. Zhang, Seth Karten",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.06161",
-      "source": "https://www.alphaxiv.org/abs/2612.06161",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06161.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL$_{min}$ and 34.7% BAL$_{max}$, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL$_{min}$ and 30.9% BAL$_{max}$, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "papers with code",
-        "Continuous Control",
-        "Decision Making"
-      ],
-      "sources": [
-        "arxiv",
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2608.08107",
       "title": "NeuPAT: Neuron-aware Plasticity Allocation Tuning for Language-Preserving MLLMs",
       "authors": "Jiayue Jin, Jingwei Zhang, Chen Wang, Jing Liu, Longteng Guo",
@@ -142679,7 +142861,8 @@
         "papers with code",
         "Reranker (cross-encoder)",
         "language modeling",
-        "hugging face daily"
+        "hugging face daily",
+        "BERTScore"
       ],
       "sources": [
         "paperswithcode",
@@ -147065,42 +147248,6 @@
       "category": "Vision/Multimodal",
       "categories": [
         "Vision/Multimodal"
-      ]
-    },
-    {
-      "id": "2612.06090",
-      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-      "authors": "Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.06090",
-      "source": "https://www.alphaxiv.org/abs/2612.06090",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06090.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency continuous control. Conditioned on historical frames, the backbone generates structured text reasoning over completed steps, scene state, and immediate subtasks, while modeling future images and actions in both forward and inverse orders to internalize physical dynamics and goal-directed planning. Trained on roughly 18,000 hours of robot demonstrations and three million multimodal question-answer pairs, a single checkpoint executes completely new manipulation tasks zero-shot on its pre-training robots, ARX-ACONE and ARX-LIFT2, across mostly unseen objects and randomized placements without task-specific post-training, and uses visual history to recover from failed grasps. It also adapts via fine-tuning to dexterous embodiments and video demonstrations, and performs well on X2Real, RoboDojo, and WET-OP Bench. We open-source the pretrained model and code.",
-      "matchedBy": [
-        "papers with code",
-        "Classic Reinforcement Learning",
-        "Continuous Control",
-        "Instruction Following",
-        "Robotics",
-        "robotics",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Robotics",
-      "categories": [
-        "Robotics",
-        "Vision/Multimodal",
-        "Language Modeling"
       ]
     },
     {
@@ -167112,37 +167259,6 @@
       ]
     },
     {
-      "id": "2612.06003",
-      "title": "Towards Training Your Language Flow Model from Scratch",
-      "authors": "Adnen Abdessaied, Ravichandra Addanki, Axel Sauer, Dustin Podell, Robin Rombach",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.06003",
-      "source": "https://huggingface.co/papers/2612.06003",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06003.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "hugging face daily",
-        "papers with code",
-        "Code Generation"
-      ],
-      "sources": [
-        "arxiv",
-        "huggingface",
-        "paperswithcode"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2611.23026",
       "title": "TPHC: Improving Hyper-Connections with Tensor-Parallel Grouped Updates",
       "authors": "Xinying Hu, You Wu, Haoyi Wu, Jianchao Tan, Kefeng Zhang, Yuchen Xie, Kewei Tu",
@@ -184617,8 +184733,8 @@
       "org": "",
       "published": "2026-12-03",
       "score": 76,
-      "paper": "https://arxiv.org/abs/2612.06315",
-      "source": "https://www.alphaxiv.org/abs/2612.06315",
+      "paper": "https://arxiv.org/abs/2612.06315v1",
+      "source": "https://arxiv.org/abs/2612.06315v1",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.06315.jpg",
@@ -184661,6 +184777,38 @@
       ],
       "category": "Robotics",
       "categories": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "2612.06105",
+      "title": "DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation",
+      "authors": "Jiarui Liu, Weiyu Li, Xiao Chen, Zihao Zhang, Jiazheng Liu, Ping Tan",
+      "org": "",
+      "published": "2026-12-03",
+      "score": 76,
+      "paper": "https://arxiv.org/abs/2612.06105",
+      "source": "https://www.alphaxiv.org/abs/2612.06105",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06105.jpg",
+      "firstSeenAt": "2026-12-04T11:42:28.853Z",
+      "summary": "Agentic coding has made 3D modeling increasingly interactive, yet existing modeling agents rely primarily on procedural scripts and struggle to represent intricate free-form geometry. We present \\method, a hybrid agentic 3D modeling framework that integrates native 3D generation as a first-class primitive alongside procedural modeling, linking high-level visual reasoning with geometry-aware manipulation through three components. First, a whole-to-part visual planner uses whole-object multi-view images as shared context to guide multi-view part completion. The resulting part images condition native 3D generation, promoting spatial and geometric consistency across independently generated 3D components. Second, agent-accessible geometric tools operate directly on generated meshes: contact-region alignment estimates rigid placement from rendered surface correspondences, while as-rigid-as-possible (ARAP) deformation resolves residual interpenetrations and surface mismatches. Third, an agentic orchestrator coordinates hybrid part selection, typed assembly relations, and rendered feedback, supported by dependency-aware execution and a four-step distilled native generator to curb per-part inference cost. Across a diverse benchmark, \\method outperforms both 3D-code agents and recent part-level generation models in geometric quality, aesthetics, and alignment with the input image.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "language modeling",
+        "robotics",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Language Modeling",
         "Robotics"
       ]
     },
@@ -187973,6 +188121,36 @@
       ]
     },
     {
+      "id": "2604.14362",
+      "title": "APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI",
+      "authors": "Pratyay Banerjee, Masud Moshtaghi, Shivashankar Subramanian, Amita Misra, Ankit Chadha",
+      "org": "",
+      "published": "2026-04-15",
+      "score": 67,
+      "paper": "https://arxiv.org/abs/2604.14362",
+      "source": "https://paperswithcode.co/paper/2604.14362",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2604.14362.jpg",
+      "firstSeenAt": "2026-07-11T00:08:11.762Z",
+      "summary": "APEX-MEM organizes conversations as temporally grounded events in an entity-centric property graph with append-only storage. A retrieval agent resolves evolving or conflicting facts at query time, reaching 88.88% on LOCOMO and 86.2% on LongMemEval.",
+      "matchedBy": [
+        "papers with code",
+        "Language Modeling",
+        "language modeling",
+        "data / retrieval",
+        "ReAct"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Data / Retrieval",
+      "categories": [
+        "Data / Retrieval",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2503.02394",
       "title": "BHViT: Binarized Hybrid Vision Transformer",
       "authors": "Tian Gao, Yu Zhang, Zhiyuan Zhang, Huajun Liu, Kaijie Yin, Chengzhong Xu, Hui Kong",
@@ -188771,36 +188949,6 @@
       "category": "Serving",
       "categories": [
         "Serving",
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2604.14362",
-      "title": "APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI",
-      "authors": "Pratyay Banerjee, Masud Moshtaghi, Shivashankar Subramanian, Amita Misra, Ankit Chadha",
-      "org": "",
-      "published": "2026-04-15",
-      "score": 66,
-      "paper": "https://arxiv.org/abs/2604.14362",
-      "source": "https://paperswithcode.co/paper/2604.14362",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2604.14362.jpg",
-      "firstSeenAt": "2026-07-11T00:08:11.762Z",
-      "summary": "APEX-MEM organizes conversations as temporally grounded events in an entity-centric property graph with append-only storage. A retrieval agent resolves evolving or conflicting facts at query time, reaching 88.88% on LOCOMO and 86.2% on LongMemEval.",
-      "matchedBy": [
-        "papers with code",
-        "Language Modeling",
-        "language modeling",
-        "data / retrieval",
-        "ReAct"
-      ],
-      "sources": [
-        "paperswithcode"
-      ],
-      "category": "Data / Retrieval",
-      "categories": [
-        "Data / Retrieval",
         "Language Modeling"
       ]
     },
@@ -247608,6 +247756,39 @@
       ]
     },
     {
+      "id": "pwc-134553",
+      "title": "FAR-1: a robotics-native omni-model",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-04",
+      "score": 60,
+      "paper": "https://far.amazon/blog/far-1-base/",
+      "source": "https://far.amazon/blog/far-1-base/",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-06T03:55:40.380Z",
+      "summary": "FAR-1 unifies text, images, depth, segmentation, and robot actions in an autoregressive any-to-any model. It surpasses specialist perception models and comparable-compute open VLMs, while supporting visual generation without degrading perception or understanding.",
+      "matchedBy": [
+        "papers with code",
+        "3D Reconstruction",
+        "Camera Pose Estimation",
+        "Depth estimation",
+        "Image segmentation",
+        "vision/multimodal",
+        "robotics"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Robotics",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2602.01104",
       "title": "Fast k-means Seeding Under The Manifold Hypothesis",
       "authors": "Poojan Chetan Shah, Shashwat Agrawal, Ragesh Jaiswal",
@@ -253422,6 +253603,68 @@
       "category": "Vision/Multimodal",
       "categories": [
         "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2611.34449",
+      "title": "HoloBrain-0.5 Technical Report",
+      "authors": "Xuewu Lin, Jiahao Wang, Jiawei LI, Mengdi Li, Zhengmao Sun, Yiwei Jin, Hongyu Xie, Zhengyang Feng, Kun Wu, Zihao Chen, Lianzhou Zhang, Lichao Huang, Zhizhong Su",
+      "org": "",
+      "published": "2026-11-25",
+      "score": 60,
+      "paper": "https://arxiv.org/abs/2611.34449",
+      "source": "https://paperswithcode.co/paper/2611.34449",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2611.34449.jpg",
+      "firstSeenAt": "2026-12-06T03:55:40.380Z",
+      "summary": "HoloBrain-0.5 shares a 3D kinematic representation across robot embodiments and trains continuous diffusion or discrete FSQ action policies on over 10,000 hours of data. The discrete policy reaches 56.77% mean simulation success, while post-trained continuous policies outperform π₀.₅ on seven- and eleven-task benchmarks.",
+      "matchedBy": [
+        "papers with code",
+        "ACT",
+        "ALOHA",
+        "Diffusion",
+        "Diffusion Policy",
+        "vision/multimodal",
+        "frontier training"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Frontier Training"
+      ]
+    },
+    {
+      "id": "2611.41643",
+      "title": "HoloMotion-2 Technical Report",
+      "authors": "Liu Liu, Xihan Ma, Lulu Cao, Xuyuan Miao, Bo Zhang, Zhengchen Wu, Min Du, Kaihui Wang, Yucheng Wang, Zhizhong Su",
+      "org": "",
+      "published": "2026-11-30",
+      "score": 60,
+      "paper": "https://arxiv.org/abs/2611.41643",
+      "source": "https://paperswithcode.co/paper/2611.41643",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2611.41643.jpg",
+      "firstSeenAt": "2026-12-01T11:45:35.676Z",
+      "summary": "HoloMotion-2 trains a routed mixture-of-experts flow policy on sparse commands, then improves physical execution with closed-loop RL through a differentiable world model. It raises tracking success by over 50% over imitation on major benchmarks and runs on a Unitree G1.",
+      "matchedBy": [
+        "arxiv",
+        "frontier training",
+        "vision/multimodal",
+        "papers with code",
+        "Behavior Cloning"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode"
+      ],
+      "category": "Frontier Training",
+      "categories": [
+        "Frontier Training"
       ]
     },
     {
@@ -382949,36 +383192,6 @@
       ]
     },
     {
-      "id": "2612.06105",
-      "title": "DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation",
-      "authors": "Jiarui Liu, Weiyu Li, Xiao Chen, Zihao Zhang, Jiazheng Liu, Ping Tan",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.06105v1",
-      "source": "https://arxiv.org/abs/2612.06105v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06105.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "Agentic coding has made 3D modeling increasingly interactive, yet existing modeling agents rely primarily on procedural scripts and struggle to represent intricate free-form geometry. We present \\method, a hybrid agentic 3D modeling framework that integrates native 3D generation as a first-class primitive alongside procedural modeling, linking high-level visual reasoning with geometry-aware manipulation through three components. First, a whole-to-part visual planner uses whole-object multi-view images as shared context to guide multi-view part completion. The resulting part images condition native 3D generation, promoting spatial and geometric consistency across independently generated 3D components. Second, agent-accessible geometric tools operate directly on generated meshes: contact-region alignment estimates rigid placement from rendered surface correspondences, while as-rigid-as-possible (ARAP) deformation resolves residual interpenetrations and surface mismatches. Third, an agentic orchestrator coordinates hybrid part selection, typed assembly relations, and rendered feedback, supported by dependency-aware execution and a four-step distilled native generator to curb per-part inference cost. Across a diverse benchmark, \\method outperforms both 3D-code agents and recent part-level generation models in geometric quality, aesthetics, and alignment with the input image.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal",
-        "language modeling",
-        "robotics"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal",
-        "Language Modeling",
-        "Robotics"
-      ]
-    },
-    {
       "id": "2611.04025",
       "title": "DUNEDepth: Bronchoscopic Depth and Pose Estimation via Hybrid Adaptation of a 3D-Vision Foundation Model",
       "authors": "Qi Chang, Austin Kao, Ange Lou, William E. Higgins",
@@ -435259,34 +435472,6 @@
       ]
     },
     {
-      "id": "2611.41643",
-      "title": "HoloMotion-2 Technical Report",
-      "authors": "Liu Liu, Xihan Ma, Lulu Cao, Xuyuan Miao, Bo Zhang, Zhengchen Wu, Min Du, Kaihui Wang, Yucheng Wang, Zhizhong Su",
-      "org": "",
-      "published": "2026-11-30",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2611.41643v1",
-      "source": "https://arxiv.org/abs/2611.41643v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2611.41643.jpg",
-      "firstSeenAt": "2026-12-01T11:45:35.676Z",
-      "summary": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable whole body motion is severely under constrained and multimodal. Toward this vision, we present HoloMotion2, a generative behavior foundation model trained in two stages. First, we train a sparse prior and latent routed Mixture of Experts (MoE) state action flow policy via behavior cloning and DAgger, distilling dense demonstrations to handle spatial and temporally sparse commands. Second, we perform physical post training via closed loop RL with a differentiable world model, eliminating sample likelihood estimation by back propagating multistep reward gradients directly through the learned dynamics and the flow solver. As a result, a single controller seamlessly executes both dense motion sequences and sparse task commands. Across major general motion tracking benchmarks, including HumanTracker and MotionChallenge, world model optimization improves tracking success by over 50% over supervised imitation and achieves state of the art performance over published baselines. Real-world deployments on Unitree G1 across diverse downstream tasks further demonstrate its physical robustness and generalization. Our code and model will be released soon.",
-      "matchedBy": [
-        "arxiv",
-        "frontier training",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Frontier Training",
-      "categories": [
-        "Frontier Training",
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2607.08398",
       "title": "HoloTetSphere: Unified TetSphere Mesh Reconstruction for Physical Simulations",
       "authors": "YaQiao Dai, Renjiao Yi, Zhirui Gao, Wei Chen, Kai Xu, Chenyang Zhu",
@@ -455882,32 +456067,6 @@
       ]
     },
     {
-      "id": "2612.06259",
-      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
-      "authors": "Kehlani Fay, Michael Tolley, Sha Yi, Xiaolong Wang",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.06259v1",
-      "source": "https://arxiv.org/abs/2612.06259v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06259.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware. Real and simulation results are available on our project website.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2606.31363",
       "title": "Language-Assisted Super-Resolution from Real-World Low-Resolution Patches",
       "authors": "Joonkyu Park, Kyoung Mu Lee",
@@ -462035,32 +462194,6 @@
       "thumbnail": "./thumbs/2611.24876.jpg",
       "firstSeenAt": "2026-11-19T04:09:26.492Z",
       "summary": "Large-scale, multi-agent self-play trains robust driving policies effectively in simulation, but controlling these models to generate specific, safety-critical edge cases remains a key challenge. Existing goal-conditioned self-play frameworks rely primarily on static map-location goals and fail to reliably produce complex agent interactions such as aggressive tailgating or adversarial cut-offs. These agent interactions are necessary for rigorous autonomous vehicle (AV) testing. To address this, we present an extended multi-agent self-play framework that introduces agent-relative dynamic goals. By conditioning policies on this extended goal representation, our framework enables targeted, controllable scenario synthesis. We demonstrate that our approach successfully generates interactive driving behaviors that static-goal baselines cannot simulate, providing a flexible tool for long-tail scenario generation in AV testing.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.06319",
-      "title": "Learning to Learn Experiential Knowledge",
-      "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman, Akari Asai, Hannaneh Hajishirzi, Luke Zettlemoyer",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.06319v1",
-      "source": "https://arxiv.org/abs/2612.06319v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06319.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
       "matchedBy": [
         "arxiv",
         "language modeling"
@@ -470531,34 +470664,6 @@
       "categories": [
         "Language Modeling",
         "Serving"
-      ]
-    },
-    {
-      "id": "2612.06316",
-      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-      "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao, Xiwu Chen, Feiyang Tan, Hangning Zhou, Hao Zhao",
-      "org": "",
-      "published": "2026-12-03",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.06316v1",
-      "source": "https://arxiv.org/abs/2612.06316v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.06316.jpg",
-      "firstSeenAt": "2026-12-04T11:42:28.853Z",
-      "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
-      "matchedBy": [
-        "arxiv",
-        "serving",
-        "frontier training"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Serving",
-      "categories": [
-        "Serving",
-        "Frontier Training"
       ]
     },
     {
