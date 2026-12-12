@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:19:09.832Z",
+  "generatedAt": "2026-12-12T12:29:04.943Z",
   "sourceStats": {
     "seed": 23384,
     "paperswithcode": 540,
@@ -8573,7 +8573,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -14056,7 +14056,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2611.04943.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -30950,7 +30950,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.16256.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -41281,7 +41281,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.17313.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -51234,7 +51234,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -69926,7 +69926,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2611.38678.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.",
       "matchedBy": [
         "hugging face daily",
@@ -86929,7 +86929,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.08451.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite boundaries according to predicted decision loss and serving cost, and consolidates memory updates through shared suffix reconstruction. Across AndroTMem-Bench and MMLongBench-Doc, our fixed-batch memory controller matches or improves upon performance using the full history while reducing execution time by 61-87%, with additional savings in resident KV usage and uncached computation. Joint planning further reduces historical memory tokens by 50.2% and uncached computation by 57.1% relative to fixed-batch control, with comparable GUI completion. Our results establish that jointly optimizing memory fidelity and cache-aware execution is an effective approach to reducing the cost of long-horizon multimodal agents while preserving task performance.",
       "matchedBy": [
         "papers with code",
@@ -105119,7 +105119,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.15931.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-billion-parameter class.",
       "matchedBy": [
         "papers with code",
@@ -132708,7 +132708,7 @@
       "code": "",
       "project": "https://omnidimm",
       "thumbnail": "./thumbs/2612.09231.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
       "matchedBy": [
         "papers with code",
@@ -142250,7 +142250,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.14114.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks solvable by the current Solver are admitted into a dynamically refreshed reference bank. RGSP combines reference negative log-likelihood (NLL) with gradient projection to constrain learning updates that conflict with retained references. We evaluate RGSP on API-Bank, ZebraLogic, MATH, and DeepMath using Qwen and Gemma models. Results show improvements over Skill Self-Play across the evaluated domains. RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL. These findings highlight the importance of accounting for principle adherence alongside capability acquisition in recursive self-improvement.",
       "matchedBy": [
         "papers with code",
@@ -195674,7 +195674,7 @@
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.16782.jpg",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -248240,7 +248240,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Bilge makes Turkish language models available for deployment and customization on local infrastructure. TÜBİTAK positions them as a foundation for companies, public institutions, and developers to build applications and services.",
       "matchedBy": [
         "papers with code",
@@ -262167,7 +262167,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "GEN-1.6 matches or surpasses GEN-1.5 using 1.4% of the compute in one day instead of eight months. It cuts error on unseen physical tasks by 15%, triples multimodal memory, and reaches 99% on long-context recall.",
       "matchedBy": [
         "papers with code",
@@ -266053,7 +266053,7 @@
       "code": "",
       "project": "https://ideogram",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Ideogram 4.6 dev supports iterative image editing from prompts and one or more reference images, preserving unrequested content as edits accumulate. The same model also generates images from text when no reference is provided.",
       "matchedBy": [
         "papers with code",
@@ -267058,7 +267058,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Instructed-Retriever-2 writes queries and reranks results across enterprise data, returning evidence for the main agent. It beats the tested frontier models in retrieval accuracy, with Wide & Deep search reaching the highest retrieval score at up to 2× their speed.",
       "matchedBy": [
         "papers with code",
@@ -267385,7 +267385,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Antinuous Monitor pairs a model with an MCP harness to steer agents back toward alignment during long coding sessions. On MisalignmentBench with Opus 5.5 in Claude Code, it reduced session collapses from 25% to 0% and raised final scores by 8.6 percentage points.",
       "matchedBy": [
         "papers with code",
@@ -267839,7 +267839,7 @@
       "code": "",
       "project": "",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "GPT-6.3 Astra is presented as a flagship model for coding, visual design, and professional work. The abstract gives no benchmarks or technical details, so its claims of faster, smarter performance remain unquantified.",
       "matchedBy": [
         "papers with code",
@@ -270092,7 +270092,7 @@
       "code": "",
       "project": "https://platform",
       "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:19:09.832Z",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "Latent-X3 designs antibodies from sequence alone for difficult targets and formats, including GPCR agonists, ion-channel inhibitors, and KRAS G12V peptide–MHC binders. Designed binders enabled picomolar, mutation-selective T-cell killing, and all 40 tested bispecifics engaged both targets without optimization.",
       "matchedBy": [
         "papers with code",
