@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T12:29:04.943Z",
+  "generatedAt": "2026-12-13T09:59:57.564Z",
   "sourceStats": {
-    "seed": 23384,
+    "seed": 23402,
     "paperswithcode": 540,
     "arxiv": 175,
     "huggingface": 50,
     "alphaxiv": 21,
     "twitterSignals": 0,
-    "total": 23402
+    "total": 23407
   },
   "papers": [
     {
@@ -1733,6 +1733,38 @@
       ],
       "category": "Language Modeling",
       "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.17333",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "authors": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang, Yichuan Wang, Zhifei Li, Andy Su, Dinghuai Zhang, Pengcheng Yin, Yi Zhang, Yining Yang, Chao Zhou, Chen Liang, JX Lin, Joseph E. Gonzalez, Matei Zaharia, Tri Dao, Naila Murray, Luke Zettlemoyer, Tianhe Yu, Zhiqing Sun, Madian Khabsa, Siqi Zuo, Rui Hou",
+      "org": "",
+      "published": "2026-12-10",
+      "score": 96,
+      "paper": "https://arxiv.org/abs/2612.17333",
+      "source": "https://www.alphaxiv.org/abs/2612.17333",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.17333.jpg",
+      "firstSeenAt": "2026-12-11T12:01:38.467Z",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+      "matchedBy": [
+        "arxiv",
+        "frontier training",
+        "language modeling",
+        "alphaxiv hot",
+        "papers with code"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv",
+        "paperswithcode"
+      ],
+      "category": "Frontier Training",
+      "categories": [
+        "Frontier Training",
         "Language Modeling"
       ]
     },
@@ -4427,36 +4459,6 @@
       ]
     },
     {
-      "id": "2612.17333",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "authors": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang, Yichuan Wang, Zhifei Li, Andy Su, Dinghuai Zhang, Pengcheng Yin, Yi Zhang, Yining Yang, Chao Zhou, Chen Liang, JX Lin, Joseph E. Gonzalez, Matei Zaharia, Tri Dao, Naila Murray, Luke Zettlemoyer, Tianhe Yu, Zhiqing Sun, Madian Khabsa, Siqi Zuo, Rui Hou",
-      "org": "",
-      "published": "2026-12-10",
-      "score": 95,
-      "paper": "https://arxiv.org/abs/2612.17333",
-      "source": "https://www.alphaxiv.org/abs/2612.17333",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.17333.jpg",
-      "firstSeenAt": "2026-12-11T12:01:38.467Z",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
-      "matchedBy": [
-        "arxiv",
-        "frontier training",
-        "language modeling",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Frontier Training",
-      "categories": [
-        "Frontier Training",
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2606.13392",
       "title": "MiniMax Sparse Attention",
       "authors": "Xunhao Lai, Weiqi Xu, Yufeng Yang, Qiaorui Chen, Yang Xu, Lunbin Zeng, Xiaolong Li, Haohai Sun, Haichao Zhu, Vito Zhang, Pengyu Zhao",
@@ -5331,6 +5333,32 @@
       "project": "",
       "thumbnail": "./thumbs/2611.21250.jpg",
       "firstSeenAt": "2026-11-18T04:15:32.220Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.supersonic-fracture-interatomic-potential",
+      "title": "Supersonic Fracture Proved From the Interatomic Potential",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 95,
+      "paper": "https://www.alphaxiv.org/abs/2612.supersonic-fracture-interatomic-potential",
+      "source": "https://www.alphaxiv.org/abs/2612.supersonic-fracture-interatomic-potential",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -8562,32 +8590,6 @@
       ]
     },
     {
-      "id": "2612.supersonic-fracture-interatomic-potential",
-      "title": "Supersonic Fracture Proved From the Interatomic Potential",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 94,
-      "paper": "https://www.alphaxiv.org/abs/2612.supersonic-fracture-interatomic-potential",
-      "source": "https://www.alphaxiv.org/abs/2612.supersonic-fracture-interatomic-potential",
-      "code": "",
-      "project": "",
-      "thumbnail": "",
-      "firstSeenAt": "2026-12-12T12:29:04.943Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2608.09802",
       "title": "SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring",
       "authors": "Yuling Shi, Jinghan Xu, Kelin Fu, Wenhao Zeng, Shilin He, Lei Zhang, Yue Liu, Zelin Zhao, Terry Yue Zhuo, Jialun Cao, Siyu Ye, Tianyu Liu, Kai Cai, Shing-Chi Cheung, Xiaodong Gu",
@@ -8869,7 +8871,7 @@
       "published": "2026-12-08",
       "score": 94,
       "paper": "https://arxiv.org/abs/2612.13552",
-      "source": "https://www.alphaxiv.org/abs/2612.13552",
+      "source": "https://paperswithcode.co/paper/2612.13552",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.13552.jpg",
@@ -14934,6 +14936,32 @@
       ]
     },
     {
+      "id": "2605.13403",
+      "title": "RotVLA: Rotational Latent Action for Vision-Language-Action Model",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 92,
+      "paper": "https://arxiv.org/abs/2605.13403",
+      "source": "https://www.alphaxiv.org/abs/2605.13403",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2605.13403.jpg",
+      "firstSeenAt": "2026-12-13T09:59:57.564Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "robotics"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics"
+      ]
+    },
+    {
       "id": "2609.15364",
       "title": "RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments",
       "authors": "Sibo Zhu, Shicheng Fan, Xinyue Wang, Wenyi Wu, Kun Zhou, Biwei Huang",
@@ -19098,6 +19126,41 @@
       "categories": [
         "Robotics",
         "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool",
+      "org": "",
+      "published": "2026-12-10",
+      "score": 90,
+      "paper": "https://arxiv.org/abs/2612.17181",
+      "source": "https://www.alphaxiv.org/abs/2612.17181",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.17181.jpg",
+      "firstSeenAt": "2026-12-11T12:01:38.467Z",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "matchedBy": [
+        "papers with code",
+        "3D generation",
+        "3D Reconstruction",
+        "Code Generation",
+        "Coding Agents",
+        "robotics",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
+        "Vision/Multimodal",
+        "Frontier Training"
       ]
     },
     {
@@ -26338,6 +26401,39 @@
       ]
     },
     {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou",
+      "org": "",
+      "published": "2026-12-10",
+      "score": 88,
+      "paper": "https://arxiv.org/abs/2612.17172",
+      "source": "https://www.alphaxiv.org/abs/2612.17172",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.17172.jpg",
+      "firstSeenAt": "2026-12-11T12:01:38.467Z",
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Reinforcement Learning",
+        "Robotics",
+        "World Models",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2606.17846",
       "title": "Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models",
       "authors": "Haoqi Yuan, Zhixuan Liang, Anzhe Chen, Ye Wang, Haoyang Li, Pei Lin, Yiyang Huang, Zixing Lei, Tong Zhang, Jiazhao Zhang, Jie Zhang, Jingyang Fan, Gengze Zhou, Qihang Peng, Chenxu Lv, Xiaoyue Chen, An Yang, Fei Huang, Junyang Lin, Dayiheng Liu, Jingren Zhou, Chenfei Wu, Xiong-Hui Chen",
@@ -28168,6 +28264,32 @@
       ]
     },
     {
+      "id": "2612.16782",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 87,
+      "paper": "https://arxiv.org/abs/2612.16782",
+      "source": "https://www.alphaxiv.org/abs/2612.16782",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.16782.jpg",
+      "firstSeenAt": "2026-12-12T12:29:04.943Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2609.23951",
       "title": "HaikuS2S: A Cascaded System For Responding In Verse",
       "authors": "",
@@ -29017,39 +29139,6 @@
         "language modeling"
       ],
       "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou",
-      "org": "",
-      "published": "2026-12-10",
-      "score": 87,
-      "paper": "https://arxiv.org/abs/2612.17172",
-      "source": "https://www.alphaxiv.org/abs/2612.17172",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.17172.jpg",
-      "firstSeenAt": "2026-12-11T12:01:38.467Z",
-      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
-      "matchedBy": [
-        "papers with code",
-        "Agents",
-        "Reinforcement Learning",
-        "Robotics",
-        "World Models",
-        "language modeling"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
         "alphaxiv"
       ],
       "category": "Language Modeling",
@@ -34879,6 +34968,32 @@
       ]
     },
     {
+      "id": "2612.16566",
+      "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 85,
+      "paper": "https://arxiv.org/abs/2612.16566",
+      "source": "https://www.alphaxiv.org/abs/2612.16566",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.16566.jpg",
+      "firstSeenAt": "2026-12-13T09:59:57.564Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2609.19142",
       "title": "PointZero: 3D Point Track Completion for Learning Transferable 3D Dynamics",
       "authors": "",
@@ -38596,27 +38711,32 @@
     {
       "id": "2612.10741",
       "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
-      "authors": "",
+      "authors": "Liang Heng, Boqian Li, Weiduo Yuan, Hongyi Jing, Songlin Wei, Jionghao Wang, Xiawei Liu, Muchen Xu, Haoyi Lin, Henghui Bao, Haonan Chang, Di Huang, Yue Wang",
       "org": "",
-      "published": "",
+      "published": "2026-12-07",
       "score": 84,
       "paper": "https://arxiv.org/abs/2612.10741",
-      "source": "https://www.alphaxiv.org/abs/2612.10741",
+      "source": "https://paperswithcode.co/paper/2612.10741",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.10741.jpg",
       "firstSeenAt": "2026-12-08T08:11:03.838Z",
-      "summary": "",
+      "summary": "WE-Dream transfers egocentric video to humanoid control through latent-action pretraining and routed attention for action-only inference. On nine real-robot tasks, it beats the strongest baseline by 42.2, 51.7, and 65.0 percentage points across ID, L1, and L2; inference runs at ~260 ms on one RTX 5090.",
       "matchedBy": [
         "alphaxiv hot",
-        "language modeling"
+        "language modeling",
+        "papers with code",
+        "Continuous Control",
+        "Egocentric Vision",
+        "vision/multimodal"
       ],
       "sources": [
-        "alphaxiv"
+        "alphaxiv",
+        "paperswithcode"
       ],
-      "category": "Language Modeling",
+      "category": "Vision/Multimodal",
       "categories": [
-        "Language Modeling"
+        "Vision/Multimodal"
       ]
     },
     {
@@ -41741,41 +41861,6 @@
       "categories": [
         "Serving",
         "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.17181",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, Luc Van Gool",
-      "org": "",
-      "published": "2026-12-10",
-      "score": 82,
-      "paper": "https://arxiv.org/abs/2612.17181",
-      "source": "https://www.alphaxiv.org/abs/2612.17181",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.17181.jpg",
-      "firstSeenAt": "2026-12-11T12:01:38.467Z",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
-      "matchedBy": [
-        "papers with code",
-        "3D generation",
-        "3D Reconstruction",
-        "Code Generation",
-        "Coding Agents",
-        "robotics",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Robotics",
-      "categories": [
-        "Robotics",
-        "Vision/Multimodal",
-        "Frontier Training"
       ]
     },
     {
@@ -47144,6 +47229,32 @@
       ]
     },
     {
+      "id": "2612.16981",
+      "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 80,
+      "paper": "https://arxiv.org/abs/2612.16981",
+      "source": "https://www.alphaxiv.org/abs/2612.16981",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.16981.jpg",
+      "firstSeenAt": "2026-12-13T09:59:57.564Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2608.28476",
       "title": "ContextPilot: Teaching Agents for Proactive Context Management via Fine-grained RL",
       "authors": "Zhuoshi Pan, Qizhi Pei, Junru Lu, Honglin Lin, H. Vicky Zhao, Di Yin, Xing Sun",
@@ -49765,6 +49876,41 @@
         "Vision/Multimodal",
         "Language Modeling",
         "Frontier Training"
+      ]
+    },
+    {
+      "id": "2612.17232",
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+      "authors": "Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan",
+      "org": "",
+      "published": "2026-12-10",
+      "score": 79,
+      "paper": "https://arxiv.org/abs/2612.17232",
+      "source": "https://www.alphaxiv.org/abs/2612.17232",
+      "code": "https://github.com/ahmedheakl/EfficientStream",
+      "project": "",
+      "thumbnail": "./thumbs/2612.17232.jpg",
+      "firstSeenAt": "2026-12-11T12:01:38.467Z",
+      "summary": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to avoid redundant work, which a video assistant pays for at every chunk. We present EfficientStream, a streaming video LLM that does not rebuild its context at every step, stores each chunk once, and is trained to answer once per event. It caches the context and, in hybrid models, evicts old chunks only from the attention layers. Evicted keys and values go to disk, and a question about the past places them back without re-encoding any frame. We trace early and redundant answers to training streams that end at the answer and do not show the model its mistakes. Timing correction extends these streams past the answer and trains on the model's rollouts, relabeling only its wrong answers, which raises OVO-Timing F1 by 7.8%. By avoiding redundant work, EfficientStream sets a new accuracy-latency frontier among streaming video LLMs. On a GPU, caching makes EfficientStream-0.8B 2.6x faster than rebuilding its context, at comparable accuracy. On an iPhone 17 Pro, EfficientStream-0.8B streams live video for an hour on 8% of the battery, with a time to first token of 0.12 s. Code and models will be released. Code: https://github.com/ahmedheakl/EfficientStream",
+      "matchedBy": [
+        "papers with code",
+        "Streaming Video Understanding",
+        "Video Understanding",
+        "Gated DeltaNet",
+        "Large language model (LLM)",
+        "language modeling",
+        "frontier training"
+      ],
+      "sources": [
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Frontier Training",
+        "Vision/Multimodal"
       ]
     },
     {
@@ -63521,7 +63667,7 @@
     {
       "id": "2611.26358",
       "title": "Beam Model Technical Report",
-      "authors": "Reflection Team, Adam Abdulhamid, Osama Abuelsorour, Yasmin Alameddine, Carlo Alfano, Duarte Alves, Brandon Amos, Selvaraj Anandaraj, Arseni Anisimovich, George Antoniadis, Ioannis Antonoglou, Sheila Babayan, Neeraj Bahl, Märt Bakler, Vidhisha Balachandran, Cameron Banks, Thibaut Barroyer, Navroop Bath, Irwan Bello, Jeremy Berman, Fernanda Bernaldo, Mrityunjay Bhadauria, Sanyam Bhutani, Tolga Bolukbasi, Anudhyan Boral, Joseph Brennan, Ethan Brooks, Sam Buchanan, Anton Bulyenov, John Cai, Catherine Cang, Eason Chan, Elijah Chanakira, Nathan Chandrasekaran, Hao Chen, Hong-You Chen, Jeffrey Chen, Saurav Chhatrapati, Ting-Rui Chiang, Brian Tiger Chow, Aakanksha Chowdhery, Timothy Chung, Rob Claire, John D. Co-Reyes, Anthony Conte, Eduardo Coronado-Montoya, Julien Crozon, Drew Csillag, Joe Cummings, Jeff Da, Samira Daruki, Tim Dawson, Charlie Deck, Arash Delijani, Ousmane Dia, Randy Dodgen, Ryan Douglas, Omar El-Kishky, Ben Ellis, Gamaleldin Elsayed, Simon Fan, Patrick Fernandes, Gabriel Ferns, Nick Fram, Florent Gbelidji, Ankush Garg, Florent Gbelidji, Iaroslav Geraskin, Behrooz Ghorbani, Ivan Glushkov, Neil Gollapudi, Scott Goodfriend, Yoni Gozlan, Christopher Grimm, Suriya Gunasekar, Shruti Gupta, Joel Gustafson, Emre Guven, Jon Hackmann, Jeremy Hadidjojo, Jess Hamrick, Ethan Hellman, Joscha Hoche, Spurthi Amba Hombaiah, Uzair Honda, Zijian Hu, Dzmitry Huba, Nancy Hung, Vladimir Ivanov, Shomik Jain, Mojan Javaheripi, Kevin Martin Jose, Aymen Kallala, Amog Kamsetty, Min Hyung Kang, Steven Kapturowski, Ramtin Keramati, Samuel Kessler, Sabina Kim, Seonghyeon Kim, Ivan Komarov, Agni Kumar, Thanard Kurutach, Jessica Landon, James Larochelle, Michael Laskin, Jonathan Lee, Jonathan Leung, Chenyu Li, Haoran Li, Rongzhao Li, Michelle Light, Boyan Lin, Hai Lin, Xiayue Charles Lin, Michael Linden, Ollie Liu, Wei Liu, Zichang Liu, Brian Lui, Amr Mahdi, Raunak Manjani, Kobe Martin, Lucas Maystre, Francis McCann, Brendan McLaughlin, Isabel Mehta, Alishah Momin, Gerard Moreno-Torres Bertran, Adriana Murga, Swarnashree Mysore Sathyendra, Ashley Nagaki, Vishal Nandavanam, Swaroop Nath, Jake Nations, Angus Ng, Thien Nguyen, Tyler Nichols, Elia Ovalle, Anaelia Ovalle, James Pelly, Michelle Pieszko, Sashank Pisupati, Oleksandr Polozov, Piyush Prasad, Drew Proud, Salman Quazi, Asfandyar Qureshi, Marko Radmilac, Mohit Raghavendra, Vikash Rai, Ralph Recto, Anurag Reddy, Aksel Reedi, Abby Reider, David Renardy, Matthias Reso, Pierre Roux, David Rubinstein, Paul Ruh, Ildar Safarov, Himanshu Sahni, Adrian Samatan, Simon Sandrew, Adriel Saporta, Rohan Savargaonkar, Vlad Savinov, Nick Schank, Jonathon Schwartz, Tim Seah, Ahmad Sharif, Miriam Shlimovich, Hamid Shojanazeri, Yusuf Sindi, Teak Sittipunt, Kurt Smith, Nicolas Sonnerat, Joe Spisak, Raunak Srivastava, Richard Steigerwald, Adam Stein, Stu Stewart, Arnaud Stiegler, Jingtong Su, Alicia Sun, Zoey Sun, Jakub Sygnowski, Douglas Teixeira, Chetan Tekur, Zachary Tellman, Helen Thatcher, Romal Thoppilan, Anil Tolwani, Konstantin Topaloglou-Mundy, Dmitry Ulyumdzhiev, Meet Vadakkanchery, Christopher Vanderschuere, Balaji Varadarajan, Rohan Varma, Balaji Veeramani, Andreas Verdelis, Risto Vuorio, Tom Walshe, Allen Wang, Ewen Wang, Taiyi Wang, Zach Wentz, Peter Wiese, Travis Wilson, Jason Winters, Sam Wiseman, Arvin Wu, Jin Wu, Kai Wu, Kenneth Xu, Mira Yadav, Xianjun Yang, Yao-Yuan Yang, Xiaolan You, Renault Young, Christina Yu, Biao Zhang, Gavin Zhang, Mingrui Zhang, Shenao Zhang, Jiesi Zhao, Mengjun Zhao, Xingchen Zhao, Mike Zhou, Tong Zhou, Zhenpeng Zhou, Tina Zhu",
+      "authors": "Reflection Team, Adam Abdulhamid, Osama Abuelsorour, Yasmin Alameddine, Carlo Alfano, Duarte Alves, Brandon Amos, Selvaraj Anandaraj, Arseni Anisimovich, George Antoniadis, Ioannis Antonoglou, Sheila Babayan, Neeraj Bahl, Märt Bakler, Vidhisha Balachandran, Cameron Banks, Thibaut Barroyer, Navroop Bath, Irwan Bello, Jeremy Berman, Fernanda Bernaldo, Mrityunjay Bhadauria, Sanyam Bhutani, Tolga Bolukbasi, Anudhyan Boral, Joseph Brennan, Ethan Brooks, Sam Buchanan, Anton Bulyenov, John Cai, Catherine Cang, Eason Chan, Elijah Chanakira, Nathan Chandrasekaran, Hao Chen, Hong-You Chen, Jeffrey Chen, Saurav Chhatrapati, Ting-Rui Chiang, Brian Tiger Chow, Aakanksha Chowdhery, Timothy Chung, Rob Claire, John D. Co-Reyes, Anthony Conte, Eduardo Coronado-Montoya, Julien Crozon, Drew Csillag, Joe Cummings, Jeff Da, Samira Daruki, Tim Dawson, Charlie Deck, Arash Delijani, Ousmane Dia, Randy Dodgen, Ryan Douglas, Omar El-Kishky, Ben Ellis, Gamaleldin Elsayed, Simon Fan, Patrick Fernandes, Gabriel Ferns, Nick Fram, Ankush Garg, Florent Gbelidji, Florent Gbelidji, Iaroslav Geraskin, Behrooz Ghorbani, Ivan Glushkov, Neil Gollapudi, Scott Goodfriend, Yoni Gozlan, Christopher Grimm, Suriya Gunasekar, Shruti Gupta, Joel Gustafson, Emre Guven, Jon Hackmann, Jeremy Hadidjojo, Jess Hamrick, Ethan Hellman, Joscha Hoche, Spurthi Amba Hombaiah, Uzair Honda, Zijian Hu, Dzmitry Huba, Nancy Hung, Vladimir Ivanov, Shomik Jain, Mojan Javaheripi, Kevin Martin Jose, Aymen Kallala, Amog Kamsetty, Min Hyung Kang, Steven Kapturowski, Ramtin Keramati, Samuel Kessler, Sabina Kim, Seonghyeon Kim, Ivan Komarov, Agni Kumar, Thanard Kurutach, Jessica Landon, James Larochelle, Michael Laskin, Jonathan Lee, Jonathan Leung, Chenyu Li, Haoran Li, Rongzhao Li, Michelle Light, Boyan Lin, Hai Lin, Xiayue Charles Lin, Michael Linden, Ollie Liu, Wei Liu, Zichang Liu, Brian Lui, Amr Mahdi, Raunak Manjani, Kobe Martin, Lucas Maystre, Francis McCann, Brendan McLaughlin, Isabel Mehta, Alishah Momin, Gerard Moreno-Torres Bertran, Adriana Murga, Swarnashree Mysore Sathyendra, Ashley Nagaki, Vishal Nandavanam, Swaroop Nath, Jake Nations, Angus Ng, Thien Nguyen, Elia Ovalle, Tyler Nichols, Anaelia Ovalle, James Pelly, Michelle Pieszko, Sashank Pisupati, Oleksandr Polozov, Piyush Prasad, Drew Proud, Salman Quazi, Asfandyar Qureshi, Marko Radmilac, Mohit Raghavendra, Vikash Rai, Ralph Recto, Anurag Reddy, Aksel Reedi, Abby Reider, David Renardy, Matthias Reso, Pierre Roux, David Rubinstein, Paul Ruh, Ildar Safarov, Himanshu Sahni, Adrian Samatan, Simon Sandrew, Adriel Saporta, Rohan Savargaonkar, Vlad Savinov, Nick Schank, Jonathon Schwartz, Tim Seah, Ahmad Sharif, Miriam Shlimovich, Hamid Shojanazeri, Yusuf Sindi, Teak Sittipunt, Kurt Smith, Nicolas Sonnerat, Joe Spisak, Raunak Srivastava, Richard Steigerwald, Adam Stein, Stu Stewart, Arnaud Stiegler, Jingtong Su, Alicia Sun, Zoey Sun, Jakub Sygnowski, Douglas Teixeira, Chetan Tekur, Zachary Tellman, Helen Thatcher, Romal Thoppilan, Anil Tolwani, Konstantin Topaloglou-Mundy, Dmitry Ulyumdzhiev, Meet Vadakkanchery, Christopher Vanderschuere, Balaji Varadarajan, Rohan Varma, Balaji Veeramani, Andreas Verdelis, Risto Vuorio, Tom Walshe, Allen Wang, Ewen Wang, Taiyi Wang, Zach Wentz, Peter Wiese, Travis Wilson, Jason Winters, Sam Wiseman, Arvin Wu, Jin Wu, Kai Wu, Kenneth Xu, Mira Yadav, Xianjun Yang, Yao-Yuan Yang, Xiaolan You, Renault Young, Christina Yu, Biao Zhang, Gavin Zhang, Mingrui Zhang, Shenao Zhang, Jiesi Zhao, Mengjun Zhao, Xingchen Zhao, Mike Zhou, Tong Zhou, Zhenpeng Zhou, Tina Zhu",
       "org": "",
       "published": "2026-11-19",
       "score": 78,
@@ -86884,40 +87030,6 @@
       ]
     },
     {
-      "id": "2612.17232",
-      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
-      "authors": "Ahmed Heakl, Abdelrahman Elsayed, Rana Zayed, Abdelrahman M. Shaker, Fahad Shahbaz Khan, Salman Khan",
-      "org": "",
-      "published": "2026-12-10",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.17232",
-      "source": "https://huggingface.co/papers/2612.17232",
-      "code": "https://github.com/ahmedheakl/EfficientStream",
-      "project": "",
-      "thumbnail": "./thumbs/2612.17232.jpg",
-      "firstSeenAt": "2026-12-11T12:01:38.467Z",
-      "summary": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it. The fix for all three is to avoid redundant work, which a video assistant pays for at every chunk. We present EfficientStream, a streaming video LLM that does not rebuild its context at every step, stores each chunk once, and is trained to answer once per event. It caches the context and, in hybrid models, evicts old chunks only from the attention layers. Evicted keys and values go to disk, and a question about the past places them back without re-encoding any frame. We trace early and redundant answers to training streams that end at the answer and do not show the model its mistakes. Timing correction extends these streams past the answer and trains on the model's rollouts, relabeling only its wrong answers, which raises OVO-Timing F1 by 7.8%. By avoiding redundant work, EfficientStream sets a new accuracy-latency frontier among streaming video LLMs. On a GPU, caching makes EfficientStream-0.8B 2.6x faster than rebuilding its context, at comparable accuracy. On an iPhone 17 Pro, EfficientStream-0.8B streams live video for an hour on 8% of the battery, with a time to first token of 0.12 s. Code and models will be released. Code: https://github.com/ahmedheakl/EfficientStream",
-      "matchedBy": [
-        "papers with code",
-        "Streaming Video Understanding",
-        "Video Understanding",
-        "Gated DeltaNet",
-        "Large language model (LLM)",
-        "language modeling",
-        "frontier training"
-      ],
-      "sources": [
-        "paperswithcode",
-        "huggingface"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Frontier Training",
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2612.08451",
       "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
       "authors": "Hongjun Liu, Shuyu Chen, Kaiser Sun, Ruohao Li, Chen Zhao",
@@ -104978,16 +105090,14 @@
         "DeepSeek-V4-Flash",
         "DeepSeek-V4-Pro",
         "GLM-4.5",
-        "frontier training",
         "language modeling"
       ],
       "sources": [
         "paperswithcode",
         "huggingface"
       ],
-      "category": "Frontier Training",
+      "category": "Language Modeling",
       "categories": [
-        "Frontier Training",
         "Language Modeling"
       ]
     },
@@ -109339,10 +109449,10 @@
         "paperswithcode",
         "huggingface"
       ],
-      "category": "Vision/Multimodal",
+      "category": "Language Modeling",
       "categories": [
-        "Vision/Multimodal",
-        "Language Modeling"
+        "Language Modeling",
+        "Vision/Multimodal"
       ]
     },
     {
@@ -165279,8 +165389,7 @@
         "Code Generation",
         "Coding Agents",
         "Harness Engineering",
-        "language modeling",
-        "frontier training"
+        "language modeling"
       ],
       "sources": [
         "paperswithcode",
@@ -165288,8 +165397,7 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling",
-        "Frontier Training"
+        "Language Modeling"
       ]
     },
     {
@@ -175053,8 +175161,7 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling",
-        "Serving"
+        "Language Modeling"
       ]
     },
     {
@@ -195660,32 +195767,6 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.16782",
-      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 76,
-      "paper": "https://arxiv.org/abs/2612.16782",
-      "source": "https://www.alphaxiv.org/abs/2612.16782",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.16782.jpg",
-      "firstSeenAt": "2026-12-12T12:29:04.943Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
       ]
     },
     {
@@ -250130,6 +250211,38 @@
       ]
     },
     {
+      "id": "pwc-136508",
+      "title": "Clef-2",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-08",
+      "score": 60,
+      "paper": "https://huggingface.co/Cloudflare/clef-2",
+      "source": "https://huggingface.co/Cloudflare/clef-2",
+      "code": "",
+      "project": "https://huggingface",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-13T09:59:57.564Z",
+      "summary": "Clef-2 answers typed questions over text, JSON, images, or video with option probabilities in one forward pass. Its schema-constrained outputs avoid free-form generation and parsing, using the same Python and Jev/SystemOne interfaces as Clef.",
+      "matchedBy": [
+        "papers with code",
+        "Decision Making",
+        "Language Modeling",
+        "Reasoning",
+        "Retrieval",
+        "vision/multimodal",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "pwc-96417",
       "title": "Clinicians’ Perspectives on Safety, Ethical, and Legal Considerations for Home-Based Physical Rehabilitation Robots",
       "authors": "Velmurugan, Vignesh, Holthaus, Patrick, Amirabdollahian, Farshid, Dragone, Mauro",
@@ -257791,8 +257904,7 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling",
-        "Data / Retrieval"
+        "Language Modeling"
       ]
     },
     {
@@ -267156,13 +267268,16 @@
         "papers with code",
         "Multi-Agent Systems",
         "data / retrieval",
-        "Recursive Self-Improvement"
+        "Recursive Self-Improvement",
+        "Recursive Language Model",
+        "language modeling"
       ],
       "sources": [
         "paperswithcode"
       ],
-      "category": "Data / Retrieval",
+      "category": "Language Modeling",
       "categories": [
+        "Language Modeling",
         "Data / Retrieval"
       ]
     },
@@ -273725,6 +273840,36 @@
         "BM25",
         "Dense Passage Retrieval",
         "Large language model (LLM)",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.16892",
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "authors": "Yao Tong, Jie Zhang, Avital Shafran, Florian Tramèr, Reza Shokri",
+      "org": "",
+      "published": "2026-12-10",
+      "score": 60,
+      "paper": "https://arxiv.org/abs/2612.16892",
+      "source": "https://paperswithcode.co/paper/2612.16892",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.16892.jpg",
+      "firstSeenAt": "2026-12-13T09:59:57.564Z",
+      "summary": "Agent memory systems often fail to honor requests to store, forget, or temporarily withhold information. MemCtrl evaluates these three controls and finds ChatGPT and Claude reveal restricted information in 39.4%–64.7% of controlled cases.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Context Language Model",
+        "DeepSeek-V4",
+        "DeepSeek-V4-Flash",
         "language modeling"
       ],
       "sources": [
