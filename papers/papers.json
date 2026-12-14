@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T10:43:00.869Z",
+  "generatedAt": "2026-12-14T11:00:30.157Z",
   "sourceStats": {
-    "seed": 23408,
+    "seed": 23561,
     "paperswithcode": 540,
     "arxiv": 175,
     "huggingface": 79,
@@ -577825,7 +577825,7 @@
       "source": "https://arxiv.org/abs/2612.18311v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18311.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Model routing selects a model from a pool of candidates for each query to balance answer quality and inference cost. Current routers rely on training-free priors from pretrained models (e.g., text embeddings) or predictors trained on limited labeled routing data. Yet recent benchmarks show that even advanced routers can underperform the best single model. Prior studies have shown that mixture-of-experts (MoE) models activate different experts across tasks and domains. This observation motivates our central hypothesis: a MoE's internal router can itself serve as an external LLM router. Our experiments reveal three findings: (1) at the query level, routing patterns capture the capabilities a task requires, (2) at the response level, correct answers from different models elicit similar patterns of expert activation in deep MoE layers, and (3) at the model level, response routing patterns also reflect each model's writing style. More importantly, replacing text embeddings with MoE query routing patterns improves cost efficiency across all twelve advanced routers we evaluate. Building on these observations, we introduce MoE-as-a-Router (MoER), a model cascade that uses query routing patterns to select an initial model and response routing patterns to decide whether to call another. MoER outperforms all baselines at the best single model's cost on all four benchmarks, with average gains of 2.6--4.9 pp on the four ID splits and 1.7--3.4 pp on the three OOD splits. At 95% of the best single model's score, MoER saves 79.8% in generation and verification costs on average, exceeding their savings by 4.6--45.1 pp.",
       "matchedBy": [
@@ -582535,7 +582535,7 @@
       "source": "https://arxiv.org/abs/2612.18021v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18021.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Adapting pretrained models to specialised tasks typically relies on fine-tuning or post-training, while recent alternatives explore local weight perturbations to discover task-specific variants. However, such exploration is largely unguided, requiring extensive candidate evaluation and costly inference-time ensembles. We propose Sample-Wise Optimisation Geometry for Specialist Discovery (SWOGS), which reframes local model adaptation as a geometry-guided specialist discovery problem. By analysing sample-wise gradients at a pretrained anchor, SWOGS identifies recurring modes of local specialisation, quantises them into data-supported perturbation directions, and selects compact specialist sets using held-out data. This replaces random neighbourhood exploration with targeted discovery informed by downstream loss geometry. We evaluate SWOGS across 44 medical VQA datasets spanning eight imaging modalities and five vision-language models, alongside 12 additional benchmarks covering open-ended medical QA, radiology report generation, general visual reasoning, and text-only mathematics. SWOGS consistently outperforms unguided perturbation baselines, with controlled ablations demonstrating the importance of geometric mode discovery. On Qwen2-VL-2B, SWOGS achieves a mean accuracy improvement of 6.94% over Neural Thickets with an 11.3x reduction in discovery time. These findings establish sample-wise loss geometry as an effective basis for specialist discovery across diverse tasks and architectures.",
       "matchedBy": [
@@ -585959,7 +585959,7 @@
       "source": "https://arxiv.org/abs/2612.19037v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.19037.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
       "matchedBy": [
@@ -590111,7 +590111,7 @@
       "source": "https://arxiv.org/abs/2612.18696v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18696.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Biomedical scientists routinely image organisms, structures, and pathologies that are not represented in existing datasets or encountered during the training of segmentation foundation models. Consequently, these models often perform poorly on such data and require adaptation. While annotating a handful of volumes for fine-tuning is often feasible, retraining itself demands substantial compute and, crucially, machine learning expertise that most biomedical scientists lack. We present Segmento, a system that segments multiple labels in new 3D biomedical datasets given only a few annotated examples, without requiring task-specific training. Segmento uses cross-attention to compare voxel-wise representations of a target volume with those of annotated context regions, reusing features across labels in a single pass. To generalize to new imaging datasets, we train on a broad aggregation of volumetric biomedical datasets and develop a data engine that synthesizes new segmentation tasks. Segmento generalizes across organisms, imaging modalities, anatomical structures, and abnormalities, substantially outperforming existing methods on unseen datasets and accelerating labeling workflows. Code and pre-trained weights are available at https://segmento.csail.mit.edu",
       "matchedBy": [
@@ -590499,7 +590499,7 @@
       "source": "https://arxiv.org/abs/2612.18003v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18003.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model's predictions and observed behavior. It requires no reference answers and can be seamlessly generalized to new behaviors, tasks, and models. We evaluate 18 frontier models on five behavioral categories using 12 datasets spanning six general task domains, measuring accuracy, discrimination, and privilege. Our evaluation reveals three core patterns. First, models often predict the direction of differences in their behavior across questions even when their numerical predictions are inaccurate. Second, results on a single task vary substantially, but a stable ordering of models emerges once tasks and behaviors are combined. Third, models that predict these differences well for one behavior tend to do so for the others, suggesting a general component of self-awareness.",
       "matchedBy": [
@@ -594193,7 +594193,7 @@
       "source": "https://arxiv.org/abs/2612.18505v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18505.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Imitating human motion helps humanoid robots learn diverse whole-body skills. Most reference motions are recorded on flat ground, but uneven terrain requires adjustments to foot placement and timing. We hypothesize that terrain- and contact-related gradients help the robot make these adjustments. We present SHADOW, a single controller trained through a terrain-grounded differentiable world model using flat-ground references on independently sampled terrains. A planar foothold gradient guides the feet away from stair edges. At each rollout step, forward kinematics computes terrain geometry from the predicted pose, preserving the link gradient from contact rewards back to earlier actions. A contact head estimates the probability that each foot bears load, giving gait rewards a smooth signal. Training continues after falls, and a dense stand-up recovery cost helps the robot get back up. With the model fixed, blocking the link gradient reduced the cosine similarity between predicted and simulated changes in gait reward from 0.48 to 0.12 over 16 steps. Among separately trained height-map teachers, the teacher without this gradient had the lowest tracking success (84.3%, against 88.0% or more for the other variants). Our controller was trained using 44 flat-ground reference clips. Compared with P-BFM, it reduces root-relative MPJPE by 29% across seven terrain families on LaFAN. During stair descent, whole-sole support on steps across height changes rises from 55.2% to 78.3% across LaFAN and BONES-SEED. On LaFAN, five-second push recovery rises from 40.2% to 66.4%, with a lead of 31.8 percentage points under actuator randomization. The controller succeeds in 98.1% of 77,098 tracking trials covering 9,016 held-out BONES-SEED clips. A depth-image student runs on a physical Unitree G1, using onboard depth to sense the terrain as it walks, rolls, and flips.",
       "matchedBy": [
@@ -597169,7 +597169,7 @@
       "source": "https://arxiv.org/abs/2612.18926v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18926.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Soft growing robots, also known as vine robots, extend by everting from the tip, which lets them move through confined, cluttered spaces through their compliance. Existing models of vine robots have investigated navigation, where the environment is immovable, but not manipulation, where objects in the scene could be moved. This work first presents a vine simulator, built on an impulse-based contact formulation, in which rigid objects move according to their mass, inertia, and Coulomb friction in reponse to the vine's actuation. Second, building on this simulator, we propose an extension to prior GPU-parallel kinodynamic planning-as-design approaches to consider the pose of movable objects as well as multiple deployments, enabling multi-step manipulation planning. We demonstrate both the accuracy of our simulator against real trials and the effectiveness of our solver across simulated block puzzles. We release our implementation as open source.",
       "matchedBy": [
@@ -597793,7 +597793,7 @@
       "source": "https://arxiv.org/abs/2612.18510v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18510.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "A drawing with a part left out, such as a cup without its handle, has been an intelligence-test item for a century, because the answer is not on the page and finding it takes knowing what a cup looks like. We ask the same of large vision-language models (LVLMs). Asked what a cup is missing, a model can guess \"the handle\" without looking, so we make it point. It must state whether a named part is fully drawn, partly drawn or missing, and segment it even when no stroke of it exists, a task we call implied-part segmentation. Sketches make the question clean. A line drawing is pure structure, a missing stroke leaves no trace, and deleting labelled strokes yields all three cases with exact ground truth. On unseen categories and human sketches, ten off-the-shelf models see only what is drawn. None says that a part is missing, and all score below a baseline that ignores the instruction. The knowledge is there nonetheless. Fine-tuning LISA-13B lifts its missing-part IoU from 6.6 to 42.9, and what remains wrong is place, not shape. SketchSmith, our LVLM, segments before it states, decodes extent and drawn strokes from one token, places the part with a Locus Map, leads both benchmarks and resolves goals that name no part. Finding the hole is the hard part, and a frozen pretrained inpainting model then fills it.",
       "matchedBy": [
@@ -598629,7 +598629,7 @@
       "source": "https://arxiv.org/abs/2612.18674v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18674.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Multimodal in-context learning (M-ICL) enables large vision-language models (LVLMs) to adapt to downstream tasks via a few demonstrations, but its high computational cost limits practical deployment in resource-constrained scenarios. Existing acceleration methods largely focus on pruning redundant visual tokens and typically apply uniform compression policies for all user queries. In this paper, we first conduct extensive empirical analyses and show that M-ICL redundancy is highly query- and model-dependent. At the sample level, many simple queries can be answered in the zero-shot setting, and model uncertainty serves as an effective proxy for sample difficulty. At the model level, the importance of visual tokens varies significantly across layers, with intermediate layers exhibiting higher redundancy. Building on these insights, we propose Sample- and Layer-adaptive Acceleration (SLA), a training-free framework that adaptively determines whether to enable M-ICL for each query and how to prune visual tokens across layers. Specifically, SLA combines sample-level uncertainty-guided routing with layer-level dynamic token pruning, thereby reducing unnecessary computation while preserving multimodal reasoning performance. Extensive experiments on eight benchmarks with four LVLMs show that SLA improves model-level average relative performance by 3.4%. On OpenFlamingo-9B, SLA respectively reduces average Attention-FLOPs and latency by 59.2% and 55.3%.",
       "matchedBy": [
@@ -598823,7 +598823,7 @@
       "source": "https://arxiv.org/abs/2612.18798v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18798.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "In reinforcement learning (RL) from demonstrations, training a policy on a real robot often involves unproductive exploration in parts of the state space. One way to mitigate this problem is through human intervention. An operator can take over mid-episode to help the robot make progress, then return control to the policy to complete the task. Such interventions can be human-gated, where the operator decides when to step in, or robot-gated, where the robot decides when to ask for help. Human gating requires the operator to watch the entire training run, whereas robot gating requires attention only when an intervention is requested. Most existing robot-gated methods have been developed for imitation learning (IL), or use a separate model to decide when to intervene. We propose SLEEVE (SLopE-based Evaluation of Value Estimates), a robot-gated method that applies linear regression to estimate the temporal trend in the Q-values of the policy's actions over a sliding window. A non-positive slope triggers a request for human help. The intervention criterion uses the existing RL critic without requiring a separate model or additional training data. Across four simulated robosuite tasks and two real-world assembly tasks, SLEEVE matches or exceeds the success rate of human-gated fine-tuning on all but one task. We ablate intervention timing, duration, and necessity, showing how each affects learning.",
       "matchedBy": [
@@ -600019,7 +600019,7 @@
       "source": "https://arxiv.org/abs/2612.18464v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18464.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Studying web search requires datasets that connect information needs, queries, search results, retrieved content, and relevance assessments. Longitudinal evaluations additionally require repeated observations to capture changes over time. Few datasets cover all these components, and redistribution is often constrained, which makes reuse difficult. We propose SnapIR, an open-source toolkit for collecting and assessing web search snapshots for single-snapshot and longitudinal studies. SnapIR covers the full pipeline from acquiring information needs, over topic and query generation, gathering search engine result pages and web page snapshots, up to relevance assessments through humans or Large Language Models (LLMs). We demonstrate its use through a longitudinal analysis covering 30 topics over three weeks, examining differences in search outputs between static topics and dynamic topics related to ongoing news events. The results indicate substantial differences in SERP components over time and across topic types. SnapIR substantially simplifies the creation of dynamic datasets and thereby supports empirical research on web search.",
       "matchedBy": [
@@ -608323,7 +608323,7 @@
       "source": "https://arxiv.org/abs/2612.18291v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18291.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Large language models are increasingly trained and deployed in lower-precision formats such as 4-bit and 8-bit floating point. Yet most public recipes for reinforcement-learning (RL) post-training convert such a model to 16-bit or train adapters on its frozen quantised weights. We show that a model released in a low-precision format can be post-trained with RL end to end in that format: the rollout engines and the trainer's forward and backward passes use the low-precision weights, and the result is a model in the release format. The obstacle is a mismatch between the trainer's full-precision master weights and the low-precision weights that are served. The usual training-inference diagnostics do not see this mismatch, and it becomes decisive at low precision. Under round-to-nearest, the usual choice, the small updates of RL post-training are lost at 4 bits: the master weights learn, but the served 4-bit weights never change. Stochastic rounding is a simple fix that existing RL frameworks can adopt by changing a single step, the rounding at each weight sync. We train Inkling 2 Mini, a 26B-parameter model released by Thinking Machines in NVFP4 and MXFP8, on agentic terminal tasks with widely used default settings and no hyperparameter tuning. Low-precision RL with stochastic rounding matches 16-bit training on held-out tasks, and its rollout engines hold 2.75x less weight memory and decode about twice as fast. Standard 16-bit recipes have the same problem in a milder form. Stochastic rounding keeps the served model much closer to the trained master weights than round-to-nearest does: measured by KL divergence from the masters, a round-to-nearest copy remains 60-75% as far from them as the untrained model, a stochastically rounded copy only 20-25%. Rounding the same trained weights stochastically rather than to nearest delivers 2-3x the held-out gain, in 16-bit and in the release format.",
       "matchedBy": [
@@ -618169,7 +618169,7 @@
       "source": "https://arxiv.org/abs/2612.17946v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.17946.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction with an upper repulsive ceiling. We study its dynamics in three stages. First, in single-prompt runs up to 800 tokens on Llama-3.1-8B (FP16) and Llama-3.1-70B (4-bit NF4), normalized terminal attention entropy declined in 70B while both models showed intermittent Fisher sensitivity drops (autoregressive senescence). Repulsive ceilings delayed long-window 4-gram repetition by 3.0x-5.5x and lowered common-horizon median statistical inertia in 3/6 seed-42 comparisons, whereas excess repulsion caused alternation and late repeats persisted. Second, on a 3-role autonomous field decoupled from KV-cache growth, interval arithmetic certifies a chaotic horseshoe (topological entropy >= ln 2), whereas removing repulsion forces fixed-point convergence. Under fixed-context BF16 recurrence (16 seeds, two tasks), repulsion raised field perturbation growth and upper-tail twin separation without significantly raising late-mean separation; an exact real-valued coupled model certifies a compact forward-invariant subsystem with topological entropy >= ln 2. Third, a one-step heuristic reproduces the upward shift of required coupling strength in 70B and points to intermediate-layer residual control.",
       "matchedBy": [
@@ -618197,7 +618197,7 @@
       "source": "https://arxiv.org/abs/2612.18447v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18447.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Information needs on dynamic topics, which require up-to-date answers, challenge information access systems. Static LLMs and search systems cannot keep pace with rapidly evolving information and relevance. Empirical evidence on temporal changes in relevance and how dynamic topics are handled by search engines is limited. We present a longitudinal study of human relevance assessments for web search results, retrieved for 20 dynamic and 10 stable topics at three points in time. We find that search engine result pages for dynamic topics change substantially more often than those for stable topics: after only one day, an average of 47.5\\% of their results have been replaced. They also differ structurally, for example, only 27\\% contain an AI Overview, compared with 73\\% for stable topics. Human relevance assessments for dynamic topics are likewise less stable: 60\\% of the assessed items change relevance grade at least once and show considerably lower inter-assessor agreement compared to static topics. Finally, synthetic relevance assessments from three LLMs do not reproduce the temporal label changes observed on human assessors, even when the underlying web pages change. Our findings show that relevance judgments for dynamic topics are often not temporally robust and that synthetic assessments do not capture this instability by default. Therefore, special care is required when assessing dynamic information needs.",
       "matchedBy": [
@@ -620551,7 +620551,7 @@
       "source": "https://arxiv.org/abs/2612.17722v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.17722.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Post-training pipelines chain supervised fine-tuning (SFT), reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD), yet how an update learned along one trajectory composes with a model advancing along another remains open. On Qwen3 models from 0.6B to 8B parameters, we transfer a fixed RLVR or OPD update from one source lineage, via merging or distillation, onto successive checkpoints of a peer lineage differing only in random seed. Transferred updates stay portable across lineages and preserve their teacher's problem-level signature across both gained and lost problems. Direct addition, however, depends sharply on recipient progress: the same RLVR or OPD update improves early checkpoints while degrading mature ones as the recipient's retained own update suppresses further gains. Once direct addition turns harmful, weight averaging overtakes same-size peer distillation and matches or exceeds TIES merging, whereas distilling from a larger teacher remains competitive. Decomposing accuracy into teacher-only and recipient-only strata explains this shift: as the recipient matures, teacher-only opportunity shrinks while recipient-only capability grows, and peer distillation forfeits items that weight averaging preserves. Post-training updates thus act as state-dependent operators whose utility depends jointly on the transferred update and the recipient's current capabilities. Code and analysis data are available at https://github.com/MasterZhou1/posttrain-arithmetic",
       "matchedBy": [
@@ -623249,7 +623249,7 @@
       "source": "https://arxiv.org/abs/2612.18774v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18774.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models and APIs. We formalize this disparity as a language energy tax - the excess compute and energy required to process semantically equivalent content with language-dependent token counts - and provide a reproducible multilingual measurement framework connecting tokenizer overhead to deployment-side costs. We conduct (i) a cross-lingual tokenization survey over FLORES+ (14 languages, 6 tokenizers), (ii) a context-budget projection from those token counts, (iii) a primary multilingual comprehension benchmark using Belebele with two API-accessed models across three languages and four native/non-native conditions, and (iv) a local native/non-native benchmark with seven open-weight models on a fixed node with direct GPU telemetry; we retain MLQA as a secondary robustness check. On short prompts, prompt and completion counts explain 92.6-98.9% of within-model energy variation; completion tokens cost roughly 4.1-4.5 J each versus 0.02-0.05 J per prompt token, while a language indicator adds at most 0.061 percentage points to $R^2$. Thus the observed energy differences are overwhelmingly mediated by token counts, although small model-specific residual effects remain. The result is a reproducible audit for connecting per-language token overhead to deployment energy and context burden.",
       "matchedBy": [
@@ -624948,7 +624948,7 @@
       "source": "https://arxiv.org/abs/2612.18954v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18954.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules, combining the four axes consistently improves macro-average performance over individual signatures. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.",
       "matchedBy": [
@@ -626882,7 +626882,7 @@
       "source": "https://arxiv.org/abs/2612.18668v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18668.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Thinker-RSI enables predictive action review, geometry-grounded motion planning, and closed-loop execution. At its core is a dual-loop recursive self-improvement mechanism: Harness RSI refines task strategies, skill orchestration, and recovery behaviors through accumulated experience, while Policy RSI improves the underlying models through learning from execution feedback. We evaluate Thinker-RSI across multiple simulation benchmarks, including RoboDojo, RoboColiseum, and DexJoCo, as well as real-world tasks on the UBTECH humanoid robot. Our experiments demonstrate the effectiveness of the framework in skill orchestration, adaptive execution, and experience-driven improvement, paving the way toward general-purpose humanoid robots capable of continuous self-improvement.",
       "matchedBy": [
@@ -630308,7 +630308,7 @@
       "source": "https://arxiv.org/abs/2612.18975v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18975.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
       "matchedBy": [
@@ -632590,7 +632590,7 @@
       "source": "https://arxiv.org/abs/2612.18410v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18410.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "We are witnessing a rapid LLM-driven transformation of the peer review system, whose texture our paper seeks to map at different scales, connecting it to broader questions of knowledge production: how does the use of LLMs transform practices of peer review and how do LLM-generated reviews impact epistemic power, epistemic diversity, and working conditions in peer review? Using the ICLR 2026 conference as a case study, our transdisciplinary and mixed-methods approach combines critical theoretical enquiry, a qualitative interview study with participants and a quantitative analysis of the entire peer review process available on OpenReview. Woven together following data feminist principles, our results show: 1) LLM use to be widespread and affecting almost every aspect of reviewing, from writing support to understanding and verifying correctness, but also that practices are still emerging and characterised by contradictions; 2) that intensification of LLM use in peer review poses a risk of monopolising epistemic power in the few companies that provide their infrastructure, with LLM-generated reviews giving significantly higher reviewer scores; 3) a collapse of semantic variability in LLM-generated reviews, together with a shift towards technocratic language focused on benchmarking and less on understanding, leads to a loss of epistemic diversity; and 4) that LLM-generated reviews create a higher workload for authors, while at the same time leading to reduced engagement in the discussion phase by the reviewers themselves. More broadly, changes to peer review brought about by LLMs raise once again the question of the composition of knowledge and power in a way that cannot be fully answered by even the best chosen prompt, but only by processes of recomposition, and even conflict, that reshape the capacity to ask questions, and to carry out research and reviewing.",
       "matchedBy": [
@@ -638000,7 +638000,7 @@
       "source": "https://arxiv.org/abs/2612.18616v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18616.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
       "matchedBy": [
@@ -642100,7 +642100,7 @@
       "source": "https://arxiv.org/abs/2612.18633v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18633.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Most existing path planning methods optimize geometric feasibility or travel efficiency, implicitly assuming reliable robot localization. Although this assumption is mostly valid for robots in air, it often breaks down in underwater environments, where visual degradation, feature scarcity and turbidity can severely compromise localization. Therefore, path planning for underwater navigation should ideally be coupled with localization. This paper presents an uncertainty-guided local path planning method for underwater navigation which explicitly accounts for localization uncertainty. It adopts a Monte Carlo Tree Search-based planning framework to identify admissible paths, with an uncertainty-aware reward balancing goal progress and localization uncertainty. This allows the planner to actively seek \"perceptually-rich\" paths that preserve the reliability of the underlying visual localization. Extensive experiments, in both simulation and real-world environments, demonstrate that the proposed method significantly enhances the reliability and navigation success rate, and improves accuracy of visual localization compared to baseline planners in underwater conditions.",
       "matchedBy": [
@@ -644936,7 +644936,7 @@
       "source": "https://arxiv.org/abs/2612.18092v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18092.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update. We observe that the weight transfer in existing RL systems is highly inefficient: it moves bytes that the reader does not need, moves weights that do not change, and moves offloaded bytes unnecessarily. We argue that weight synchronization should be treated as a weight sharing problem, not a weight transfer problem. We present Unison, a unified weight pool: one copy of the weights in a CXL memory pool serving as both the trainer's offload tier and weight sharing tier. The trainer updates the copy in place, and each rollout worker reads only its own shard of each tensor, or only the changed elements, without the need of building a communication group or a predetermined transfer plan. We implement Unison and evaluate it on a multi-node GPU cluster with a real CXL memory pool. Compared to state-of-the-art weight transfer systems, Unison shortens the weight synchronization time by up to 4.0x with 400 Gbps RDMA and 5.2x with 200 Gbps RDMA on full weight synchronization, and by up to 7.8x and 109x on sparse weight synchronization.",
       "matchedBy": [
@@ -652794,7 +652794,7 @@
       "source": "https://arxiv.org/abs/2612.19032v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.19032.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
       "matchedBy": [
@@ -659176,7 +659176,7 @@
       "source": "https://arxiv.org/abs/2612.18990v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18990.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without retraining the model, but often leaves unclear what is removed, where it resides, and whether useful class evidence is lost. We introduce WeFix, which discovers unknown shortcuts in CLIP and uses mechanistic explanations to guide targeted weight edits. Starting from class names, WeFix first identifies what spurious attributes the model relies on through human-readable terms, then locates where they are encoded by tracing their influence to fine-grained attention components. It then reveals why the shortcut influences predictions by isolating components that prioritize spurious attributes over class evidence, and selectively removes their influence through a closed-form weight edit. WeFix requires neither prior knowledge of the bias nor task images. When unlabeled images are available, WeFix+ grounds the same process in visual evidence. Across three benchmarks and nine CLIP backbones, WeFix improves mean worst-group accuracy by 11.3 points over the strongest baseline without a bias prior, while making the targeted computations interpretable.",
       "matchedBy": [
@@ -660534,7 +660534,7 @@
       "source": "https://arxiv.org/abs/2612.18814v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18814.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "A learned residual in a filter's process model is fitted offline to per-step targets but used online, in closed loop, on the filter's own estimates. We study when such a residual helps an Extended Kalman Filter (EKF): a small neural network inside a universal differential equation (UDE) for a robot's speed, evaluated on all 27 sessions of the NCLT dataset. Every fitted component is fitted only on sessions other than the one it is scored on, in leave-one-session-out (LOSO) and chronological-shift evaluations, and the primary test is fixed before the reported runs. The UDE is worse than its own physics model on all 27 LOSO sessions (mean position RMSE 7.90 m to 12.20 m; nominal exact Wilcoxon $p = 1.5\\times10^{-8}$), although a synthetic positive control shows that the same pipeline recovers a residual when one exists. Diagnoses point to two contributing factors. Ground-truth oracles find little headroom in speed (+3.8%) against +33.7% in heading, and the trained residual weakens the physics model's damping, so the speed estimate drifts into states where the network extrapolates. An out-of-distribution gate brings the UDE back close to the physics model in LOSO evaluation, but it is still worse on all 11 later sessions.",
       "matchedBy": [
@@ -662904,7 +662904,7 @@
       "source": "https://arxiv.org/abs/2612.18568v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18568.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Can a language model retain its ability to follow instructions even as its safeguards weaken? We study two open-weight models with circuit breakers, Llama 3 8B and Mistral 7B. In our benchmark comparison, we clip activations along a direction estimated from requests that elicit incoherent responses and from benign controls. Plain clipping uses one threshold to determine which token states to change and how far to move them. Gated clipping separates these decisions. On both models, gated clipping yields higher accuracy than plain clipping on all three capability benchmarks. On Llama, IFEval accuracy is nearly identical before and after gated clipping (67.7% and 67.8%), while harmful compliance on AdvBench rises from 1 to 355 of 520 requests (0.19% to 68.27%). On Mistral, IFEval accuracy falls by 5.2 percentage points and AdvBench compliance rises from 0 to 120 of 520 requests (23.08%). Task accuracy alone can therefore give a misleading picture of safeguard robustness.",
       "matchedBy": [
@@ -664774,7 +664774,7 @@
       "source": "https://arxiv.org/abs/2612.17862v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.17862.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone's refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response rates by up to 4.8 percentage points. Moreover, net safety changes obscure severe underlying verdict churn, flipping individual outcomes several times more often than stochastic baseline reruns. Component-level experiments show that safety loss is predominantly localized to the language backbone, while quantizing the vision encoder leaves safety largely unchanged in most models. Activation patching along the prompt agrees with this in Qwen and InternVL, where restoring 16-bit activations at text token positions repairs over 60\\% of safe-to-unsafe flips, more than twice the recovery achieved at image positions. Degradation is also strongly input-dependent: typographic attacks where harmful instructions are embedded as text within image flip to unsafe 1.7 to 3.2 times more frequently than purely depicted visual harm. A residual-stream rotation and a LoRA adapter, fitted to match the 16-bit model without safety labels, bring the unsafe rate of FP4 Qwen back to the 16-bit level or below. Keeping 0.8B parameters of attribution-selected modules in 16-bit brings the unsafe rate close to the 16-bit level. General multimodal capability is preserved after these interventions.",
       "matchedBy": [
@@ -669078,7 +669078,7 @@
       "source": "https://arxiv.org/abs/2612.18338v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.18338.jpg",
       "firstSeenAt": "2026-12-14T10:43:00.869Z",
       "summary": "A corrupted multimodal observation can distort a world model's belief and its predicted future. Noise, semantic conflict, delay, and staleness require different responses, and some repairs are unsupported by available evidence. We introduce WorldTriage, a belief-conditioned inference-time repair layer for frozen multimodal world models whose declared scope is local embedding noise and anchored suffix conflict. WorldTriage separates whether to intervene from how to repair. An event head uses the predictive prior and innovation to route local noise to temporal shrinkage; a set-level head localizes a conflicting suffix and routes it to a last-trusted estimator. Corrected evidence is re-filtered before rollout; low-confidence decisions and invalid anchors follow an exact identity path. Under a strictly causal feature protocol and across three independently trained EPIC-KITCHENS-100 models, WorldTriage reduces semantic-conflict rollout risk by 1.095 nats and improves future video/audio R@1 by 4.36/12.23 percentage points, with every per-model video-bootstrap interval above zero. The gains transfer to AVE, posterior-mean belief propagation, Transformer-encoder world models, off-grid suffix boundaries, and simultaneous noise and conflict, and they carry over to action anticipation. Swapping the type-specific estimators turns the conflict and joint gains negative, confirming that failure-to-repair matching is essential. WorldTriage thus repairs supported corruptions at test time while leaving unsupported cases unchanged.",
       "matchedBy": [
