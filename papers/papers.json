@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T02:17:29.926Z",
+  "generatedAt": "2026-12-18T02:42:52.092Z",
   "sourceStats": {
-    "seed": 24066,
+    "seed": 24211,
     "paperswithcode": 540,
     "arxiv": 175,
-    "huggingface": 46,
+    "huggingface": 47,
     "alphaxiv": 20,
     "twitterSignals": 0,
-    "total": 24211
+    "total": 24212
   },
   "papers": [
     {
@@ -63098,8 +63098,7 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling",
-        "Frontier Training"
+        "Language Modeling"
       ]
     },
     {
@@ -200602,6 +200601,34 @@
       "categories": [
         "Vision/Multimodal",
         "Robotics"
+      ]
+    },
+    {
+      "id": "2612.06836",
+      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "authors": "Shuaiyang Xie, Jingyi Zhang, Yuxi Wang, He Guan, Xiuze Xia, Mingren Jia, Junyu Dong",
+      "org": "",
+      "published": "2026-12-04",
+      "score": 78,
+      "paper": "https://arxiv.org/abs/2612.06836",
+      "source": "https://huggingface.co/papers/2612.06836",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.06836.jpg",
+      "firstSeenAt": "2026-12-18T02:42:52.092Z",
+      "summary": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distribution shifts, potentially misleading action generation. We argue that effective robotic foresight requires addressing both what to predict and how predicted futures should influence action generation. To this end, we propose $Φ$-WAM, a latent world action model that integrates control-relevant future prediction with evidence-calibrated action generation. Specifically, a vision-language model predicts control-relevant latent transition specifications from current observations and language instructions, guiding a latent world model to predict future representations aligned with the next action chunk without RGB reconstruction. An evidence-calibrated action module preserves current-observation representations as the primary control pathway while selectively incorporating predicted future evidence through a consistency-supervised residual gate. Experiments on LIBERO, LIBERO-Plus Long, and real-world manipulation tasks demonstrate strong in-distribution performance and out-of-distribution generalization, with particularly clear gains under distribution shifts and challenging long-horizon, contact-sensitive manipulation.",
+      "matchedBy": [
+        "hugging face daily",
+        "robotics",
+        "language modeling"
+      ],
+      "sources": [
+        "huggingface"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
+        "Language Modeling"
       ]
     },
     {
@@ -624607,7 +624634,7 @@
       "source": "https://arxiv.org/abs/2612.26479v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26479.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Sponsored advertisements in marketplaces are typically allocated deterministically through a Generalised Second-Price auction, ranking ads by the expected welfare they will entail. This creates a feedback loop in logged data: exposure is confounded with the allocated slot, near-miss candidates remain unobserved, and counterfactuals for new ranking models lack support in auction logs. Randomisation can make these effects identifiable, but in a priced allocation it is paid for in welfare and potential revenue. Our work studies score perturbations that concentrate exploration on near-ties, minimising opportunity cost. We show that multiplying each score by Fréchet noise leaves the ranking distribution invariant to the monetary scale of an auction, induces a Plackett--Luce policy with tractable item--position propensities, and admits a per-realisation critical price that leaves the incentives of value-maximising advertisers unchanged. Replaying 100M production auctions under four exploration strategies, we estimate that perturbation costs a few thousandths of a percent of revenue at reallocation rates for which $ε$-greedy already forgoes more than a percent, whilst scale-invariant randomisation keeps reserve-price incidence close to the deterministic baseline.",
       "matchedBy": [
@@ -624823,7 +624850,7 @@
       "source": "https://arxiv.org/abs/2612.27439v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27439.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Multi-task recommenders share parameters so that sparse tasks can borrow strength from dense ones. Progressive Layered Extraction (PLE) and its single-level form, Customized Gate Control (CGC), are widely used in industrial recommenders but leave two routes of interference uncontrolled. Every task reads the embeddings through unconstrained maps, so task gradients can conflict anywhere on them. Softmax gates give every shared expert a strictly positive weight, so every task, including the dense ones with their large gradients, keeps training all shared experts. STEM controls the first route with per-task embedding tables, which multiply the parameters, and leaves the second open. We propose STOP (Sparse Task-Orthogonal Projections), a variant of CGC that controls both routes with one embedding table and 0.1-0.7% more parameters. A single learned orthonormal basis splits each task input into a shared and a private subspace, and a stop-gradient lets the shared experts write only to the shared subspace, so per-sample gradients on the embeddings can conflict only within this subspace of tunable rank. We show that, through the task branches, this holds for all gradients the tasks send back if and only if their views are orthogonal outside the shared subspace. Sparsemax gates let a task opt out of the shared experts exactly. On KuaiRand-1K, STOP improves the mean AUC of CGC by 0.89 points, mostly on the two rarest tasks, whereas a second PLE level gains 0.55 points with 18% more parameters. There, sparse gating lets the dense tasks leave the shared experts to the sparse ones and raises the AUC of the three rarest tasks by 0.40-1.78 points. STOP also improves on CGC on QK-Video, where a second level does not help, matches it on an industrial dataset, and matches or exceeds STEM in mean AUC on all three datasets with 15-34% of its parameters.",
       "matchedBy": [
@@ -625463,7 +625490,7 @@
       "source": "https://arxiv.org/abs/2612.27663v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27663.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring prompt-based biasing to a small streaming speech LLM through two parallel efforts. For accuracy, biasing supervised fine-tuning (SFT) on lists that mix true entities with many distractors is followed by biasing-aware reinforcement learning (RL) that rewards the right list entries and penalizes wrong ones. For efficiency, batch-shared lists let training utterances share one list, masked list attention exposes the list to only a few decoder layers, and a train-free per-step top-k retrieval keeps only the best-matching entries visible at each step. With 1000-entry lists, the model reduces word error rate (WER) by 10% on six public test sets, with 69% fewer entity-word errors, and by 46% on non-public test sets with each user's contact list, all relative to non-biasing baselines. On device with 4-bit weights, top-k retrieval makes each decoding step 1.9x faster than attending to the whole list, and without a list, the model stays within 0.2 WER points of a model trained without lists.",
       "matchedBy": [
@@ -627427,7 +627454,7 @@
       "source": "https://arxiv.org/abs/2612.26994v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26994.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.",
       "matchedBy": [
@@ -633327,7 +633354,7 @@
       "source": "https://arxiv.org/abs/2612.27617v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27617.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "The Task Controller (TC) of ISO 11783 is used worldwide for prescription maps, section control and documentation, but implements and TCs of different makes still need plugfests, bilateral tests and copied device descriptions to work together. The cause is architectural, because the device descriptor object pool (DDOP) is free in structure and content, and the conformance test cannot check either. An open dictionary was chosen for maintainability in 1993, typing was removed around 2003 and specification by example followed in 2015; therefore, detail fixes cannot converge. Autonomous machines remove the operator who compensates today, which turns incompatibility into a safety and liability risk. The proposed TC-Next types the device description with one Base profile, flat Implement profiles and reusable building blocks, where presence is deterministic as mandatory, conditional, all or none or forbidden, only listed data items are allowed and every required value is sent explicitly. A twin-rate disc fertilizer spreader is specified as a complete, machine-readable Implement profile; legacy rules accept several structures, whereas the profile admits exactly one, and the DDOP validation can be generated from the same file. The changes cover a version handshake with a legacy branch, a new normative annex that replaces the example-based Annex F, a maintenance agency and profile-based conformance tests. This should have been done at the foundation, but it is not too late because the market still runs version 3. Ending the standstill needs this technical step and leadership in the organization that carries the delegated standardization work.",
       "matchedBy": [
@@ -637567,7 +637594,7 @@
       "source": "https://arxiv.org/abs/2612.26652v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26652.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the artifact is also a function of how its calibration forward pass executes. On Llama-3.1-8B-Instruct with GPTQ W4A16 under the default PyTorch SDPA dispatch, heterogeneous-length calibration samples select cuDNN attention kernels whose outputs are not bitwise reproducible across processes. Two builds differ in 221 of 224 packed tensors; six fixed-order rebuilds span .20-.80 on 130K single-needle retrieval (A4/A5 .78 vs .20, exact McNemar p=4.18e-7), while 32-document PPL spans only 0.012 (3.527-3.539; BF16 3.409). The same divergence appears on a non-passcode 130K variable-tracking task (n=100; A4 3.56/5 vs A5 1.15/5, p=1.4e-6), while deterministic pairs produce 100/100 identical outputs. Bitwise reproducibility does not remove execution sensitivity: paired uniform-length calibrations give 4K a 48-point lead over 16K under default dispatch and a 4-point deficit under flash-only (interaction +0.52, 95% CI [0.38,0.66]), and held-out calibration streams vary fixed rules substantially. We report an assembled role-routed hybrid (RRF-GPTQ) and preliminary joint-build single-needle results in the paper; we propose a protocol treating calibration execution, backend, and calibration stream as part of the artifact recipe.",
       "matchedBy": [
@@ -638999,7 +639026,7 @@
       "source": "https://arxiv.org/abs/2612.24328v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24328.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Reinforcement learning for reasoning models and agents increasingly assigns credit at fine temporal resolutions, assuming denser feedback accelerates learning. We show that this advantage depends on the fidelity of the value estimator at the resolution of credit assignment, and that no universal accuracy threshold determines when finer credit helps: errors with identical correlations to true transition values can have different structures, and the structure decides whether it helps. In controlled MDPs, the advantage of localized credit reverses as transition-value fidelity $ρ_{ΔV}$ decreases; at $ρ_{ΔV}=0.05$ it is significantly worse than critic-free outcome-level training in all eight environments. Two properties of the error, not captured by correlation, govern this reversal. Persistence: errors fixed throughout training do not average away and can bias the gradient. Structure: errors shared across states the estimator treats alike nearly double the fidelity fine-grained credit needs to pay off ($ρ_{ΔV}\\approx0.39$ to $0.77$). Using the GAE parameter $λ$ as the resolution dial, the optimal $λ$ shifts toward coarser credit as fidelity decreases in all eight environments; below the crossover, even coarse credit fails to beat critic-free training. On mathematical reasoning, a learned critic with state-value correlation 0.52 reaches a transition-value correlation of only 0.106 (95% CI [-0.004, 0.213]), a point estimate below the crossover range. Broad Monte Carlo branching needs 3.2-29.7 times as many interactions as critic-free training to reach the same performance in stochastic tabular worlds. Credit resolution should not exceed the fidelity the estimator can support at that resolution. The admissible resolution depends not on accuracy alone, but on the structure and persistence of the error and on the method it is compared against.",
       "matchedBy": [
@@ -639919,7 +639946,7 @@
       "source": "https://arxiv.org/abs/2612.27729v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27729.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Why are noise-to-image generative models hard to train? Why do the best ones need many sampling steps? Why does guidance help so much? We argue that these questions are connected through a single quantity, the Jacobian Energy (JE), which measures how much the noise-to-image map stretches. For a given noise, JE indicates how typical (close to the training set) the resulting image will be. Measured across many noises, a model's JE tracks how good the model is. JE rises when a model is trained for longer, made larger, sampled with more steps or guided. A model's JE also indicates how difficult one generative task is relative to another. The reason behind these connections is that generative modeling demands high JE. Turning a smooth, typically unimodal noise distribution into a multimodal data distribution demands a map that stretches sharply, such that nearby noises may need to map to very different images. The neural network that implements this map must meet that demand, but due to their smoothness bias, neural networks tend to prefer solutions with low JE. In other words, neural networks have a JE deficit, the difference between the JE the task demands and the JE the network supplies. This JE deficit applies to all push-forward generative models, and we observe it across one-step and multi-step diffusion, GANs, and Drifting models. We demonstrate that one can reduce the JE deficit and improve generation by 1) choosing low-JE noises, which repairs broken images; 2) using models that supply more JE, which generate better images; and 3) using data that demands less JE, which is easier to generate. Finally, by estimating how much stretch a latent space demands, we can predict which latent spaces will give better FID before any generator is trained.",
       "matchedBy": [
@@ -644070,7 +644097,7 @@
       "source": "https://arxiv.org/abs/2612.24837v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24837.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Reasoning over gigapixel whole-slide images (WSIs) requires acquiring diagnostic evidence across spatial locations and magnifications, while using each observation to decide what to inspect next. Existing WSI multimodal systems rely largely on fixed slide representations, predefined inspection workflows, or separate navigation modules, leaving evidence acquisition outside the learned reasoning policy. We introduce WholeSight, a framework that turns gigapixel WSIs into interactive training environments, enabling a single multimodal agent to learn evidence acquisition and reasoning jointly. Its spatially grounded, two-level interface supports question-guided regional search and observation-conditioned local inspection at higher magnification. The same environment supports supervised fine-tuning on tool-use trajectories followed by online reinforcement learning through the agent's own interactions, using task feedback without manually annotated regions. Across 2,956 questions spanning ten evaluation settings, WholeSight achieves 54.13% overall accuracy, outperforming the strongest evaluated WSI system of comparable scale by 11.10 percentage points. Adaptive inspection outperforms advance-planned inspection by 6.06 points, and the learned policy improves over its original backbone across every evaluation, including slides from outside the TCGA training cohort.",
       "matchedBy": [
@@ -644450,7 +644477,7 @@
       "source": "https://arxiv.org/abs/2612.27717v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27717.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLMs) can generate unrestricted activity descriptions, their predictions often reflect the broader scene or temporally adjacent events rather than the observed action. We introduce TICK (Telling Instants apart by Contrasting their Kin), a label-free reinforcement learning framework that learns activity recognition from unlabeled videos. TICK contrasts the support for generated hypotheses across moments of the same video. Focusing uses conditional likelihood and Sharpening uses contextual verification, both scored by a frozen copy of the model without external teachers. The resulting policy produces a single free-form prediction without additional inference-time computation. Trained on unlabeled exocentric video, TICK transfers zero-shot to three unseen egocentric datasets across five backbones from three model families (Qwen, GLM and MiMo), enabling a 4B model to outperform frozen models up to 122B. The same recipe also supports zero-shot exocentric-to-exocentric, egocentric-to-egocentric and egocentric-to-exocentric recognition from clean and noisy sources. It does so from both clean, scripted sources (Charades, Charades-Ego) and noisier, in-the-wild sources (ActivityNet, EgoLife), improving three egocentric datasets (EPIC-KITCHENS-100, GTEA Gaze, GTEA Gaze+) and two exocentric datasets (Breakfast, MPII Cooking 2). None of the test datasets contributes training videos or labels. TICK also reduces wrong-moment predictions from 26.6% to 19.0% and transfers to other recognition protocols and temporal-understanding benchmarks, with gains of up to 5.6 points on temporal tasks while preserving general multimodal capabilities. These results show that unlabeled video can teach VLMs to recognize specific actions without a label bank.",
       "matchedBy": [
@@ -644564,7 +644591,7 @@
       "source": "https://arxiv.org/abs/2612.26137v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26137.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase significantly disrupts downstream predictions and severely degrades accuracy. To address this limitation, we propose TideCache, the first training-free KV caching architecture specifically designed for insertion-deletion editing in variable-length DLMs. TideCache eliminates the two primary sources of cache staleness introduced by length modifications by applying an exact position correction that re-rotates the phase of each cached token to its updated index, alongside a content correction mechanism to refresh representations drifting from bidirectional context edits. Evaluated on two distinct regimes of variable-length generation, TideCache cuts generation FLOPs by up to 8.5$\\times$ while staying within 1.2 points of full recomputation on code infilling, and reduces edit-phase FLOPs by 3.5-4.2$\\times$ at a cost of at most 1.1 points on iterative editing.",
       "matchedBy": [
@@ -646400,7 +646427,7 @@
       "source": "https://arxiv.org/abs/2612.25006v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.25006.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Cross-view geo-localization is commonly learned by matching independently encoded global representations from paired training data, an approach that breaks down in a strictly zero-shot setting where no paired UAV-satellite images of the target region are available. To address this, we propose TokenGeo, a fully training-free framework that reformulates UAV-satellite retrieval as dense token-field matching over frozen foundation model features. First, a frozen feed-forward 3D model canonicalizes multi-frame UAV observations into a weak bird's-eye view, geometrically aligning the UAV token field with satellite imagery without any view synthesis training. Second, we construct a signed Differential Token Field (DTF) from final-layer DINO patch tokens, capturing locally distinctive semantic-textural changes that suppress the ambiguity caused by repetitive visual content. Finally, Reciprocal Correspondence Verification (RCV) and Neighborhood Displacement Consensus (NDC) are proposed to filter spurious matches, converting the dense affinity field into a reliable image-level retrieval score. Extensive experiments on University-1652, SUES-200, and UAV-VisLoc benchmarks demonstrate that TokenGeo achieves performance competitive with, and in several settings surpassing, fully supervised methods, while generalizing directly across datasets without retraining.",
       "matchedBy": [
@@ -646428,7 +646455,7 @@
       "source": "https://arxiv.org/abs/2612.25092v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.25092.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences. We instead use five common limits on the share of training-token occurrences assigned to rare types. At 10,000 steps, Standard BPE has larger rare-target gaps than Shifted and boundary-free BPE at every limit, on both corpora and in all three seeds. At the 1\\% limit on TinyStories, the gaps are 2.00, 0.44, and 0.47 nats per selected target, respectively. Both variants nevertheless have larger mean whole-validation per-target gaps at this horizon. On TinyStories spans labeled rare by one tokenizer but frequent by another, the larger gap per source byte is associated with the tokenizer using rare tokens. Fresh runs also show smaller rare-to-frequent relative parameter updates under Standard than Shifted BPE. Tokenization changes prediction units and modeled information, so these diagnostics neither rank common-text quality nor isolate a frequency mechanism. A smaller rare-target gap is therefore not, by itself, evidence of better optimization.",
       "matchedBy": [
@@ -646816,7 +646843,7 @@
       "source": "https://arxiv.org/abs/2612.27474v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27474.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in the field of deep learning. While frontier models have demonstrated WSP capabilities across multiple applications, a broad assessment of open-weight models on WSP is still missing. Our experiments entail network understanding, repairing, and writing tasks and cover 14 open-weight models with sizes between 30B and 550B parameters. We find no model that performs well across all evaluated WSP tasks. Besides some models that stand out for individual tasks, we find two key points that are essential to WSP capabilities in Large Language Model (LLM): 1. Offloading parts of the evaluation process to external tools substantially improves performance. 2. Large Language Model (LLM) finetuned for reasoning can achieve strong results, especially given a large token budget, often by performing extensive intermediate calculations.",
       "matchedBy": [
@@ -647546,7 +647573,7 @@
       "source": "https://arxiv.org/abs/2612.24808v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24808.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Analyzing performance properties in distributed systems is challenging, because probabilistic behavior and asynchronous concurrency is common. Existing approaches for modeling and analyzing these systems target narrow classes of properties, give approximate rather than sound guarantees, or do not scale to realistic systems. We present TOPSPIN, a probabilistic, asynchronous choreographic language for modeling and analyzing networked protocols. Channel distributions, which can be derived from measurements or models, describe the latency and other properties of the channels between participants. We develop an analysis pipeline that extracts relevant behavior as a probabilistic term, from which we compute a full distribution describing the system's behavior using one of three probabilistic inference backends: exact inference, Monte Carlo sampling, and an abstract interpreter. We evaluate TOPSPIN on benchmarks from prior work, case studies from the distributed systems literature, and two hidden communication systems. Our results suggest that TOPSPIN is capable of checking important performance properties for many practical distributed systems.",
       "matchedBy": [
@@ -647626,7 +647653,7 @@
       "source": "https://arxiv.org/abs/2612.27750v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27750.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see what is inside. In a nuclear glovebox, a wrong guess can send free liquid to a solid-waste drum or crush a fragile container. We built a robot that treats each VLM statement as a claim to check. It tests the claim with cheap physical probes and hands the container to a human operator when it is still unsure. One particle belief over container type, contents, fill and mass takes in four kinds of evidence: the VLM, a capacitive fingertip that senses contents through the wall, a 3 cm lift that weighs the container, and a sideways shake that makes free liquid slosh. Placement uses an asymmetric Bayes rule with a reject option. Seventeen robots, each one component apart from another, run in MuJoCo on the same 400 held-out scenes, with claims from a real VLM (Qwen3-VL-8B) on rendered images, and are compared with exact paired tests. Most of the safety comes from a strict limit on the solid drum: a robot forced to act on every container drops from 16.5% to 2.0% unsafe endings. Checking the VLM is safer than believing it (1.25% vs 3.5% unsafe, p = 0.004), but it costs autonomy: 77.25% of containers are handed over, nearly all of them metal. The shake works through any wall and lifts the share sorted without help from 21% to 53.5%, including 88 of 200 metal containers. A tabular credit-assignment learner, Visual Causal-chain Bookmarking (VCBM), learns when to probe and where to place from a final score alone. It matches the hand-written rule with fewer tests, and it can learn what quantised raw sensor readings mean without a physics model (44.5% sorted). The sensors are simulated with the same measurement equations the estimator uses, so these accuracies are an upper bound.",
       "matchedBy": [
@@ -647990,7 +648017,7 @@
       "source": "https://arxiv.org/abs/2612.24847v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24847.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Industrial robotic arms could broaden access to surgical robotics research, but whole-arm inverse kinematics can distribute orientation commands across redundant joints, producing undesirable proximal motion in confined multi-robot workspaces. This work compares two wrist-orientation strategies for teleoperation of a seven degrees-of-freedom (DoF) KUKA LBR iiwa 7 R800 using an Omega.7 haptic interface. Both modes use Cartesian differential inverse kinematics for translation. Mode 1 resolves orientation hierarchically within the approximate translational null space, whereas Mode 2 maps master pitch and roll directly to joints J6 and J7. Identical time-stamped master inputs were replayed from the same initial robot configuration. Mode 2 strongly reduced cross-axis and proximal joint motion during isolated rotations and substantially reduced J4 excursion during coupled translation - rotation, at the cost of increased translational tracking error. Hybrid direct mapping therefore provides predictable joint allocation, but sacrifices independent yaw control and automatic redistribution near joint limits. Future work will evaluate Cartesian accuracy, collision clearance, and independent yaw control and apply the system to study surgeon performance in complex teleoperation tasks.",
       "matchedBy": [
@@ -648180,7 +648207,7 @@
       "source": "https://arxiv.org/abs/2612.27511v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27511.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set. In fully coupled abrupt 4xCO2 simulations we show that SamudrACE2 approximately matches CM4.0's atmosphere and ocean response in 90-day rollouts. This is enabled by three key updates in SamudrACE2: 1) Combined training on pre-industrial control and 1%-increasing CO2 simulation outputs as well as training SamudrACE2's atmosphere component following Clark et al. (2026) to disentangle the effects of sea surface temperature and CO2. 2) Modifying SamudrACE2's ocean component to use residual prediction of the 3D potential temperature, resulting in a more accurate ocean thermodynamic evolution. 3) Enforcing global energy conservation via temperature corrections in both the atmosphere and the ocean, where the correction balances the energy flux at the ocean surface. Together these developments represent a new milestone in coupled global climate model emulation on the path toward CMIP DECK-readiness. However, deviations emerge in a 150-year abrupt 4xCO2 run, particularly in the vertical distribution of ocean heat uptake. During the first 20 years, SamudrACE2 warms the upper 300 m of the ocean too slowly and places excess heat between 300 m and 2000 m, suggesting that additional innovation may be necessary in training data, model architecture, and/or physical constraints for best generalizability.",
       "matchedBy": [
@@ -648790,7 +648817,7 @@
       "source": "https://arxiv.org/abs/2612.26808v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26808.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling from AI and from medicine can each contribute to one or more layers. Models of each layer, now mostly built and used separately, would first be coupled decision by decision and then integrated into one jointly learned model. The endgame is a model from which a digital twin can be made for each person and updated as their condition changes. On that twin, a treatment's outcome over days, months and years could be forecast before it is given. The same model could also be sampled as a virtual population or populated with a hospital's patients, staff and resources, to serve drug and device development, the training of clinicians, the testing of AI agents and the organization of care.",
       "matchedBy": [
@@ -650082,7 +650109,7 @@
       "source": "https://arxiv.org/abs/2612.24446v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24446.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Lexical-semantic resources are fundamental to multilingual natural language processing (NLP), yet existing resources often inadequately represent linguistic diversity due to incomplete lexical coverage, English-centric construction practices, and the limited representation of language- and culture-specific concepts and cross-lingual lexical gaps. This paper introduces a lexical-diversity-centric approach to multilingual resource development that explicitly models both lexical equivalence and untranslatability. We propose a hybrid, human-centered framework that integrates expert-sourcing with a scalable crowdsourcing methodology to systematically identify lexical gaps and equivalent lexicalizations. The framework adopts a bidirectional design that avoids reliance on English as a pivot language and is operationalized through LingoGap, a crowdsourcing platform developed specifically for this purpose. The approach is evaluated across linguistically diverse languages and dialects and multiple semantic domains, with a particular focus on kinship and basic-level categories. The experiments reveal substantial lexical variation not only across typologically distinct languages but also among closely related languages and dialects, demonstrating that linguistic relatedness does not necessarily imply lexical or conceptual equivalence. The resulting datasets contain thousands of explicitly identified lexical gaps and equivalent lexicalizations, while the crowdsourcing experiments consistently achieve high inter-annotator agreement. A complementary evaluation using DeepSeek-V3, Gemini 2.0 Flash, and GPT-4o shows that current large language models remain substantially less reliable than human annotators in identifying lexical gaps, frequently producing literal or semantically approximate translations rather than recognizing lexical untranslatability.",
       "matchedBy": [
@@ -651230,7 +651257,7 @@
       "source": "https://arxiv.org/abs/2612.27334v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27334.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.",
       "matchedBy": [
@@ -656586,7 +656613,7 @@
       "source": "https://arxiv.org/abs/2612.26920v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26920.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience. However, existing agents intervene open-loop, without anticipating the consequences of their corrections. Unverified corrections waste costly robot interaction and contaminate the replay buffer, trading sample efficiency for reduced human effort. We propose TrustIntervene, a closed-loop agentic intervention framework in which a hierarchical policy proposes corrections and a world model certifies them before execution. Specifically, we train RoleWorld, an action-conditioned world model that imagines the future as task-role masks with metric depth and estimates task progress. We then compose skills for stage recognition, progress recovery, and safe fallback into a training-free intervention hierarchy. Finally, the agent imagines each correction with RoleWorld and filters out those that would reduce progress and degrade task-role relations before execution. Experiments on six real-robot tasks show that TrustIntervene achieves the highest 93.8% task success rate and reduces the human intervention rate by 9.0%, substantially improving the training efficiency of real-world RL.",
       "matchedBy": [
@@ -657418,7 +657445,7 @@
       "source": "https://arxiv.org/abs/2612.24061v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24061.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Large language models are increasingly used for tutoring, making one-on-one instruction available at scale. Recent approaches optimize pedagogical behavior or dialogue outcomes, but their objectives do not distinguish learner reasoning from reasoning supplied by the tutor; assisted success can therefore be misread as learning. We introduce TutorForge, a self-calibrating multi-turn tutor that uses the history of assistance to decide when learner progress merits credit and what help to provide next. During each dialogue, frozen evaluators jointly examine each learner response and the preceding tutor assistance to verify correctness and attribute the underlying reasoning to the learner or tutor. Learner Cognitive Memory stores this evidence across turns, which TutorForge uses to reward independently produced progress, reduce help after independent success, and increase help after repeated failure; a separate safety gate penalizes answer disclosure. GRPO uses the resulting reward signal to update only the tutor. Experimental results on four public datasets demonstrate that TutorForge improves tutor helpfulness, behavioral safety, and independent problem solving. TutorForge-32B reaches frontier-model score ranges on MathTutorBench, EduBench, and TutorBench under the same benchmark-specific evaluators, while achieving the lowest average tutoring-harm rate among compared systems on SafeTutors.",
       "matchedBy": [
@@ -659870,7 +659897,7 @@
       "source": "https://arxiv.org/abs/2612.26134v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26134.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "To assess underreporting of intracranial hemorrhage on head CT in text generated by vision-language models, and whether the models' yes-or-no answer probabilities can recover unreported hemorrhages. We used two public datasets of non-contrast head CT: 490 CQ500 examinations (205 with hemorrhage) and 500 randomly sampled RSNA examinations (200 with hemorrhage). A three-dimensional head CT model (NeuroVFM-LLM) and two slice-based general medical models (MedGemma 2 26B and E4B) produced a free-text report, an answer to a direct question about hemorrhage, and a binary score, the probability of answering yes rather than no. Thresholds were set by fivefold cross-validation within each dataset. Free-text reports were highly specific (CQ500, 93.3%-99.6%; RSNA, 89.0%-98.7%) but insensitive (NeuroVFM-LLM, MedGemma 2 26B, and E4B: 62.0%, 46.3%, and 4.4% in CQ500; 66.5%, 55.0%, and 16.0% in RSNA). Where neither text output reported hemorrhage, the score ranked hemorrhages higher (area under the receiver operating characteristic curve, 0.666-0.688 in CQ500 and 0.692-0.736 in RSNA). Targeting at most 10 additional false-positive results per 100 examinations without hemorrhage, the score recovered 25.5%-44.9% of free-text misses in CQ500 and 34.5%-56.7% in RSNA. Generated text applied a fixed decision and discarded ranking information that the same models provided. The probabilities were poorly calibrated, so thresholds must be set in the population of use. Generated text of dedicated and general models underreported intracranial hemorrhage; ranking examinations by the probability of a yes answer recovered part of the unreported hemorrhages at a limited cost in false-positive results.",
       "matchedBy": [
@@ -660194,7 +660221,7 @@
       "source": "https://arxiv.org/abs/2612.27576v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27576.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Traditional recommender systems generate lists of the most relevant items for a user's profile and may omit less prominent aspects of the user's preferences. Calibrated recommender systems address this issue by using the user's preference distribution as the target of the recommendation list. Along a calibrated recommendation pipeline, each user is represented by three G-dimensional distributions, where G is the number of genres: the preference distribution, the candidate-item distribution, and the distribution of the recommendation list. This paper investigates the structure of these distributions. We fit fifteen labeling models on the preference distributions of three movie datasets, project the users of every later stage onto the groups found on the preferences, and assess group preservation with matching-invariant measures, of which the ARI and the AMI are also chance-corrected, cohesion with the Silhouette coefficient, and reproducibility across folds, with dispersion and approximate statistical tests over five folds. The genre distributions show a weak and coarse structure: almost all partition and mixture models find two to four groups with a Silhouette of at most 0.32, reproducible for partition models on the larger datasets and dominated by the presence of rare single-genre categories. After candidate generation, the users' assignments to the preference groups agree only at chance level and concentrate in one group, although the users do not always become more similar; the uncalibrated top-10 list does not recover the assignments, and calibration restores a large part of them, to an extent that depends on the recommender, while, with the divergence used, calibration weights from 0.1 to 1.0 replace part of the recommended items but keep the genres of the lists and their miscalibration, and have no further structural effect.",
       "matchedBy": [
@@ -663070,7 +663097,7 @@
       "source": "https://arxiv.org/abs/2612.24726v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24726.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Reasoning-enhanced multimodal embedding introduces chain-of-thought (CoT) into multimodal encoding to improve embedding quality. However, the semantic plausibility of a reasoning step does not guarantee incremental discriminative utility, leaving critical deductions difficult to distinguish from redundant elaboration without intervention. Moreover, trajectory-level supervision reinforces these steps collectively, leaving reasoning selection and token-level updates weakly aligned with representation utility. We propose Causal-R1, a causal-intervention-guided framework that connects CoT refinement with fine-grained credit assignment. First, step-level attention masking measures changes in positive alignment to guide the pruning of low-utility reasoning. Constrained local rewriting and full-chain re-encoding construct concise supervision with controlled utility loss. Second, we perturb the final embedding and backtrace the positive-alignment signal to estimate token-level sensitivity. These dependence-based attribution scores redistribute sequence-level advantages, preserving the optimization direction provided by retrieval rewards while adjusting update strength according to token importance. Experiments on MMEB-V2 and MRMR show improved representation quality with shorter reasoning and lower inference latency.",
       "matchedBy": [
@@ -663288,7 +663315,7 @@
       "source": "https://arxiv.org/abs/2612.26218v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26218.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Measuring the 3D shape of an object that moves significantly during a single structured-light scan is challenging. Resulting mixed measured signals are hard to disentangle, which can be resolved by measuring fast. We present a stereo system for reduced measurement speed in which two event cameras observe a projected contrast edge sweeping across the scene. The system reconstructs valid 4D (3D+time) points with subscan-resolved timestamps even under strong subscan object motion. A rolling-shutter-like effect on these points is compensated using an estimated object trajectory, tested with constant linear motion. Over part of the tested range, reducing the scanning frequency improved agreement with a static reference for the event-based system, while agreement generally deteriorated for a comparative frame-based system.",
       "matchedBy": [
@@ -665806,7 +665833,7 @@
       "source": "https://arxiv.org/abs/2612.23818v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.23818.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Text-embedding models for routing and filtering documents are often chosen with the Massive Text Embedding Benchmark (MTEB). Its classification tasks score a model by training a logistic-regression probe with a fixed $\\ell_2$ penalty on a few frozen vectors per class, and rescaling the vectors by $c$ is equivalent to dividing that penalty by $c^2$. An audit of the 254 English models with all classification scores finds 58 that return unnormalised vectors by their configuration and 7 more that probably do. Thirty-seven of them were re-scored through the benchmark's own pipeline with each vector normalised to unit length (83% of official task scores reproduce within half a point). At unit length, Banking77 accuracy falls for all 37 models and TweetSentimentExtraction accuracy rises for 35. In the seven-task classification ranking, Kendall's $τ_b$ is 0.955 and 715 model pairs swap order. Thirty of the 37 models fall, by up to 58 places, and six of the seven that rise are static word-embedding models; the best-ranked of the 37 is 79th. In a 115-model subset, 34 of 37 rank changes keep their sign at ten times unit length and 21 at one tenth. On the Polish suite (30 models re-scored), $τ_b$ is 0.928, supportive only, as just 76% of official scores reproduce. Standardising features before the probe makes it invariant to global scale; its scores are a median 0.37 points below the official probe's. Users should check whether each model normalises its output.",
       "matchedBy": [
@@ -669344,7 +669371,7 @@
       "source": "https://arxiv.org/abs/2612.24496v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24496.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Pretrained vision-language models can be adapted to classify potato leaf images using image-diagnosis pairs. We test whether adding generated visual observations to those pairs improves Early Blight versus Late Blight classification. We fine-tuned Gemma 4 26-a4b, Mistral Small 3.1 24B, and Qwen3.8-27B with diagnosis-only targets and with label-blind structured observations plus diagnosis. All six runs used the same image partitions and diagnosis prompt. On 466 held-out images, diagnosis-only accuracy after removing enclosing JSON fences was 97.85%, 96.57%, and 74.46%, respectively. Adding structured observations reduced accuracy by 1.72, 10.09, and 18.45 percentage points, with most of the additional errors in Mistral and all additional errors in Qwen occurring on Late Blight images. Strict JSON parsing reversed the Gemma comparison because of output formatting. A five-condition Gemma ablation further compared free-form captions, grounded observations, and differential reasoning. In a separate four-model benchmark using the Stage 3 reasoning prompt, Gemma led with 92.06% strict binary accuracy. An automated audit of 2,684 claims in 150 selected records characterized the evidence quality of the instruction corpus. Across the tested models, generated observations provided no accuracy gain after fence removal under the shared diagnosis prompt. The results characterize one seed and test split.",
       "matchedBy": [
@@ -671216,7 +671243,7 @@
       "source": "https://arxiv.org/abs/2612.27420v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27420.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "High-quality search results are essential for fulfilling user intent. In Pinterest's search stack, semantic relevance scores are used during ranking and blending to maintain the overall quality of the search feed. This paper focuses on improving text-to-image relevance modeling to enhance search feed relevance. Prior production approaches use Large Language Models (LLMs) without visual grounding as relevance judges, then distill their predictions into lightweight bi-encoder student models to satisfy strict latency constraints. However, LLMs lack direct image understanding for text-to-image relevance scoring and fail to capture visual attributes that are essential for assessing query-Pin relevance. Bi-encoder models also have limited capacity to capture fine-grained interactions between queries and Pin content. To address these limitations, we propose a production-scale search relevance framework that fine-tunes a Vision-Language Model (VLM) as an offline multimodal judge and distills its graded predictions into a cross-encoder student that jointly encodes the query and Pin textual metadata with serving optimizations to meet production latency and scalability requirements. The proposed framework greatly improves relevance scoring quality, especially for complex multi-attribute queries. Extensive offline experiments and online A/B tests demonstrate major improvements in search feed relevance metrics. The framework has been successfully deployed on Pinterest search.",
       "matchedBy": [
@@ -674386,7 +674413,7 @@
       "source": "https://arxiv.org/abs/2612.24990v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24990.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Supervised in-context reinforcement learning (ICRL) agents--such as Algorithm Distillation (AD), Decision-Pretrained Transformers (DPT), and Recurrent Algorithm Distillation (RAD)--invoke a sequence model at every control step, even when consecutive actions rely on the same task information. We ask what happens when a context model trained purely on offline action trajectories produces an executable policy in weight space rather than a single action, and how long that policy can act independently between refreshes. In Weight-Space In-Context Reinforcement Learning, a frozen experience encoder maps raw interaction history (s,a,r) into the parameters of a lightweight native MLP policy--unifying Folded Concat, Foldable FiLM, and Residual Full-Weight Linear Hypernetworks without critics or saved teacher weights. Across 135 sealed unseen tasks in three continuous-control suites (5 meta-seeds), Periodic FiLM outperforms matched Action-DPT while achieving 47x-60x faster serial control (24x-44x including simulation), and also exceeds Streaming DPT, RAD (32x-38x faster serial control), Action-AD, and multi-task BC; on Meta-World ML1 reach-v3 (50 unseen goals), Frozen FiLM reaches 53.0% success versus 37.7% for RAD and 32.3% for DPT. We further uncover two surprising empirical phenomena: (i) optimal refresh frequency reverses across regimes--a single update suffices on stationary HalfCheetah-Dynamics, whereas frequent updates are vital for sparse-reward exploration; and (ii) Offline Likelihood-Control Misalignment, whereby standard validation-NLL checkpoint selection reverses the ranking between a full-weight generator and Action-DPT on HalfCheetah-Velocity. Finally, generated native policies initialize unmodified online PPO directly with zero extra distillation, beating post-hoc DPT distillation on all four continuation suites.",
       "matchedBy": [
@@ -675778,7 +675805,7 @@
       "source": "https://arxiv.org/abs/2612.27032v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27032.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Information retrieval (IR) research is shaped by the normative values, political ideologies, and sociotechnical imaginaries of its research community. In this work, we systemically analyze the accepted papers at the ECIR 2026 IR-for-Good Track to elicit and understand what the IR-for-Good community values and relevant community norms. Our analysis reveal that the IR-for-Good community value a large set of desirable system behaviours and social outcomes. However, we also find that this work is largely depoliticized and conducted through technocentric lenses by researchers who are most commonly affiliated with well-funded institutions in the Global North.",
       "matchedBy": [
@@ -675912,7 +675939,7 @@
       "source": "https://arxiv.org/abs/2612.24347v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24347.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Large language models (LLMs) are increasingly used in psychological research as stand-ins for human participants and as respondents to psychological tests. Such uses assume that LLM answers follow human response patterns, do not depend on the test's language and repeat when the test is repeated. To test these assumptions, 27 LLMs completed two social dominance orientation scales (SDO6 and SDO7(s)) and the Very Short Authoritarianism scale (VSA), with SDO6 also in Chinese, and 21 completed the Reading the Mind in the Eyes Test (RMET). Every item was presented five times in separate requests without conversation history. On average, the models rejected group-based hierarchy, more strongly than the human samples cited, and leaned slightly against authoritarianism; RMET accuracy (74%) was close to a published adult mean (equivalence not established). However, attitude scores varied less across models than across people, and responses to 11 of the 36 RMET items would not have met the criteria used to select the items for people. SDO6 scores were higher in Chinese than in English for 26 of 27 models (1.79 versus 1.48 on a 1-7 scale), mainly because answers became less extreme rather than changing side. Although standard reliability coefficients were mostly high, one in five model-item pairs changed answer at least once. Conclusions about the models as a group held in every administration, whereas some model rankings, language differences for individual models and answers to single items did not. For psychological measurement, high reliability coefficients therefore do not establish that answers repeat, and a single administration may not characterise an individual model. Research that uses LLMs in place of human participants, or that measures attitudes in LLMs, should state whether each claim concerns models as a group, one model or one item, and repeat administrations before drawing it.",
       "matchedBy": [
@@ -676752,7 +676779,7 @@
       "source": "https://arxiv.org/abs/2612.26012v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26012.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts. Like the quantity $σ$, which compares two unmasking orders of a masked language model, it uses only part of the values that a model gives for a text. We treat the log-probabilities per token of all 24 arrangements of the four sentences A, B, C and D of a written text as an arrangement profile, and split the profiles of autoregressive and masked language models into four parts by the exchange of the unmasking order and by the reversal of the arrangement. Every quantity made from the block-level entropy production uses only the reversal-antisymmetric parts, and the reversal-symmetric parts correspond to the frenesy of stochastic thermodynamics. In the reversal-antisymmetric parts, the cyclic contrast, which measures directed adjacency of the sentences, carried most of the separation of causal texts from non-causal texts. The reversal-symmetric parts separated them nearly as well, also across corpus groups, through the adjacency of consecutive sentences and the splitting of sentences B, C and D by sentence A. Separating causal texts from non-causal texts is therefore not specific to the part that the entropy production uses. Word overlap between sentences did not explain the adjacency of consecutive sentences, but it alone separated the causal and the non-causal texts of one of the corpora almost perfectly, so that such a control without a language model should accompany any quantity proposed to separate causal texts from non-causal texts.",
       "matchedBy": [
@@ -677320,7 +677347,7 @@
       "source": "https://arxiv.org/abs/2612.26173v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26173.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Wheat stripe rust causes significant yield losses worldwide, yet resistance assessment in breeding trials relies on labor-intensive manual scoring. We developed WheatCruiser, an autonomous field phenotyping platform integrating a high-clearance chassis, real-time kinematic (RTK) navigation, and an independent scanning mechanism for plot-level hyperspectral imaging under controlled illumination at night. Across 14 dates, WheatCruiser surveyed 312 plots along predefined routes and acquired 4318 hyperspectral measurements (98.9\\% of scheduled acquisitions). The normalized difference vegetation index (NDVI) declined more strongly in inoculated plots with higher disease index (DI) values but remained relatively stable in fungicide-protected plots. DI was estimated using ridge regression with normalized paired spectral differences from 151 matched plot pairs across four dates and repeated nested genotype-blocked cross-validation. The full-range hyperspectral model (500 to 1650 nm) achieved the highest predictive performance ($R^2 = 0.832$, RMSE $= 11.80$), compared with five-band unmanned aerial vehicle (UAV) multispectral data ($R^2 = 0.766$, RMSE $= 13.93$). Minimum redundancy maximum relevance (mRMR) selected a median of 30 visible and near-infrared wavelengths, achieving accuracy comparable to that using all wavelengths in this range. Models using spectra from inoculated plots alone performed similarly to those using paired spectral differences. WheatCruiser enables temporal monitoring of stripe rust resistance, offering greater mobility than fixed gantry systems. Its ground-based operation and controlled illumination support broad-range hyperspectral acquisition, providing a versatile platform for field phenotyping of multiple plant traits in breeding trials.",
       "matchedBy": [
@@ -677484,7 +677511,7 @@
       "source": "https://arxiv.org/abs/2612.26098v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26098.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attempt still matter? We compare an incorrect attempt on the same problem with an equally long attempt on another problem. On 63 MATH development questions, a GRPO-trained Qwen3-4B solver loses 20.63 accuracy points when the unrelated attempt is replaced by the same-problem error. We introduce Markov-Consistent Policy Optimization (MPO). It replays a successful continuation twice and trains the policy exposed to the error to match its predictions with the draft removed. At equal generation budgets, MPO reduces this difference to 8.33 points, primarily by improving accuracy with same-problem errors. On a second development panel the direction agrees, with an interval that includes zero. On public Minerva problems, accuracy improves with and without the draft, yet the gap grows. These results distinguish progress in solving problems from progress in ignoring obsolete evidence.",
       "matchedBy": [
@@ -677536,7 +677563,7 @@
       "source": "https://arxiv.org/abs/2612.26129v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26129.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Visual-token compression improves the efficiency of large vision-language models (LVLMs), but also changes which adversarial evidence reaches the language model. Targeted attacks optimized over the full token set often encode target semantics through co-adapted local perturbation units. Compression suppresses part of this evidence and removes the cooperative effects between suppressed and retained units, thereby reducing attack robustness and transferability. To further investigate the security risks faced by LVLMs under visual-token compression, we formulate local perturbation units as players in a cooperative game and use Shapley interaction to quantify their contributions and dependencies within the perturbation coalition. Meanwhile, our analysis reveals that, even after controlling for full-token attack strength and the adversarial evidence retained after compression, stronger inter-unit interaction consistently corresponds to a larger compression-induced drop in attack effectiveness. We therefore propose a new compression-robust attack, Partial-Evidence Robustness through Interaction Suppression and Tail Optimization (PERSIST). PERSIST aligns pixel perturbation units with the surrogate token grid, reduces their endpoint marginal discrepancy, and optimizes a sampled tail-risk objective over partial-evidence configurations. The resulting attack encourages each perturbation unit to encode independently useful target evidence, without observing the victim compressor, retained tokens, or token budget. Our findings demonstrate that compression-robust adversarial evidence can transfer across unknown deployment configurations, revealing a practical security risk for efficiently deployed LVLMs. The code is available at https://github.com/LYF199903/PERSIST",
       "matchedBy": [
@@ -682020,7 +682047,7 @@
       "source": "https://arxiv.org/abs/2612.24649v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24649.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "As LLMs become negotiation agents, model choice can shape who gains and who concedes. We ask whether these bargaining asymmetries are predicted by functional Theory-of-Mind-like behavior: not whether a model can describe beliefs, but whether its actions align with recursive opponent modeling over hidden goals and likely responses. We study this in Colored Trails, a controlled mixed-motive negotiation game with private goals, observable resources, and an established hierarchy of computational ToM agents. For each LLM action trace, passive shadow agents implementing ToM0, ToM1, ToM2, and random strategies compute action likelihoods; Random Effects Bayesian Model Selection identifies the best-fitting recursive profile. The inferred profiles reveal consequential asymmetries. GPT-OSS and Claude-Sonnet-4.6 are best explained by first-order ToM-like strategies, while Gemini-2.5-Pro is consistently best explained by a second-order ToM-like strategy. On diagnostic boards, after paired invalid-board exclusions, Gemini reaches the high-payoff trade in 84/94 valid games against a ToM1 baseline, compared to 35/94 for Claude. In direct Gemini-Claude diagnostic matchups, Gemini obtains 383.23 average utility gain, while Claude obtains only 79.66. These results show that ToM-like behavioral profiles can predict bargaining power between LLM negotiators. Our code is publicly available at https://github.com/petervdbempt/Theory-of-Mind-in-LLMs",
       "matchedBy": [
@@ -682312,7 +682339,7 @@
       "source": "https://arxiv.org/abs/2612.24920v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24920.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning required for operational decision-making. Recent evaluations on benchmarks like GeoBench-VLM highlight this shortcoming: even state-of-the-art models show low accuracy and frequently struggle with tasks requiring precise numerical reasoning and domain-specific knowledge, such as object counting, crop-type classification, and assessing vegetation health. These limitations stem from their static, monolithic inference pipeline, which prevents adaptive analysis and error correction. To address these limitations, we introduce GeoScout-Agent, an autonomous agentic framework designed to overcome these constraints by coupling GPT-5-mini's tool capabilities. The system built upon LangChain dynamically invokes code execution, progressive zooming, sharpening, and external context verification, while DINOv3 and SAM3 provide zero-shot segmentation and high-quality feature extraction for richer LLM context. This coordinated framework enables the model to iteratively decompose, validate, and refine its predictions rather than relying on a single forward pass. Evaluated on GeoBench-VLM, our approach achieves substantial gains over standard VLM baselines. GeoScout-Agent consistently resolves intermediate failures, improves geospatial understanding, and achieves a relative 17.3% improvement across the evaluated tasks over the baseline approach.",
       "matchedBy": [
@@ -683498,7 +683525,7 @@
       "source": "https://arxiv.org/abs/2612.26242v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.26242.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Music search queries are often ambiguous: \"red\" could be a song, an album, or an artist, depending on the user's intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user's history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades gracefully when no history is available. Online A/B testing on the US storefront yields +0.26% overall conversion and +0.56% on affected sessions, and the mechanism now runs worldwide.",
       "matchedBy": [
@@ -683524,7 +683551,7 @@
       "source": "https://arxiv.org/abs/2612.24012v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.24012.jpg",
       "firstSeenAt": "2026-12-16T10:23:33.235Z",
       "summary": "Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggregate communication costs do not identify the limiting resource or the optimization that addresses it. We introduce boundness, a per-node attribution of wall-clock time to compute, memory, network transmission, network latency, and synchronization. A trace-driven discrete-event fabric simulator computes this attribution using published microbenchmarks, with wafer router measurements as a reference and checks against production deployments. We replay DeepSeek-V3 decode from a System-on-Wafer (SoW) network-on-chip (NoC) to rack-, pod-, and cluster-scale networks, and four additional MoE models on the SoW. The attribution yields an accounting law with three levers for fabric sizing. Replicating the always-on shared expert removes a structural serialization bottleneck. Dispatch choice affects transmission time; we compare point-to-point all-to-all, all-gather, and router-level multicast. Speculative decoding amortizes the latency term over the mean accepted length. Bandwidth sensitivity depends on batch size: small batches gain little from wider links, while large batches benefit until memory limits performance, spanning 2.0 to 167 ktoken/s on one 2\\,TB/s SoW fabric. MoE layers dominate fabric time, identifying where interconnect improvements can reduce decode time.",
       "matchedBy": [
@@ -684030,7 +684057,7 @@
       "source": "https://arxiv.org/abs/2612.25800v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.25800.jpg",
       "firstSeenAt": "2026-12-17T03:14:40.713Z",
       "summary": "Papers on serving many LoRA adapters over one base model usually report gains against \"vLLM\". A companion study of 62 such papers (arXiv:2611.35270) found that the label covers several unlike configurations. Here we go from reading to running: we execute the vLLM baselines shipped in the artifacts of two widely cited systems, read the code of a third, and measure how much the baseline configuration and the vLLM release under it move the result. We do not re-run any proposed system and make no claim about its reported advantage. First, the three artifacts, built on vLLM releases that could not serve adapters natively, use three different stand-ins for a vLLM multi-adapter baseline, and each runs base-model computation only. Second, one artifact's baseline launcher depends on how one vLLM function accounts for GPU memory: it starts every published configuration up to vLLM 0.2.4, and on 0.2.5, released after the paper, it fails or starts a worker that returns empty responses which the client counts as served. The same client times the first response chunk on a streaming endpoint for the proposed system and a non-streaming one for the baseline; the paper's throughput comparison is unaffected, but the baseline's attainment field is 5-10x lower than with streaming. Third, on a fixed workload (Qwen3-8B, A100 80 GB, vLLM 0.34.0, 128 adapters), baseline configuration alone moves goodput by up to 1.4x among 16-128 adapter slots, by more than 7x against the engine's default of one slot (one seed), and by about 2.6-3.7x between a bare base model and native multi-adapter serving; at two adapters, merged copies are below native serving without the MPS daemon (0.70-0.72x) and above it with the daemon (1.10-1.20x). We release scripts, logs and a short protocol for stating a vLLM baseline so that it can be re-run.",
       "matchedBy": [
@@ -689154,7 +689181,7 @@
       "source": "https://arxiv.org/abs/2612.27170v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27170.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introduce L1FT ($L_1$-based one-step fine-tuning), a simple fine-tuning recipe that turns pretrained WAMs from iterative action denoising to one-pass prediction. L1FT directly supervises one-step denoised actions with only an $L_1$ loss against demonstrated action chunks. It retains the architecture, task conditioning, and non-action training objectives, without relying on teacher distillation or additional critic models. We evaluate L1FT on FastWAM, ImageWAM, and FasterWAM, where multi-step action denoising dominates the inference time. On LIBERO and RoboTwin 2.0, L1FT matches or exceeds all three models' original multi-step success rates with one-pass action prediction. On RoboTwin 2.0, it improves success over native one-step denoising by 22.2, 57.4, and 24.6 percentage points, respectively, and achieves 3.3$\\sim$4.3$\\times$ speedups over the original multi-step policies. With hardware acceleration, the speedup further becomes 15.6$\\sim$24.4$\\times$ (I/O excluded). Real-world dynamic grasping results with FastWAM also support L1FT's ability to replace iterative action denoising with one-pass prediction while preserving task success. Project page: https://haodong2000.github.io/L1FT.",
       "matchedBy": [
@@ -689788,7 +689815,7 @@
       "source": "https://arxiv.org/abs/2612.27669v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.27669.jpg",
       "firstSeenAt": "2026-12-18T02:17:29.926Z",
       "summary": "Document Image Quality Assessment (DIQA) estimates how readable a captured document page is. Existing methods score the image itself, with handcrafted features from the pixels, a quality regressor trained on labels, or a vision-language model (VLM) prompted to rate the image. Instead of scoring the image, we ask the model to read the page and judge the reliability of that transcription from the model's own internal signals as it generates it. We hypothesize that a VLM asked simply to transcribe a page already encodes how readable that page is. One normal transcription pass yields per-token output confidence, image attention, and layer-wise signals, each reduced to one score per image, with no quality head trained, no labels at inference, and no rating prompted. We evaluate on SmartDocQA, choosing every configuration on a small labeled development split and building the readability label from three current open-weight readers. Pooling all test images, the model's output confidence over its first 128 generated tokens reaches a Spearman correlation of 0.77, above the same model's prompted quality rating (0.45) and close to a frontier model's rating (0.73). An equal-weight average of four internal signals reaches 0.86. Across six open models, output confidence is the most stable signal (0.65 to 0.81). We also find that the OCR-accuracy label shipped with the benchmark was produced by OCR engines run when it was released in 2015, and every zero-shot method, ours and prompted ratings alike, scores low against it (SRCC 0.23 to 0.46). Current readers recover more than half of the text on pages the shipped label scores zero, so we re-ground the label on current readers.",
       "matchedBy": [
