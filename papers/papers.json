@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:38:38.551Z",
+  "generatedAt": "2026-12-20T01:54:18.886Z",
   "sourceStats": {
     "seed": 24388,
     "paperswithcode": 540,
@@ -7,7 +7,7 @@
     "huggingface": 58,
     "alphaxiv": 20,
     "twitterSignals": 0,
-    "total": 24388
+    "total": 24392
   },
   "papers": [
     {
@@ -769,6 +769,32 @@
       "project": "",
       "thumbnail": "./thumbs/2610.36848.jpg",
       "firstSeenAt": "2026-10-28T02:13:08.933Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 96,
+      "paper": "https://www.alphaxiv.org/abs/2612.expanding-safeguards-ai-research",
+      "source": "https://www.alphaxiv.org/abs/2612.expanding-safeguards-ai-research",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-20T01:54:18.886Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -6837,6 +6863,32 @@
       "sources": [
         "paperswithcode",
         "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.beyond-the-words",
+      "title": "Beyond the Words: A Continuous View of Language Generation",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 94,
+      "paper": "https://www.alphaxiv.org/abs/2612.beyond-the-words",
+      "source": "https://www.alphaxiv.org/abs/2612.beyond-the-words",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
         "alphaxiv"
       ],
       "category": "Language Modeling",
@@ -14642,6 +14694,34 @@
       ]
     },
     {
+      "id": "2612.29267",
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "authors": "Chuye Hong, Qiayuan Liao, Koushil Sreenath",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 92,
+      "paper": "https://arxiv.org/abs/2612.29267",
+      "source": "https://www.alphaxiv.org/abs/2612.29267",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29267.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2606.20679",
       "title": "MemoryVAM: Integrating Memory into Video Action Model for Robot Manipulation",
       "authors": "",
@@ -21082,34 +21162,6 @@
       ]
     },
     {
-      "id": "2612.29267",
-      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
-      "authors": "Chuye Hong, Qiayuan Liao, Koushil Sreenath",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 90,
-      "paper": "https://arxiv.org/abs/2612.29267",
-      "source": "https://www.alphaxiv.org/abs/2612.29267",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29267.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2609.37053",
       "title": "MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows",
       "authors": "",
@@ -25358,6 +25410,37 @@
       ]
     },
     {
+      "id": "2612.28759",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems",
+      "authors": "Max Ruiz Luyten, Rahul Duggal, Tomas Pfister, Mihaela van der Schaar, Jinsung Yoon",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 89,
+      "paper": "https://arxiv.org/abs/2612.28759",
+      "source": "https://www.alphaxiv.org/abs/2612.28759",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.28759.jpg",
+      "firstSeenAt": "2026-12-20T01:54:18.886Z",
+      "summary": "Modern backbones let optimized single-agent systems match or beat multi-agent systems at equal test-time compute. Single agents usually cost less and run faster—up to 3× cheaper and 3× lower median latency—while multi-agent gains appear mainly on older or weaker models.",
+      "matchedBy": [
+        "papers with code",
+        "Coding Agents",
+        "Deep Research Agents",
+        "Multi-Agent Systems",
+        "Reasoning",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2609.11716",
       "title": "Why Does Post-Training Quantization Work?",
       "authors": "",
@@ -25736,32 +25819,6 @@
       "category": "Serving",
       "categories": [
         "Serving"
-      ]
-    },
-    {
-      "id": "2612.beyond-the-words",
-      "title": "Beyond the Words: A Continuous View of Language Generation",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 88,
-      "paper": "https://www.alphaxiv.org/abs/2612.beyond-the-words",
-      "source": "https://www.alphaxiv.org/abs/2612.beyond-the-words",
-      "code": "",
-      "project": "",
-      "thumbnail": "",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
       ]
     },
     {
@@ -27913,6 +27970,32 @@
       ]
     },
     {
+      "id": "2612.29341",
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 88,
+      "paper": "https://arxiv.org/abs/2612.29341",
+      "source": "https://www.alphaxiv.org/abs/2612.29341",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29341.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2610.26754",
       "title": "TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning",
       "authors": "Liana Patel, Rishabh Ranjan, Ion Stoica, Matei Zaharia, Carlos Guestrin",
@@ -28853,6 +28936,39 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "authors": "Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Xinshuo Weng",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 87,
+      "paper": "https://arxiv.org/abs/2612.29367",
+      "source": "https://www.alphaxiv.org/abs/2612.29367",
+      "code": "",
+      "project": "https://zsh2000",
+      "thumbnail": "./thumbs/2612.29367.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+      "matchedBy": [
+        "papers with code",
+        "Autonomous Driving",
+        "Video generation",
+        "World Models",
+        "Chain-of-Thought (CoT)",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
       ]
     },
     {
@@ -32455,6 +32571,34 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.29386",
+      "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+      "authors": "Antoine Guédon, Nicolas Dufour, Thibaut Loiseau, Angjoo Kanazawa",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 86,
+      "paper": "https://arxiv.org/abs/2612.29386",
+      "source": "https://www.alphaxiv.org/abs/2612.29386",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29386.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent, plausible 3D scene, resolving geometric uncertainty once at the scene level. Second, conditioned on this latent, a point flow samples any number of 3D points on the encoded surface, avoiding the blur of deterministic decoders and the closing artifacts of implicit level sets. Finally, an image-conditioned generative mesher turns the sampled points into a detailed mesh. Across eight indoor and outdoor benchmarks from 1 to 16 views, LatentSurflo surpasses all global and scene-completion methods in accuracy and surface sharpness while substantially outperforming per-view pointmap models in completeness.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
       ]
     },
     {
@@ -37479,7 +37623,7 @@
       "published": "2026-12-17",
       "score": 84,
       "paper": "https://arxiv.org/abs/2612.29449",
-      "source": "https://www.alphaxiv.org/abs/2612.29449",
+      "source": "https://huggingface.co/papers/2612.29449",
       "code": "",
       "project": "https://yubel426",
       "thumbnail": "./thumbs/2612.29449.jpg",
@@ -42244,6 +42388,38 @@
       ]
     },
     {
+      "id": "2612.27713",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "authors": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 83,
+      "paper": "https://arxiv.org/abs/2612.27713",
+      "source": "https://www.alphaxiv.org/abs/2612.27713",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.27713.jpg",
+      "firstSeenAt": "2026-12-18T02:17:29.926Z",
+      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "papers with code",
+        "Coding Agents",
+        "Reinforcement Learning"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2611.08209",
       "title": "RoboARCade: Benchmarking Agentic Robot Control",
       "authors": "Satvik Sharma, Hengyuan Hu, Mihika Kamat, Dorsa Sadigh, Jeannette Bohg",
@@ -42794,32 +42970,6 @@
       "project": "",
       "thumbnail": "./thumbs/2612.17313.jpg",
       "firstSeenAt": "2026-12-12T12:29:04.943Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.29341",
-      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 83,
-      "paper": "https://arxiv.org/abs/2612.29341",
-      "source": "https://www.alphaxiv.org/abs/2612.29341",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29341.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -44784,38 +44934,6 @@
       "category": "Vision/Multimodal",
       "categories": [
         "Vision/Multimodal"
-      ]
-    },
-    {
-      "id": "2612.27713",
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "authors": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 82,
-      "paper": "https://arxiv.org/abs/2612.27713",
-      "source": "https://www.alphaxiv.org/abs/2612.27713",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.27713.jpg",
-      "firstSeenAt": "2026-12-18T02:17:29.926Z",
-      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "papers with code",
-        "Coding Agents",
-        "Reinforcement Learning"
-      ],
-      "sources": [
-        "arxiv",
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
       ]
     },
     {
@@ -48344,6 +48462,37 @@
       ]
     },
     {
+      "id": "2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "authors": "Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 81,
+      "paper": "https://arxiv.org/abs/2612.29375",
+      "source": "https://www.alphaxiv.org/abs/2612.29375",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29375.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "frontier training",
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2507.00603",
       "title": "World4Drive: End-to-End Autonomous Driving via Intention-aware Physical Latent World Model",
       "authors": "Yupeng Zheng, Pengxuan Yang, Zebin Xing, Qichao Zhang, Yuhang Zheng, Yinfeng Gao, Pengfei Li, Teng Zhang, Zhongpu Xia, Peng Jia, XianPeng Lang, Dongbin Zhao",
@@ -49784,6 +49933,36 @@
       "categories": [
         "Language Modeling",
         "Frontier Training",
+        "Serving"
+      ]
+    },
+    {
+      "id": "2612.29337",
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "authors": "Erwin Coumans, Eric Heiden, Stan Birchfield",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 80,
+      "paper": "https://arxiv.org/abs/2612.29337",
+      "source": "https://www.alphaxiv.org/abs/2612.29337",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29337.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
+      "matchedBy": [
+        "arxiv",
+        "robotics",
+        "serving",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
         "Serving"
       ]
     },
@@ -51455,39 +51634,6 @@
       ]
     },
     {
-      "id": "2612.29367",
-      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-      "authors": "Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, Xinshuo Weng",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 79,
-      "paper": "https://arxiv.org/abs/2612.29367",
-      "source": "https://www.alphaxiv.org/abs/2612.29367",
-      "code": "",
-      "project": "https://zsh2000",
-      "thumbnail": "./thumbs/2612.29367.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
-      "matchedBy": [
-        "papers with code",
-        "Autonomous Driving",
-        "Video generation",
-        "World Models",
-        "Chain-of-Thought (CoT)",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2607.13033",
       "title": "DenseReward: Dense Reward Learning via Failure Synthesis for Robotic Manipulation",
       "authors": "Yu Fang, Wanxi Dong, Jiaqi Liu, Yue Yang, Mingxiao Huo, Yao Mu, Huaxiu Yao, Li Erran Li, Daniel Szafir, Mingyu Ding",
@@ -51791,6 +51937,38 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
+      ]
+    },
+    {
+      "id": "2610.01939",
+      "title": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens",
+      "authors": "Ruiyang Si, Jianxin Bi, Shunyu Yang, Rui Ni, Wenbo Huang, Qiang Wang, Shulong Jiang, Duomin Wang, Xiuyu Li, Haiwen Feng, Zhen Dong, Daquan Zhou",
+      "org": "",
+      "published": "2026-10-01",
+      "score": 79,
+      "paper": "https://arxiv.org/abs/2610.01939",
+      "source": "https://paperswithcode.co/paper/2610.01939",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2610.01939.jpg",
+      "firstSeenAt": "2026-10-02T02:13:27.709Z",
+      "summary": "PyRUA-Lean composes robot primitives and VLA policies into executable Python cells with conditional checks, local retries, and selective observations. Across 700 simulated tasks, it raises success from 63.1% to 71.7% while using 65% fewer input tokens.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "vision/multimodal",
+        "frontier training",
+        "papers with code",
+        "robotics"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode",
+        "huggingface"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics"
       ]
     },
     {
@@ -68617,7 +68795,7 @@
     {
       "id": "2612.25958",
       "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi Chi, Xinyue Deng, Yuanshu Hu, Henry Huang, Yuchen Jia, Zeyu Jiang, Power Law, Nan Li, Wenxi Li, Xiaoyu Li, Jack Lin, Chengyu Liu, Ethan Liu, Jingyi Liu, Xiaoran Liu, Yiran Liu, Yuanxi Luo, Jensen Ma, Zhixia Pan, Zimo Qu, Yuchen Ren, Limpid Si, Jasper Tian, Ruoxi Tian, Chenyu Wang, Xuanchen Wang, Yiran Wang, Chenxi Xu, Zimo Xu, Yiran Ye, Kevin Zhang, Ryan Zhang, Zixuan Zhang, Jingran Zhou, Snow Yuri, Daquan Zhou, Changhu Wang",
+      "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi Chi, Xinyue Deng, Yuanshu Hu, Henry Huang, Yuchen Jia, Zeyu Jiang, Power Law, Nan Li, Wenxi Li, Xiaoyu Li, Jack Lin, Chengyu Liu, Ethan Liu, Jingyi Liu, Xiaoran Liu, Yiran Liu, Yuanxi Luo, Jensen Ma, Zhixia Pan, Zimo Qu, Yuchen Ren, Limpid Si, Jasper Tian, Ruoxi Tian, Chenyu Wang, Xuanchen Wang, Yiran Wang, Chenxi Xu, Zimo Xu, Yiran Ye, Kewei Zhang, Ryan Zhang, Zixuan Zhang, Jingran Zhou, Snow Yuri, Daquan Zhou, Changhu Wang",
       "org": "",
       "published": "2026-12-16",
       "score": 78,
@@ -97322,38 +97500,6 @@
       ]
     },
     {
-      "id": "2610.01939",
-      "title": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens",
-      "authors": "Ruiyang Si, Jianxin Bi, Shunyu Yang, Rui Ni, Wenbo Huang, Qiang Wang, Shulong Jiang, Duomin Wang, Xiuyu Li, Haiwen Feng, Zhen Dong, Daquan Zhou",
-      "org": "",
-      "published": "2026-10-01",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2610.01939",
-      "source": "https://paperswithcode.co/paper/2610.01939",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2610.01939.jpg",
-      "firstSeenAt": "2026-10-02T02:13:27.709Z",
-      "summary": "PyRUA-Lean composes robot primitives and VLA policies into executable Python cells with conditional checks, local retries, and selective observations. Across 700 simulated tasks, it raises success from 63.1% to 71.7% while using 65% fewer input tokens.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "vision/multimodal",
-        "frontier training",
-        "papers with code",
-        "robotics"
-      ],
-      "sources": [
-        "arxiv",
-        "paperswithcode",
-        "huggingface"
-      ],
-      "category": "Robotics",
-      "categories": [
-        "Robotics"
-      ]
-    },
-    {
       "id": "2609.32353",
       "title": "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction",
       "authors": "Junxian Li, Ruixuan Yang, Tianao Zhang, Tiange Xu, Weisheng Dong, Yulun Zhang",
@@ -99263,7 +99409,7 @@
     {
       "id": "2612.14252",
       "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-      "authors": "Daniel Wang, Lan Wang, Yu-Jhe Li, Ayush Jain, Phillip Lee, Ruxiao Duan, Patrick Rim, Jui-Hsin Lai, Leonidas Guibas, Alex Wong, Ming-Hsuan Yang",
+      "authors": "Daniel Wang, Lan Wang, Yu-Jhe Li, Ayush Jain, Phillip Y. Lee, Ruxiao Duan, Patrick Rim, Jui-Hsin Lai, Leonidas Guibas, Alex Wong, Ming-Hsuan Yang",
       "org": "",
       "published": "2026-12-11",
       "score": 78,
@@ -203981,6 +204127,38 @@
       ]
     },
     {
+      "id": "2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "authors": "Hao Chen, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Daquan Zhou",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 77,
+      "paper": "https://arxiv.org/abs/2612.29342",
+      "source": "https://www.alphaxiv.org/abs/2612.29342",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29342.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "robotics",
+        "serving",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Robotics",
+        "Serving"
+      ]
+    },
+    {
       "id": "2609.15979",
       "title": "The k k k -server conjecture is true",
       "authors": "",
@@ -276449,6 +276627,38 @@
       ]
     },
     {
+      "id": "pwc-136880",
+      "title": "INTELLECT-4",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-18",
+      "score": 60,
+      "paper": "https://www.primeintellect.ai/blog/intellect-4",
+      "source": "https://www.primeintellect.ai/blog/intellect-4",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-20T01:54:18.886Z",
+      "summary": "INTELLECT-4 co-trains a 284B-parameter model with Prime Agent, where it writes code, uses tools, compacts context, and delegates to sub-agents. It beats its base-model counterpart on 13 of 14 agentic benchmark suites and leads the pass-rate–cost frontier when run natively.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Coding Agents",
+        "Long-Horizon Agents",
+        "DeepSeek-V4-Flash",
+        "language modeling",
+        "frontier training"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2612.04545",
       "title": "Intelligence as a Resource",
       "authors": "Sebastien Krier",
@@ -298431,6 +298641,36 @@
       "categories": [
         "Serving",
         "Vision/Multimodal",
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.29384",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "authors": "Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 60,
+      "paper": "https://arxiv.org/abs/2612.29384",
+      "source": "https://paperswithcode.co/paper/2612.29384",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29384.jpg",
+      "firstSeenAt": "2026-12-20T01:54:18.886Z",
+      "summary": "Harness compaction can induce livelock by repeatedly dropping files an agent needs, even when a script reads missing files as soon as possible. A monitor stopped all 48 scripted loops, and predictions of loop outcomes matched 60 of 62 settings.",
+      "matchedBy": [
+        "papers with code",
+        "Coding Agents",
+        "Agent",
+        "Agent Harness",
+        "Function calling",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
         "Language Modeling"
       ]
     },
@@ -496902,32 +497142,6 @@
       ]
     },
     {
-      "id": "2612.29386",
-      "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
-      "authors": "Antoine Guédon, Nicolas Dufour, Thibaut Loiseau, Angjoo Kanazawa",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.29386v1",
-      "source": "https://arxiv.org/abs/2612.29386v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29386.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent, plausible 3D scene, resolving geometric uncertainty once at the scene level. Second, conditioned on this latent, a point flow samples any number of 3D points on the encoded surface, avoiding the blur of deterministic decoders and the closing artifacts of implicit level sets. Finally, an image-conditioned generative mesher turns the sampled points into a detailed mesh. Across eight indoor and outdoor benchmarks from 1 to 16 views, LatentSurflo surpasses all global and scene-completion methods in accuracy and surface sharpness while substantially outperforming per-view pointmap models in completeness.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2610.39557",
       "title": "LatentWeave: Test-Time Latent Optimization for Multimodal Reasoning",
       "authors": "Fanci Meng, Kun Wang, Guibin Zhang, Xinlei Yu, Jiaming Zhang, Ming Li, Yang Wang",
@@ -522265,34 +522479,6 @@
       "category": "Data / Retrieval",
       "categories": [
         "Data / Retrieval"
-      ]
-    },
-    {
-      "id": "2612.29337",
-      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
-      "authors": "Erwin Coumans, Eric Heiden, Stan Birchfield",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.29337v1",
-      "source": "https://arxiv.org/abs/2612.29337v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29337.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
-      "matchedBy": [
-        "arxiv",
-        "robotics",
-        "serving"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Robotics",
-      "categories": [
-        "Robotics",
-        "Serving"
       ]
     },
     {
@@ -633748,36 +633934,6 @@
       ]
     },
     {
-      "id": "2612.29342",
-      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-      "authors": "Hao Chen, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Daquan Zhou",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.29342v1",
-      "source": "https://arxiv.org/abs/2612.29342v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29342.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal",
-        "robotics",
-        "serving"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal",
-        "Robotics",
-        "Serving"
-      ]
-    },
-    {
       "id": "2608.25104",
       "title": "SWIM: Step-Wise Integrated Measure for Session-supervised List Evaluation in Generative Re-ranking",
       "authors": "Yuanhao Pu, Chenghao Zhang, Chao Feng, Xunyong Yang, Xiang Li, Yongqi Liu, Defu Lian, Kaiqiao Zhan, Kun Gai",
@@ -677680,34 +677836,6 @@
       "categories": [
         "Language Modeling",
         "Vision/Multimodal"
-      ]
-    },
-    {
-      "id": "2612.29375",
-      "title": "WAMology: What Matters in World Action Modeling",
-      "authors": "Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.29375v1",
-      "source": "https://arxiv.org/abs/2612.29375v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29375.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal",
-        "frontier training"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal",
-        "Frontier Training"
       ]
     },
     {
