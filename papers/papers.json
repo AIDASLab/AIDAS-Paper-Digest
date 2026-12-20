@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T01:54:18.886Z",
+  "generatedAt": "2026-12-20T02:21:19.482Z",
   "sourceStats": {
-    "seed": 24388,
+    "seed": 24392,
     "paperswithcode": 540,
     "arxiv": 175,
     "huggingface": 58,
     "alphaxiv": 20,
     "twitterSignals": 0,
-    "total": 24392
+    "total": 24394
   },
   "papers": [
     {
@@ -1933,6 +1933,32 @@
       "project": "",
       "thumbnail": "",
       "firstSeenAt": "2026-10-16T01:19:30.528Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 96,
+      "paper": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-20T02:21:19.482Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -22602,6 +22628,37 @@
       ]
     },
     {
+      "id": "2612.28759",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems",
+      "authors": "Max Ruiz Luyten, Rahul Duggal, Tomas Pfister, Mihaela van der Schaar, Jinsung Yoon",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 90,
+      "paper": "https://arxiv.org/abs/2612.28759",
+      "source": "https://www.alphaxiv.org/abs/2612.28759",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.28759.jpg",
+      "firstSeenAt": "2026-12-20T01:54:18.886Z",
+      "summary": "Modern backbones let optimized single-agent systems match or beat multi-agent systems at equal test-time compute. Single agents usually cost less and run faster—up to 3× cheaper and 3× lower median latency—while multi-agent gains appear mainly on older or weaker models.",
+      "matchedBy": [
+        "papers with code",
+        "Coding Agents",
+        "Deep Research Agents",
+        "Multi-Agent Systems",
+        "Reasoning",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2610.35075",
       "title": "Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data",
       "authors": "Dianyi Yang, Mengya Liu, Zhumei Wang, Yu Liu, Xiaochen Zhang, Yixuan Li, Le Ma, Yuhang Yang, Weiqi Huang, Wei Liang, Baoxiong Jia, Siyuan Huang",
@@ -25402,37 +25459,6 @@
       ],
       "sources": [
         "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.28759",
-      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems",
-      "authors": "Max Ruiz Luyten, Rahul Duggal, Tomas Pfister, Mihaela van der Schaar, Jinsung Yoon",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 89,
-      "paper": "https://arxiv.org/abs/2612.28759",
-      "source": "https://www.alphaxiv.org/abs/2612.28759",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.28759.jpg",
-      "firstSeenAt": "2026-12-20T01:54:18.886Z",
-      "summary": "Modern backbones let optimized single-agent systems match or beat multi-agent systems at equal test-time compute. Single agents usually cost less and run faster—up to 3× cheaper and 3× lower median latency—while multi-agent gains appear mainly on older or weaker models.",
-      "matchedBy": [
-        "papers with code",
-        "Coding Agents",
-        "Deep Research Agents",
-        "Multi-Agent Systems",
-        "Reasoning",
-        "language modeling"
-      ],
-      "sources": [
-        "paperswithcode",
         "alphaxiv"
       ],
       "category": "Language Modeling",
@@ -39345,6 +39371,38 @@
       ]
     },
     {
+      "id": "2612.27713",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "authors": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 84,
+      "paper": "https://arxiv.org/abs/2612.27713",
+      "source": "https://www.alphaxiv.org/abs/2612.27713",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.27713.jpg",
+      "firstSeenAt": "2026-12-18T02:17:29.926Z",
+      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "papers with code",
+        "Coding Agents",
+        "Reinforcement Learning"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2604.02996",
       "title": "Rendering Multi-Human and Multi-Object with 3D Gaussian Splatting",
       "authors": "Wang, Weiquan, Xiao, Jun, Shao, Feifei, Yang, Yi, Zhuang, Yueting, Chen, Long",
@@ -41966,6 +42024,36 @@
       ]
     },
     {
+      "id": "2612.29337",
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "authors": "Erwin Coumans, Eric Heiden, Stan Birchfield",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 83,
+      "paper": "https://arxiv.org/abs/2612.29337",
+      "source": "https://www.alphaxiv.org/abs/2612.29337",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29337.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
+      "matchedBy": [
+        "arxiv",
+        "robotics",
+        "serving",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
+        "Serving"
+      ]
+    },
+    {
       "id": "2612.11484",
       "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
       "authors": "MiniMax, Alan Shen, An Chen, Aonian Li, Baichuan Zhou, Bangwei Gong, Ben Yu, Binyan Xu, Binyang Jiang, Bohan Zhang, Boji Shan, Canyu Cai, Changhao Li, Changqing Yu, Chao Han, Chenchu Zhou, Cheng Wang, Cheng Zhong, Cheng Zhu, Chenghao An, Chengjun Xiao, Chengyi Yang, Chenhao Zhang, Chenxi Wang, Chenyang Zhang, Chenyu Fang, CHI ZHANG, Chi Zhou, Chuan Lin, Chunfu Zhou, Chunhao Zhang, Chunhui Du, Chunyu Zhao, Congchao Guo, Da Chen, Deming Ding, Dianjun Sun, Didi Zhu, Dingyan Zhang, Dong Chen, Dongxu Yang, Dongyu Zhang, Fanchen Meng, Fangqi Zhou, Feilong Tang, Fei Yu, Feng Ge, Gaofeng Liu, Gengcan Chen, Gengxin Li, Guancheng Li, Guangzhe Zhang, Guanle Wang, Guodong Zheng, Hai Cheng, Haichao Zhu, Haimo Zhang, Haitao Chen, Han Ding, Han Ke, Han Wu, Hanbo Song, Hang Shu, Hanglong Lv, Hao Jiang, Hao Zhang, Haohai Sun, Haojie Tang, Haonan Lu, Haotian Zhang, Haoyu Sun, Haoyu Tang, Haoyu Wang, Haoze Wu, Hezijian Xiao, Hongji Wu, Houle Yang, Huiyang Li, Jiachen Yu, Jiahao Zhao, Jiahao Zheng, Jialong Li, Jian Zhang, Jianhang Cao, Jianhui Li, Jianlong Yue, Jiaqi Huang, Jiaqi Wang, Jiarong Zhao, Jiarui Song, Jiawei Wang, Jiayao Li, Jiayi Liu, Jiayuan Song, Jiayuan Xin, Jichuan Zhang, Jie Wang, Jihao Gu, Jin Zhang, Jin Zhu, Jing Mai, Jingbo Chen, Jingkai Zhou, Jingtao Wu, Jingxian Chen, Jingxin Li, Jingxuan Hou, Jingyang Li, Jingze Zhuang, Jinkai Hu, Jinyao Guo, Jitao Liu, Jize Guo, Junjie Yan, Jun Tao, Jun Zhang, Jun Zhu, Junbin Ruan, Junhao Xu, Junjie Sheng, Junxi Qian, Kaicheng Shi, Kaixin Wang, Kang Xu, Ke Yang, Kecheng Xiao, Kewei Li, Keyu Duan, Kun Wang, Le Han, Lei Wang, Leyi Pan, Lianfei Yu, Liang Qing, Lidong Wang, Lili Tang, Lin Li, Lin Yang, Lingyu Yang, Lisheng Huang, Liyuan Zhang, Long Liao, Lu Chen, Lu Zhang, Lunbin Zeng, Mengxin Liu, Ming Li, Ming Xu, Mingliang Tao, Minlong Zhou, Mo Gu, Nan Hu, Ningxin Chen, Peilin Zhu, Peipei Sun, Peiyin Zhu, Peng Gao, Peng Lai, Peng Yu, Pengfei Jiang, Pengfei Li, Penglin Li, Pengyu Zhao, Qidi Xu, Qihua Han, Qijian Tian, Qin Wang, Qingchuan Li, Qingxin Ran, Qingyang Liu, Qingyao Li, Qingyuan Tian, Quan Chen, Quanliang Chen, Qunhong Zeng, Rong Tian, Rui Dong, Rui Gao, Ruichen Shao, Ruifeng Li, Ruilin Hu, Ruitao Leng, Ruiwen Zhou, Ruize Zhang, Rungeng Qiu, Runyu He, Runzhe Zhan, Shanqi Liu, Shaobo Wang, Shaopu Song, Shengdi Zhou, Shidong Yang, Shijie Xie, Shiqi Zhou, Shuai Liu, Shun Yao, Shuwen Li, Sichen Li, Sicheng Pan, Simin Xiong, Siqian Fu, Songlin Wu, Songquan Zhu, Taiyuan Yang, Tao He, Tao Li, Taozhu Zhou, Tian Xie, Tiancheng Qin, Tianrun Liang, Tianrun Zhang, Tianshuo Han, Tianyi Li, Tianyi Xu, Tianyu Wang, Tiehu Peng, Tong Chen, Vito Zhang, Wei Li, Wei Liu, Weiduan Sang, Weiqi Xu, Weitao Li, Weiwei Chen, Weixiang Chen, Weiyu Cheng, Weiyuan Xu, Wenhui Gu, Wenming Ding, Xi Su, Xiancai Chen, Xiang An, Xiangjun Song, Xiangxin Meng, Xiangyuan Wang, Xianzhen Luo, Xiao Deng, Xiaobo Li, Xiaodong Han, Xiaolong Li, Xiaoxu He, Xiaoyu He, Xiaoyu Tan, Xihao Song, Xincheng Wen, Xingjian Wu, Xingyi Han, Xinhao Song, Xinyu Guan, Xirui Nie, Xiule Lin, Xuan Lu, Xuan Ouyang, Xue Zhang, Xuesen Cai, Xuhang Chen, Xun Zou, Xunhao Lai, Xutong Li, Yan Gong, Yan Ying, Yan Zhang, Yang Wang, Yang Xiang, Yang Xu, Yang Zhang, Yansi Li, Yansong Feng, Yanxi Wu, Yao Yao, Ye Tang, Yichen Wang, Yicheng Chen, Yicun Yang, Yifang Qin, Yige Lou, Yiheng Cao, Yikuan Tuo, Yilun Jin, Yiwei Yin, Yiwen Huang, Yixuan Diao, Yizheng Zhu, Yonghong Duan, Yongshuo Huang, Yu Gao, Yu Wang, Yuan Li, Yuanxiang Ying, Yuanzhe Shen, Yudong Pan, Yufan Feng, Yufeng Yang, Yuhao Li, Yuhuan Liu, Yulin Hu, Yulong Ao, Yunan Huang, Yunji Li, Yuntao Wen, Yunyi Huang, Yunze Wu, Yusen Lin, Yusu Hong, Yutao Xie, Yuwen Liao, Yuxiang Tang, Yuxin Chen, Yuxin Zhang, Yuxuan Chen, Yuxuan Sun, Yuze Wenren, Zaiyuan Wu, Zehao Li, Zekun Li, Zeliang Chu, Zerui Chen, Zetao Liang, Zeyu Gu, Zezhou Wang, Zhaibin Cui, Zhaohui Wang, Zhaohui Zhong, Zhaowu Pan, Zhaoxuan Liu, Zhen Gao, Zheng Huang, Zheng Pan, Zhengbo Jiao, Zhengmao Zhu, Zhengting Wu, Zhengyuan Peng, Zhenhua Fan, Zhenjie Hong, Zhennan Shen, Zhenzhen Wang, Zhi Shi, Zhi Zhang, Zhichao Xu, Zhihang Lin, Zhihao Liang, Zhihao Luo, Zhikai Lei, Zhilin Wang, Zhishuai Zhang, Zhitao He, Zhiwang Shi, Zhiwei He, Zhixuan Li, Zhiyi Wan, Zhiyuan Liu, Zhongyuan Li, Zichen Wen, Zihang Ma, Zijia Wu, Zijian Zhou, Zijun Sun, Zishan Huang, Ziyao Ren, Zuhao Zhang",
@@ -42380,38 +42468,6 @@
         "language modeling"
       ],
       "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.27713",
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "authors": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing, Shaokun Zhang, Yunheng Zou, Huiying Li, Jan Kautz, Yi Dong",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 83,
-      "paper": "https://arxiv.org/abs/2612.27713",
-      "source": "https://www.alphaxiv.org/abs/2612.27713",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.27713.jpg",
-      "firstSeenAt": "2026-12-18T02:17:29.926Z",
-      "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "papers with code",
-        "Coding Agents",
-        "Reinforcement Learning"
-      ],
-      "sources": [
-        "arxiv",
-        "paperswithcode",
-        "huggingface",
         "alphaxiv"
       ],
       "category": "Language Modeling",
@@ -49937,36 +49993,6 @@
       ]
     },
     {
-      "id": "2612.29337",
-      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
-      "authors": "Erwin Coumans, Eric Heiden, Stan Birchfield",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 80,
-      "paper": "https://arxiv.org/abs/2612.29337",
-      "source": "https://www.alphaxiv.org/abs/2612.29337",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29337.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
-      "matchedBy": [
-        "arxiv",
-        "robotics",
-        "serving",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Robotics",
-      "categories": [
-        "Robotics",
-        "Serving"
-      ]
-    },
-    {
       "id": "2510.14827",
       "title": "NeMo-map: Neural Implicit Flow Fields for Spatio-Temporal Motion Mapping",
       "authors": "Yufei Zhu, Shih-Min Yang, Andrey Rudenko",
@@ -51544,6 +51570,32 @@
         "Language Modeling",
         "Robotics",
         "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.multilingual-llms-bilingual-language-acquisition",
+      "title": "Can Multilingual LLMs Learn from Multilingual Humans? Insights from Bilingual Language Acquisition",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 79,
+      "paper": "https://www.alphaxiv.org/abs/2612.multilingual-llms-bilingual-language-acquisition",
+      "source": "https://www.alphaxiv.org/abs/2612.multilingual-llms-bilingual-language-acquisition",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-20T02:21:19.482Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -204133,8 +204185,8 @@
       "org": "",
       "published": "2026-12-17",
       "score": 77,
-      "paper": "https://arxiv.org/abs/2612.29342",
-      "source": "https://www.alphaxiv.org/abs/2612.29342",
+      "paper": "https://arxiv.org/abs/2612.29342v1",
+      "source": "https://arxiv.org/abs/2612.29342v1",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.29342.jpg",
