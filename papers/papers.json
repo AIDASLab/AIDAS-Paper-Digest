@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T02:01:57.456Z",
+  "generatedAt": "2026-12-21T02:38:41.426Z",
   "sourceStats": {
-    "seed": 24394,
+    "seed": 24444,
     "paperswithcode": 540,
     "arxiv": 175,
-    "huggingface": 58,
+    "huggingface": 61,
     "alphaxiv": 20,
     "twitterSignals": 0,
-    "total": 24444
+    "total": 24447
   },
   "papers": [
     {
@@ -39408,7 +39408,7 @@
       "published": "2026-12-17",
       "score": 84,
       "paper": "https://arxiv.org/abs/2612.27713",
-      "source": "https://www.alphaxiv.org/abs/2612.27713",
+      "source": "https://huggingface.co/papers/2612.27713",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.27713.jpg",
@@ -45754,6 +45754,37 @@
       ]
     },
     {
+      "id": "2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "authors": "Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 82,
+      "paper": "https://arxiv.org/abs/2612.29375",
+      "source": "https://www.alphaxiv.org/abs/2612.29375",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.29375.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "frontier training",
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2611.34292",
       "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
       "authors": "Tianxiang Jiang, Sheng Xia, Yilin Long, Kanghui Tian, Linquan Wu, Yongheng Zhang, Daixian Liu, Di Yin, Yi Wang, Yu Qiao, Qinglong Zhang",
@@ -46418,6 +46449,32 @@
       "categories": [
         "Robotics",
         "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.multilingual-llms-bilingual-language-acquisition",
+      "title": "Can Multilingual LLMs Learn from Multilingual Humans? Insights from Bilingual Language Acquisition",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 81,
+      "paper": "https://www.alphaxiv.org/abs/2612.multilingual-llms-bilingual-language-acquisition",
+      "source": "https://www.alphaxiv.org/abs/2612.multilingual-llms-bilingual-language-acquisition",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-20T02:21:19.482Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -48547,37 +48604,6 @@
       "categories": [
         "Robotics",
         "Serving"
-      ]
-    },
-    {
-      "id": "2612.29375",
-      "title": "WAMology: What Matters in World Action Modeling",
-      "authors": "Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 81,
-      "paper": "https://arxiv.org/abs/2612.29375",
-      "source": "https://www.alphaxiv.org/abs/2612.29375",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.29375.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal",
-        "frontier training",
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal",
-        "Frontier Training"
       ]
     },
     {
@@ -51602,32 +51628,6 @@
         "Language Modeling",
         "Robotics",
         "Vision/Multimodal"
-      ]
-    },
-    {
-      "id": "2612.multilingual-llms-bilingual-language-acquisition",
-      "title": "Can Multilingual LLMs Learn from Multilingual Humans? Insights from Bilingual Language Acquisition",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 79,
-      "paper": "https://www.alphaxiv.org/abs/2612.multilingual-llms-bilingual-language-acquisition",
-      "source": "https://www.alphaxiv.org/abs/2612.multilingual-llms-bilingual-language-acquisition",
-      "code": "",
-      "project": "",
-      "thumbnail": "",
-      "firstSeenAt": "2026-12-20T02:21:19.482Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
       ]
     },
     {
@@ -125748,6 +125748,32 @@
       ]
     },
     {
+      "id": "2612.11317",
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "authors": "Yi Wang, Xincheng Zeng, Sihao Yuan, Shimian Li, Tianyu Zhao, Yilin Han, Zhixiang Ren",
+      "org": "",
+      "published": "2026-12-07",
+      "score": 78,
+      "paper": "https://arxiv.org/abs/2612.11317",
+      "source": "https://huggingface.co/papers/2612.11317",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.11317.jpg",
+      "firstSeenAt": "2026-12-21T02:38:41.426Z",
+      "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple sequence alignments) or from multi-lag conformations. Across five matched benchmarks (262 systems), LQ-Molecule achieves state-of-the-art overall performance in conformational distributions, temporal correlations and local geometry relative to leading trajectory, sampling and structure-prediction models. In a single-GPU benchmark spanning 22 models, LQ-Molecule achieves over 100-fold acceleration relative to explicit-solvent enhanced sampling. Generated ensembles also improve agreement with experimental observables over static structures. Beyond forward simulation, unified temporal conditioning enables collective-variable-free transition-pathway generation, sparse trajectory reconstruction and velocity-free retrodiction. Applications to cryptic pockets, transient intermediates, binding kinetics and mutation-dependent functional responses connect biomolecular dynamics with biological function.",
+      "matchedBy": [
+        "hugging face daily",
+        "language modeling"
+      ],
+      "sources": [
+        "huggingface"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2608.23943",
       "title": "Luce: Relightable Gaussians for 3D Asset Generation",
       "authors": "Mayank Singh, Michele Stoppa, Alvise Memo, Rui Yu, Harsha Kalli, Srimanth Gunturi, Muhammad Ahmed Riaz, Behrooz Shahsavari, Waleed Abdulla, David E. Jacobs",
@@ -187382,6 +187408,36 @@
       ]
     },
     {
+      "id": "2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "authors": "Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao, Siyuan Liu, Peng Fu, Zheng Lin, Weiping Wang, Ruqian Shi, Sicheng Zhou, Zhiyong Cao",
+      "org": "",
+      "published": "2026-12-17",
+      "score": 78,
+      "paper": "https://arxiv.org/abs/2612.28863",
+      "source": "https://huggingface.co/papers/2612.28863",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.28863.jpg",
+      "firstSeenAt": "2026-12-19T02:05:42.660Z",
+      "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "frontier training",
+        "hugging face daily"
+      ],
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2611.26248",
       "title": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs",
       "authors": "Yang Wan, Linchao Zhu",
@@ -201295,6 +201351,34 @@
       ]
     },
     {
+      "id": "2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 78,
+      "paper": "https://arxiv.org/abs/2612.30215",
+      "source": "https://huggingface.co/papers/2612.30215",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.30215.jpg",
+      "firstSeenAt": "2026-12-21T02:38:41.426Z",
+      "summary": "",
+      "matchedBy": [
+        "hugging face daily",
+        "robotics",
+        "language modeling"
+      ],
+      "sources": [
+        "huggingface"
+      ],
+      "category": "Robotics",
+      "categories": [
+        "Robotics",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2610.27597",
       "title": "WORTH Benchmark: Evidence Discovery under Not-Fully-Cooperative Information -- A Two-Episode Pilot",
       "authors": "Bo Zou, Chao Xu",
@@ -203677,6 +203761,32 @@
         "Robotics",
         "Vision/Multimodal",
         "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.harness-forcing-a-new-axis-for-self-distillation",
+      "title": "Harness Forcing: A new axis for self-distillation",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 77,
+      "paper": "https://www.alphaxiv.org/abs/2612.harness-forcing-a-new-axis-for-self-distillation",
+      "source": "https://www.alphaxiv.org/abs/2612.harness-forcing-a-new-axis-for-self-distillation",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-21T02:38:41.426Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -664104,34 +664214,6 @@
       "category": "Serving",
       "categories": [
         "Serving"
-      ]
-    },
-    {
-      "id": "2612.28863",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "authors": "Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao, Siyuan Liu, Peng Fu, Zheng Lin, Weiping Wang, Ruqian Shi, Sicheng Zhou, Zhiyong Cao",
-      "org": "",
-      "published": "2026-12-17",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.28863v1",
-      "source": "https://arxiv.org/abs/2612.28863v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.28863.jpg",
-      "firstSeenAt": "2026-12-19T02:05:42.660Z",
-      "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "frontier training"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Frontier Training"
       ]
     },
     {
