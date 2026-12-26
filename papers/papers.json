@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T02:59:09.618Z",
+  "generatedAt": "2026-12-26T03:21:25.842Z",
   "sourceStats": {
-    "seed": 25230,
+    "seed": 25337,
     "paperswithcode": 540,
     "arxiv": 175,
     "huggingface": 42,
@@ -43971,19 +43971,15 @@
         "language modeling",
         "papers with code",
         "Robotics",
-        "ACT",
-        "serving",
-        "robotics"
+        "ACT"
       ],
       "sources": [
         "alphaxiv",
         "paperswithcode",
         "huggingface"
       ],
-      "category": "Serving",
+      "category": "Language Modeling",
       "categories": [
-        "Serving",
-        "Robotics",
         "Language Modeling"
       ]
     },
@@ -127549,8 +127545,7 @@
         "Healthcare & Medical AI",
         "Agent",
         "GPT-6",
-        "language modeling",
-        "frontier training"
+        "language modeling"
       ],
       "sources": [
         "paperswithcode",
@@ -127558,8 +127553,7 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling",
-        "Frontier Training"
+        "Language Modeling"
       ]
     },
     {
@@ -187897,16 +187891,14 @@
         "World Models",
         "JEPA",
         "language modeling",
-        "hugging face daily",
-        "vision/multimodal"
+        "hugging face daily"
       ],
       "sources": [
         "paperswithcode",
         "huggingface"
       ],
-      "category": "Vision/Multimodal",
+      "category": "Language Modeling",
       "categories": [
-        "Vision/Multimodal",
         "Language Modeling"
       ]
     },
@@ -313217,19 +313209,20 @@
       "project": "",
       "thumbnail": "./thumbs/2612.39124.jpg",
       "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web pages, specialist documents, books, code, and synthetic corpora, followed by multilingual alignment, long-context examples, and interaction trajectories. For vision, we trace how interleaved documents and videos are collected and how captions, spatial annotations, and multi-image tasks are derived from them. Within each category, we distinguish reuse of source material from reuse of methods, reconstruct the common processing steps, and compare the targets and verification procedures of individual datasets. These distinctions clarify what corpus statistics alone cannot establish: whether synthetic text adds independent evidence, whether evaluation data have been excluded, which material can be redistributed, and the model's exposure to each modality.",
+      "summary": "Multimodal pretraining data depends on how sources are transformed into supervision: prose can drop table units, while context inclusion need not imply prediction. The survey compares text and visual data pipelines, targets, and verification, showing why corpus statistics alone cannot establish evidence, contamination, redistribution rights, or modality exposure.",
       "matchedBy": [
         "papers with code",
         "vision/multimodal",
-        "language modeling"
+        "language modeling",
+        "GRPO",
+        "Perceiver Resampler"
       ],
       "sources": [
         "paperswithcode"
       ],
       "category": "Vision/Multimodal",
       "categories": [
-        "Vision/Multimodal",
-        "Language Modeling"
+        "Vision/Multimodal"
       ]
     },
     {
