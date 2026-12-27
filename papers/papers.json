@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:21:25.842Z",
+  "generatedAt": "2026-12-27T02:33:19.303Z",
   "sourceStats": {
     "seed": 25337,
     "paperswithcode": 540,
@@ -7,7 +7,7 @@
     "huggingface": 42,
     "alphaxiv": 20,
     "twitterSignals": 0,
-    "total": 25337
+    "total": 25343
   },
   "papers": [
     {
@@ -410,21 +410,25 @@
       "project": "",
       "thumbnail": "./thumbs/2612.38225.jpg",
       "firstSeenAt": "2026-12-24T03:14:52.831Z",
-      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. Together, these findings mark a foundational step toward abundant, trustworthy medical intelligence across discovery, clinical practice, and care delivery.",
+      "summary": "Gemini 4 led 10 of 12 medical benchmark suites at peak effort, spanning EHRs, imaging, telehealth, and clinical software. Neon had the highest average accuracy at 2.6× lower estimated API cost than Opus 5.5, though partner audits found gaps requiring source verification and clinician oversight.",
       "matchedBy": [
         "arxiv",
         "language modeling",
         "data / retrieval",
-        "alphaxiv hot"
+        "alphaxiv hot",
+        "papers with code",
+        "vision/multimodal"
       ],
       "sources": [
         "arxiv",
-        "alphaxiv"
+        "alphaxiv",
+        "paperswithcode"
       ],
       "category": "Language Modeling",
       "categories": [
         "Language Modeling",
-        "Data / Retrieval"
+        "Data / Retrieval",
+        "Vision/Multimodal"
       ]
     },
     {
@@ -1684,6 +1688,41 @@
       "categories": [
         "Robotics",
         "Vision/Multimodal",
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 96,
+      "paper": "https://arxiv.org/abs/2612.41432",
+      "source": "https://www.alphaxiv.org/abs/2612.41432",
+      "code": "https://github.com/mbzuai-oryx/LoopedWSP",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41432.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "matchedBy": [
+        "papers with code",
+        "Gradient Descent",
+        "Large language model (LLM)",
+        "Looped Transformer",
+        "Transformer",
+        "frontier training",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Frontier Training",
+      "categories": [
+        "Frontier Training",
         "Language Modeling"
       ]
     },
@@ -4600,6 +4639,34 @@
       "categories": [
         "Vision/Multimodal",
         "Robotics"
+      ]
+    },
+    {
+      "id": "2612.41421",
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "authors": "Humzah Merchant, Bradford Levy, Randall Balestriero",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 95,
+      "paper": "https://arxiv.org/abs/2612.41421",
+      "source": "https://www.alphaxiv.org/abs/2612.41421",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41421.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -8052,34 +8119,6 @@
       ]
     },
     {
-      "id": "2612.41421",
-      "title": "Learning to Trade Efficiently with Financial World Models",
-      "authors": "Humzah Merchant, Bradford Levy, Randall Balestriero",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 94,
-      "paper": "https://arxiv.org/abs/2612.41421",
-      "source": "https://www.alphaxiv.org/abs/2612.41421",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41421.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2612.15069",
       "title": "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
       "authors": "Kaiwen Song, Tenghui Wang, Kerui Ren, Yuping He, Jinkai Cui, Haoyu Guo, Chunhua Shen, Tao Lu, Junting Dong, Mulin Yu, Juyong Zhang",
@@ -8261,6 +8300,34 @@
         "Robotics",
         "Serving",
         "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.39768",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel",
+      "org": "",
+      "published": "2026-12-23",
+      "score": 94,
+      "paper": "https://arxiv.org/abs/2612.39768",
+      "source": "https://www.alphaxiv.org/abs/2612.39768",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.39768.jpg",
+      "firstSeenAt": "2026-12-25T03:04:07.580Z",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
       ]
     },
     {
@@ -15115,34 +15182,6 @@
       "categories": [
         "Robotics",
         "Vision/Multimodal"
-      ]
-    },
-    {
-      "id": "2612.39768",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel",
-      "org": "",
-      "published": "2026-12-23",
-      "score": 92,
-      "paper": "https://arxiv.org/abs/2612.39768",
-      "source": "https://www.alphaxiv.org/abs/2612.39768",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.39768.jpg",
-      "firstSeenAt": "2026-12-25T03:04:07.580Z",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
       ]
     },
     {
@@ -23636,6 +23675,42 @@
       ]
     },
     {
+      "id": "2612.41332",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu, Xilin Wei, Yizhou Wang, Dayiheng Liu, Hongsheng Li, Shuai Bai",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 89,
+      "paper": "https://arxiv.org/abs/2612.41332",
+      "source": "https://www.alphaxiv.org/abs/2612.41332",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41332.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+      "matchedBy": [
+        "papers with code",
+        "Computer-Aided Design",
+        "Long-Horizon Agents",
+        "Spatial Understanding",
+        "Function calling",
+        "language modeling",
+        "frontier training"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Frontier Training",
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2608.12629",
       "title": "CAKE: Compiler-Agent Co-Design for Frontier Kernel Evolution",
       "authors": "",
@@ -24637,41 +24712,6 @@
       "category": "Vision/Multimodal",
       "categories": [
         "Vision/Multimodal"
-      ]
-    },
-    {
-      "id": "2612.41432",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 89,
-      "paper": "https://arxiv.org/abs/2612.41432",
-      "source": "https://www.alphaxiv.org/abs/2612.41432",
-      "code": "https://github.com/mbzuai-oryx/LoopedWSP",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41432.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
-      "matchedBy": [
-        "papers with code",
-        "Gradient Descent",
-        "Large language model (LLM)",
-        "Looped Transformer",
-        "Transformer",
-        "frontier training",
-        "language modeling"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Frontier Training",
-      "categories": [
-        "Frontier Training",
-        "Language Modeling"
       ]
     },
     {
@@ -31981,6 +32021,36 @@
       ]
     },
     {
+      "id": "2612.41447",
+      "title": "Strongly Language-Centric Causal World Models",
+      "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 87,
+      "paper": "https://arxiv.org/abs/2612.41447",
+      "source": "https://www.alphaxiv.org/abs/2612.41447",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41447.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "vision/multimodal",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2607.18213",
       "title": "SWE-Pruner Pro: The Coder LLM Already Knows What to Prune",
       "authors": "",
@@ -34702,36 +34772,6 @@
       ]
     },
     {
-      "id": "2612.41447",
-      "title": "Strongly Language-Centric Causal World Models",
-      "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 86,
-      "paper": "https://arxiv.org/abs/2612.41447",
-      "source": "https://www.alphaxiv.org/abs/2612.41447",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41447.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "vision/multimodal",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2609.03485",
       "title": "Such stuff as magic is made on: compact operator algebra, stabilizer polytope and the structure of reduced density matrices in a Kitaev spin liquid",
       "authors": "",
@@ -35371,6 +35411,41 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.41084",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "authors": "Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 86,
+      "paper": "https://arxiv.org/abs/2612.41084",
+      "source": "https://www.alphaxiv.org/abs/2612.41084",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41084.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Video generation",
+        "World Models",
+        "Recursive Self-Improvement",
+        "language modeling",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Vision/Multimodal"
       ]
     },
     {
@@ -40491,6 +40566,32 @@
       ]
     },
     {
+      "id": "2612.implied-volatility-generalized-inverse-gaussian-quantiles",
+      "title": "Nonexistence of Explicit Formulas for the Black–Scholes Implied Volatility and for the Median of the Generalized Inverse Gaussian Distribution",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 84,
+      "paper": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
+      "source": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2610.35850",
       "title": "OSWAM: An Effective World Action Model with One-Step Action Generation",
       "authors": "Guowen Zhang, liyi chen, Xu Hu, Pengfei Wang, Jingfan Chen, Chenhang He, Lei Zhang",
@@ -41485,7 +41586,7 @@
       "published": "2026-12-24",
       "score": 84,
       "paper": "https://arxiv.org/abs/2612.40532",
-      "source": "https://www.alphaxiv.org/abs/2612.40532",
+      "source": "https://huggingface.co/papers/2612.40532",
       "code": "https://github.com/worldEngineDev/WEDex-Harness",
       "project": "https://worldengine",
       "thumbnail": "./thumbs/2612.40532.jpg",
@@ -41782,7 +41883,7 @@
       "published": "2026-12-24",
       "score": 83,
       "paper": "https://arxiv.org/abs/2612.41291",
-      "source": "https://www.alphaxiv.org/abs/2612.41291",
+      "source": "https://huggingface.co/papers/2612.41291",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.41291.jpg",
@@ -46309,6 +46410,32 @@
       ]
     },
     {
+      "id": "2612.lognormal-mixtures-spread-basket-options",
+      "title": "Nonexistence of Closed-Form Formulas for Lognormal Scale Mixtures: Applications to Black–Scholes Spread and Basket Options",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 82,
+      "paper": "https://www.alphaxiv.org/abs/2612.lognormal-mixtures-spread-basket-options",
+      "source": "https://www.alphaxiv.org/abs/2612.lognormal-mixtures-spread-basket-options",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2607.02032",
       "title": "PACE: A Proxy for Agentic Capability Evaluation",
       "authors": "Yueqi Song, Lintang Sutawika, Jiarui Liu, Lindia Tjuatja, Jiayi Geng, Yunze Xiao, Daniel Lee, Aditya Bharat Soni, Vincent Lo, Xiang Yue, Graham Neubig",
@@ -46439,7 +46566,7 @@
       "published": "2026-12-24",
       "score": 82,
       "paper": "https://arxiv.org/abs/2612.41443",
-      "source": "https://www.alphaxiv.org/abs/2612.41443",
+      "source": "https://huggingface.co/papers/2612.41443",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.41443.jpg",
@@ -49576,6 +49703,38 @@
       ]
     },
     {
+      "id": "2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao, Lele Yang, Chunyang Li, Xikai Liu, Xiaohui Chen, Bin Wen, Tingting Gao",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 81,
+      "paper": "https://arxiv.org/abs/2612.41368",
+      "source": "https://www.alphaxiv.org/abs/2612.41368",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41368.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+      "matchedBy": [
+        "papers with code",
+        "Harness Engineering",
+        "Agent Harness",
+        "Context engineering",
+        "DeepSeek-V4.1-Flash",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2612.06090",
       "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
       "authors": "Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang",
@@ -51780,32 +51939,6 @@
       "project": "",
       "thumbnail": "",
       "firstSeenAt": "2026-11-06T03:24:30.767Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.implied-volatility-generalized-inverse-gaussian-quantiles",
-      "title": "Nonexistence of Explicit Formulas for the Black–Scholes Implied Volatility and for the Median of the Generalized Inverse Gaussian Distribution",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 80,
-      "paper": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
-      "source": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
-      "code": "",
-      "project": "",
-      "thumbnail": "",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
       "summary": "",
       "matchedBy": [
         "alphaxiv hot",
@@ -73602,41 +73735,6 @@
         "Vision/Multimodal",
         "Language Modeling",
         "Robotics"
-      ]
-    },
-    {
-      "id": "2612.41332",
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-      "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu, Xilin Wei, Yizhou Wang, Dayiheng Liu, Hongsheng Li, Shuai Bai",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.41332",
-      "source": "https://huggingface.co/papers/2612.41332",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41332.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
-      "matchedBy": [
-        "papers with code",
-        "Computer-Aided Design",
-        "Long-Horizon Agents",
-        "Spatial Understanding",
-        "Function calling",
-        "language modeling",
-        "frontier training"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Frontier Training",
-        "Vision/Multimodal"
       ]
     },
     {
@@ -142472,32 +142570,6 @@
       ]
     },
     {
-      "id": "2612.lognormal-mixtures-spread-basket-options",
-      "title": "Nonexistence of Closed-Form Formulas for Lognormal Scale Mixtures: Applications to Black–Scholes Spread and Basket Options",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 78,
-      "paper": "https://www.alphaxiv.org/abs/2612.lognormal-mixtures-spread-basket-options",
-      "source": "https://www.alphaxiv.org/abs/2612.lognormal-mixtures-spread-basket-options",
-      "code": "",
-      "project": "",
-      "thumbnail": "",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2607.16530",
       "title": "Nonuniformity Principle in Human-AI Coworking",
       "authors": "",
@@ -167504,38 +167576,6 @@
       "sources": [
         "paperswithcode",
         "huggingface"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao, Lele Yang, Chunyang Li, Xikai Liu, Xiaohui Chen, Bin Wen, Tingting Gao",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.41368",
-      "source": "https://www.alphaxiv.org/abs/2612.41368",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41368.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
-      "matchedBy": [
-        "papers with code",
-        "Harness Engineering",
-        "Agent Harness",
-        "Context engineering",
-        "DeepSeek-V4.1-Flash",
-        "language modeling"
-      ],
-      "sources": [
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
       ],
       "category": "Language Modeling",
       "categories": [
@@ -201774,7 +201814,7 @@
       "published": "2026-12-24",
       "score": 78,
       "paper": "https://arxiv.org/abs/2612.41454",
-      "source": "https://huggingface.co/papers/2612.41454",
+      "source": "https://www.alphaxiv.org/abs/2612.41454",
       "code": "https://github.com/iPPLab/WAM-vs-VLA",
       "project": "",
       "thumbnail": "./thumbs/2612.41454.jpg",
@@ -201792,7 +201832,8 @@
       "sources": [
         "paperswithcode",
         "arxiv",
-        "huggingface"
+        "huggingface",
+        "alphaxiv"
       ],
       "category": "Robotics",
       "categories": [
@@ -208280,40 +208321,6 @@
         "Robotics",
         "Vision/Multimodal",
         "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.41084",
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "authors": "Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 78,
-      "paper": "https://arxiv.org/abs/2612.41084",
-      "source": "https://huggingface.co/papers/2612.41084",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41084.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
-      "matchedBy": [
-        "papers with code",
-        "Agents",
-        "Video generation",
-        "World Models",
-        "Recursive Self-Improvement",
-        "language modeling",
-        "vision/multimodal"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Vision/Multimodal"
       ]
     },
     {
@@ -263156,6 +263163,36 @@
       ]
     },
     {
+      "id": "pwc-137205",
+      "title": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-25",
+      "score": 60,
+      "paper": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+      "source": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-27T02:33:19.303Z",
+      "summary": "Ling-3.3-flash improves reasoning and multi-step workflow automation at the same model scale, using 25B active parameters out of 560B. It scores 78.7 on AutomationBench-AA, up from 64.4, and cuts AA-Omniscience hallucinations from 34.7% to 20.8%.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Code Generation",
+        "Coding Agents",
+        "Document Understanding",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "pwc-106402",
       "title": "AntEngage Empathy Conversation Dataset",
       "authors": "Dibyaprakash Pradhan",
@@ -290535,6 +290572,38 @@
       ]
     },
     {
+      "id": "pwc-137207",
+      "title": "LLM-jp-Live-v1: Japanese Full-duplex Spoken Dialogue Model",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 60,
+      "paper": "https://github.com/llm-jp/llm-jp-live-v1",
+      "source": "https://github.com/llm-jp/llm-jp-live-v1",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-27T02:33:19.303Z",
+      "summary": "LLM-jp-Live-v1 handles Japanese spoken dialogue without external turn segmentation, listening and generating text and speech concurrently in 80 ms steps. A single model supports backchannels, interruption, and resumption after pauses.",
+      "matchedBy": [
+        "papers with code",
+        "Full-Duplex Spoken Dialogue",
+        "Speech-to-Speech",
+        "Large language model (LLM)",
+        "LoRA",
+        "vision/multimodal",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2611.04974",
       "title": "LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation",
       "authors": "Hong Je-Gal, Jinwoo Kim, Chanbin YI, Hyun-Suk Lee",
@@ -308289,6 +308358,36 @@
       ]
     },
     {
+      "id": "pwc-137200",
+      "title": "SenseTime Open-Sources SenseNova Decision 4B, a Lightweight AI Model Enables Millisecond-Level Decision-Making Across Text, Images, and Video",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-23",
+      "score": 60,
+      "paper": "https://sensetime.com/en/news/sensenova-decision-4b-open-source-20261224-1515",
+      "source": "https://sensetime.com/en/news/sensenova-decision-4b-open-source-20261224-1515",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-27T02:33:19.303Z",
+      "summary": "SenseNova Decision 4B makes instruction-guided decisions from text, images, and video with millisecond-level latency. Its target tasks include preventing unintended agent actions, locating moments in long videos, and inspecting product quality.",
+      "matchedBy": [
+        "papers with code",
+        "Video Temporal Grounding",
+        "Video Understanding",
+        "Visual Grounding",
+        "Qwen3.5",
+        "vision/multimodal"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "pwc-133994",
       "title": "SenseTime Open-Sources SenseNova U1.6 with Enhanced Aesthetics and Native Image Self-Correction New model delivers improved text accuracy, with ComfyUI support for streamlined creative workflows",
       "authors": "",
@@ -311757,6 +311856,38 @@
       ]
     },
     {
+      "id": "pwc-137198",
+      "title": "SubQ Savant 1.5: Improved Coding and Long-Horizon Agentic Tasks",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-21",
+      "score": 60,
+      "paper": "https://subq.ai/subq-savant-1-5",
+      "source": "https://subq.ai/subq-savant-1-5",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-27T02:33:19.303Z",
+      "summary": "SubQ Savant 1.5 extends the 4 million-token model to agentic coding and long-horizon reasoning, with frontier-level tool calling and lower latency. The release retains the original model’s context window and low cost.",
+      "matchedBy": [
+        "papers with code",
+        "Code Generation",
+        "Coding Agents",
+        "Language Modeling",
+        "Long Context",
+        "language modeling",
+        "frontier training"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "pwc-134610",
       "title": "SubQ Snap 1.3: A New Pareto Frontier for Decision Models",
       "authors": "",
@@ -312291,6 +312422,36 @@
       "category": "Vision/Multimodal",
       "categories": [
         "Vision/Multimodal",
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.34037",
+      "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+      "authors": "Jinying Xiao, Bin Ji, Jianling Li, Xiaopeng Li, Shasha Li, Xiaodong Liu, Jun Ma, Luxiang Guo, Jie Yu",
+      "org": "",
+      "published": "2026-12-21",
+      "score": 60,
+      "paper": "https://arxiv.org/abs/2612.34037",
+      "source": "https://paperswithcode.co/paper/2612.34037",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.34037.jpg",
+      "firstSeenAt": "2026-12-27T02:33:19.303Z",
+      "summary": "T-MEM tracks how user facts evolve, linking confirmations, coexisting facts, and superseding updates into version chains. It combines structured and semantic retrieval with source evidence, improving results by up to 6.3% on LoCoMo and 18.9% on LongMemEval-S.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Question Answering",
+        "Retrieval",
+        "Agent",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
         "Language Modeling"
       ]
     },
@@ -317404,6 +317565,36 @@
       "categories": [
         "Vision/Multimodal",
         "Frontier Training",
+        "Language Modeling"
+      ]
+    },
+    {
+      "id": "pwc-137203",
+      "title": "Versal: Generalizable, Language-Steerable Control Across Every Robot",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-23",
+      "score": 60,
+      "paper": "https://latentversetech.com/blog/versal.html",
+      "source": "https://latentversetech.com/blog/versal.html",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-27T02:33:19.303Z",
+      "summary": "Versal maps detailed natural-language instructions to high-frequency, contact-rich control across diverse robots. An LLM handles planning and recovery while Versal executes motion, enabling zero-shot generalization and rapid adaptation to new workflows.",
+      "matchedBy": [
+        "papers with code",
+        "Robotics",
+        "DAgger",
+        "Flow matching",
+        "Imitation learning",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
         "Language Modeling"
       ]
     },
