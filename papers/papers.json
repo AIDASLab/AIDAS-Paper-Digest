@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T02:51:23.489Z",
+  "generatedAt": "2026-12-28T02:51:46.730Z",
   "sourceStats": {
     "seed": 25343,
     "paperswithcode": 540,
     "arxiv": 175,
-    "huggingface": 42,
+    "huggingface": 43,
     "alphaxiv": 20,
     "twitterSignals": 0,
-    "total": 25343
+    "total": 25345
   },
   "papers": [
     {
@@ -1233,13 +1233,13 @@
     },
     {
       "id": "2612.35428",
-      "title": "INTELLECT-4: Technical Report",
+      "title": "Intellect-4",
       "authors": "Prime Intellect Team, Konstantin Ntounas, Mika Senghaas, Daniel Auras, Xuan-Phi Nguyen, Fares Obeid, Garrett Goon, Florian Brand, Seth Karten, Sebastian Müller, Elie Bakouch, Mario Sieg, Alex Zhang, Radhika Gaonkar, Eli Gottlieb, Kyle Wong, Parker Pettit, Anirudh Ravichandran, Brendan Rappazzo, Ilija Lichkovski, Hubert Pyskło, Christian Reetz, Will Brown, Damian Barabonkov, Stu Cao, Andrew Kirillov, Simon Kirsten, Aiman Ismail, Sai Krishna, Scott Cabrinha, Minh Hoang, Kevin Thomas, Chi McIsaac, Jannik Straube, Johannes Hagemann, Vincent Weisser, Sami Jaghouar",
       "org": "",
       "published": "2026-12-21",
       "score": 96,
       "paper": "https://arxiv.org/abs/2612.35428",
-      "source": "https://www.alphaxiv.org/abs/2612.35428",
+      "source": "https://paperswithcode.co/paper/2612.35428",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.35428.jpg",
@@ -1251,8 +1251,7 @@
         "Coding Agents",
         "Long-Horizon Agents",
         "Reinforcement Learning",
-        "language modeling",
-        "frontier training"
+        "language modeling"
       ],
       "sources": [
         "paperswithcode",
@@ -1262,8 +1261,7 @@
       ],
       "category": "Language Modeling",
       "categories": [
-        "Language Modeling",
-        "Frontier Training"
+        "Language Modeling"
       ]
     },
     {
@@ -11400,6 +11398,42 @@
       ]
     },
     {
+      "id": "2612.41057",
+      "title": "Nesterov Policy Optimization",
+      "authors": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, Tengchao Lv, Zhiliang Peng, Shaohan Huang, Li Dong, Lei Cui, Furu Wei",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 93,
+      "paper": "https://arxiv.org/abs/2612.41057",
+      "source": "https://www.alphaxiv.org/abs/2612.41057",
+      "code": "https://github.com/callsys/NPO",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41057.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Reasoning",
+        "Reinforcement Learning",
+        "GRPO",
+        "language modeling",
+        "serving"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Serving",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2612.27231",
       "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
       "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng, Fanny Yang, Lu Guo, Mindi Yuan, Wei Liu, Ping Luo",
@@ -15919,6 +15953,39 @@
       ]
     },
     {
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 92,
+      "paper": "https://arxiv.org/abs/2612.41450",
+      "source": "https://www.alphaxiv.org/abs/2612.41450",
+      "code": "",
+      "project": "https://rsigym",
+      "thumbnail": "./thumbs/2612.41450.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "matchedBy": [
+        "papers with code",
+        "Agent",
+        "Claude Opus 5",
+        "GPT-5.5",
+        "Recursive Self-Improvement",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode",
+        "arxiv",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2606.19641",
       "title": "Scaling Self-Play for End-to-End Driving",
       "authors": "",
@@ -19337,39 +19404,6 @@
       ]
     },
     {
-      "id": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, Yiwen Xie, Zhishang Xiang, Junwen Miao, Dingjie Song, Zining Huang, Liya Zhu, Jiarong Liang, Cong Wei, Rui-Jie Zhu, Ruoxi Ning, Haohang Huang, Xuan Lu, Wenlong Deng, Jingzhe Ding, Yifu Luo, Zehao Jin, Zelin Zhao, Hao Yu, Shukai Liu, Siwei Wu, Zhiheng Lyu, Jiajun Shi, Yu Wang, Yueyang Wang, Yuxuan Wu, Jingyuan Zhang, Han Zhou, Penghui Du, Xingwei Qu, Haodong Duan, Ziyang Wu, Cheng Luo, Jun Feng, Yuyu Zhang, Mohan Zhang, Xiaoyu Shen, Yaxin Du, Chengyi Yang, Zhiling Yan, Yuwen Li, Haotian Luo, Xian Wu, Jiajun Wu, Shaoyong Li, Yipeng Zhu, Zhengkang Guo, Tuney Zheng, Jian Yang, Yuhao Wu, Chenghua Lin, Ge Zhang, Dongfu Jiang, Ping Nie, Rui Meng, Wenhu Chen, Shen Yan, Kelsey R. Allen",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 91,
-      "paper": "https://arxiv.org/abs/2612.41450",
-      "source": "https://www.alphaxiv.org/abs/2612.41450",
-      "code": "",
-      "project": "https://rsigym",
-      "thumbnail": "./thumbs/2612.41450.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
-      "matchedBy": [
-        "papers with code",
-        "Agent",
-        "Claude Opus 5",
-        "GPT-5.5",
-        "Recursive Self-Improvement",
-        "language modeling"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
-      ]
-    },
-    {
       "id": "2610.10310",
       "title": "RSIGym: A Flexible Environment for Recursive Self-Improvement",
       "authors": "",
@@ -21851,42 +21885,6 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.41057",
-      "title": "Nesterov Policy Optimization",
-      "authors": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, Tengchao Lv, Zhiliang Peng, Shaohan Huang, Li Dong, Lei Cui, Furu Wei",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 90,
-      "paper": "https://arxiv.org/abs/2612.41057",
-      "source": "https://www.alphaxiv.org/abs/2612.41057",
-      "code": "https://github.com/callsys/NPO",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41057.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
-      "matchedBy": [
-        "papers with code",
-        "Agents",
-        "Reasoning",
-        "Reinforcement Learning",
-        "GRPO",
-        "language modeling",
-        "serving"
-      ],
-      "sources": [
-        "paperswithcode",
-        "arxiv",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Serving",
-        "Frontier Training"
       ]
     },
     {
@@ -25952,6 +25950,36 @@
       "category": "Language Modeling",
       "categories": [
         "Language Modeling"
+      ]
+    },
+    {
+      "id": "2612.41447",
+      "title": "Strongly Language-Centric Causal World Models",
+      "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 89,
+      "paper": "https://arxiv.org/abs/2612.41447",
+      "source": "https://www.alphaxiv.org/abs/2612.41447",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41447.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "vision/multimodal",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Vision/Multimodal"
       ]
     },
     {
@@ -32020,36 +32048,6 @@
       ]
     },
     {
-      "id": "2612.41447",
-      "title": "Strongly Language-Centric Causal World Models",
-      "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 87,
-      "paper": "https://arxiv.org/abs/2612.41447",
-      "source": "https://www.alphaxiv.org/abs/2612.41447",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41447.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "vision/multimodal",
-        "alphaxiv hot"
-      ],
-      "sources": [
-        "arxiv",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2607.18213",
       "title": "SWE-Pruner Pro: The Coder LLM Already Knows What to Prune",
       "authors": "",
@@ -35296,6 +35294,40 @@
       "category": "Frontier Training",
       "categories": [
         "Frontier Training",
+        "Robotics",
+        "Vision/Multimodal"
+      ]
+    },
+    {
+      "id": "2612.40532",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "authors": "WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, Yue Wang",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 86,
+      "paper": "https://arxiv.org/abs/2612.40532",
+      "source": "https://www.alphaxiv.org/abs/2612.40532",
+      "code": "https://github.com/worldEngineDev/WEDex-Harness",
+      "project": "https://worldengine",
+      "thumbnail": "./thumbs/2612.40532.jpg",
+      "firstSeenAt": "2026-12-25T03:04:07.580Z",
+      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
+      "matchedBy": [
+        "arxiv",
+        "language modeling",
+        "robotics",
+        "vision/multimodal",
+        "papers with code"
+      ],
+      "sources": [
+        "arxiv",
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
         "Robotics",
         "Vision/Multimodal"
       ]
@@ -38775,6 +38807,38 @@
       ]
     },
     {
+      "id": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian, Ruiqi Chen, Yuhang Tian, Haozhe Wang, Haotian Ren, Honglin Lin, Huanxuan Liao, Zichen Xu, Xiatao Sun, Shuo Lu, Yunyi Yang, Juanxi Tian, Runkun Chen, Liyang Li, Jianyong Xia, Guangyue Peng, Cheng Yang, Fanjunduo Wei, Shijie Guo, Ellis Xu, Qiuhe Hong, Yanjie Liang, Chenxin Li, Ming Xu, Shubo Li, Zequn Xie, Haoyang Zhang, Guanyu Jiang, Qiliang Liang, Shuwen Xu, Haodong Li, Zhenheng Tang, Yanjun Zhao, Hao Wang, Xianpan Zhou, Dubing Chen, Zihan Wang, Weijie Wang, Pyuyi Chufeng Huang, Yifan Zhou, Hongbo Wang, Tianfu Wang, Hongshan Lin, Junwei He, Jianye Pang, Junyi Zhu, Yunhao Zhuang, Zenghao Guan, Wei Feng, Chunji Lv, Songhan Zuo, Xinyi Huang, Yuchen Li, Xiuyuan Zhu, Zihao Ji, Muzhen Cai, Siyuan Liang, Yuan Liu, Hao Wang, Haoning Xu, Xuanyi Liu, Junlong Li, Wenkui Yang, Yuzhe Zhang, Liyang Gao, Quan He, Siyuan Qiu, Juntao Li, Yupu Wang, Meng Liu, Ziyi Guo, Dehan Li, Jun Feng, Xiao Cui, Chenyue Wang, Junhao Shi, Bizhe Bai, Dongyang Chen, Jialin Zhang, Yuzheng Xu, Yifan Jiang, Jiehang Zhong, Diandian Zhang, Donghao Zhou, Yanzhe Liang, Chen Huang, Yucong Sun, Haojie Hu, Youxin Jiang",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 84,
+      "paper": "https://arxiv.org/abs/2612.41291",
+      "source": "https://www.alphaxiv.org/abs/2612.41291",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41291.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "matchedBy": [
+        "papers with code",
+        "Coding Agents",
+        "language modeling",
+        "vision/multimodal",
+        "hugging face daily"
+      ],
+      "sources": [
+        "paperswithcode",
+        "huggingface",
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling",
+        "Vision/Multimodal"
+      ]
+    },
+    {
       "id": "2609.08224",
       "title": "3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints",
       "authors": "",
@@ -40534,6 +40598,32 @@
       ]
     },
     {
+      "id": "2612.implied-volatility-generalized-inverse-gaussian-quantiles",
+      "title": "No Explicit Formula for Black–Scholes Implied Volatility or Generalized Inverse Gaussian Quantiles",
+      "authors": "",
+      "org": "",
+      "published": "",
+      "score": 84,
+      "paper": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
+      "source": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "",
+      "matchedBy": [
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "alphaxiv"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2611.27963",
       "title": "Non-penetrating World Models",
       "authors": "Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang",
@@ -40562,32 +40652,6 @@
       "category": "Frontier Training",
       "categories": [
         "Frontier Training"
-      ]
-    },
-    {
-      "id": "2612.implied-volatility-generalized-inverse-gaussian-quantiles",
-      "title": "Nonexistence of Explicit Formulas for the Black–Scholes Implied Volatility and for the Median of the Generalized Inverse Gaussian Distribution",
-      "authors": "",
-      "org": "",
-      "published": "",
-      "score": 84,
-      "paper": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
-      "source": "https://www.alphaxiv.org/abs/2612.implied-volatility-generalized-inverse-gaussian-quantiles",
-      "code": "",
-      "project": "",
-      "thumbnail": "",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "",
-      "matchedBy": [
-        "alphaxiv hot",
-        "language modeling"
-      ],
-      "sources": [
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling"
       ]
     },
     {
@@ -41578,40 +41642,6 @@
       ]
     },
     {
-      "id": "2612.40532",
-      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-      "authors": "WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, Yue Wang",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 84,
-      "paper": "https://arxiv.org/abs/2612.40532",
-      "source": "https://huggingface.co/papers/2612.40532",
-      "code": "https://github.com/worldEngineDev/WEDex-Harness",
-      "project": "https://worldengine",
-      "thumbnail": "./thumbs/2612.40532.jpg",
-      "firstSeenAt": "2026-12-25T03:04:07.580Z",
-      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
-      "matchedBy": [
-        "arxiv",
-        "language modeling",
-        "robotics",
-        "vision/multimodal",
-        "papers with code"
-      ],
-      "sources": [
-        "arxiv",
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Robotics",
-        "Vision/Multimodal"
-      ]
-    },
-    {
       "id": "2612.38661",
       "title": "What Makes a Good Harness for Robot-Use Agents?",
       "authors": "Hengyi Liu, Jiawei Gu, Linjie Li, Benlin Liu, Kangrui Wang, Yiming Liu, Xiang Fan, Manling Li, Ranjay Krishna",
@@ -41872,38 +41902,6 @@
       "category": "Serving",
       "categories": [
         "Serving"
-      ]
-    },
-    {
-      "id": "2612.41291",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian, Ruiqi Chen, Yuhang Tian, Haozhe Wang, Haotian Ren, Honglin Lin, Huanxuan Liao, Zichen Xu, Xiatao Sun, Shuo Lu, Yunyi Yang, Juanxi Tian, Runkun Chen, Liyang Li, Jianyong Xia, Guangyue Peng, Cheng Yang, Fanjunduo Wei, Shijie Guo, Ellis Xu, Qiuhe Hong, Yanjie Liang, Chenxin Li, Ming Xu, Shubo Li, Zequn Xie, Haoyang Zhang, Guanyu Jiang, Qiliang Liang, Shuwen Xu, Haodong Li, Zhenheng Tang, Yanjun Zhao, Hao Wang, Xianpan Zhou, Dubing Chen, Zihan Wang, Weijie Wang, Pyuyi Chufeng Huang, Yifan Zhou, Hongbo Wang, Tianfu Wang, Hongshan Lin, Junwei He, Jianye Pang, Junyi Zhu, Yunhao Zhuang, Zenghao Guan, Wei Feng, Chunji Lv, Songhan Zuo, Xinyi Huang, Yuchen Li, Xiuyuan Zhu, Zihao Ji, Muzhen Cai, Siyuan Liang, Yuan Liu, Hao Wang, Haoning Xu, Xuanyi Liu, Junlong Li, Wenkui Yang, Yuzhe Zhang, Liyang Gao, Quan He, Siyuan Qiu, Juntao Li, Yupu Wang, Meng Liu, Ziyi Guo, Dehan Li, Jun Feng, Xiao Cui, Chenyue Wang, Junhao Shi, Bizhe Bai, Dongyang Chen, Jialin Zhang, Yuzheng Xu, Yifan Jiang, Jiehang Zhong, Diandian Zhang, Donghao Zhou, Yanzhe Liang, Chen Huang, Yucong Sun, Haojie Hu, Youxin Jiang",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 83,
-      "paper": "https://arxiv.org/abs/2612.41291",
-      "source": "https://huggingface.co/papers/2612.41291",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41291.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
-      "matchedBy": [
-        "papers with code",
-        "Coding Agents",
-        "language modeling",
-        "vision/multimodal",
-        "hugging face daily"
-      ],
-      "sources": [
-        "paperswithcode",
-        "huggingface",
-        "alphaxiv"
-      ],
-      "category": "Language Modeling",
-      "categories": [
-        "Language Modeling",
-        "Vision/Multimodal"
       ]
     },
     {
@@ -43630,6 +43628,37 @@
       ]
     },
     {
+      "id": "2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 83,
+      "paper": "https://arxiv.org/abs/2612.41448",
+      "source": "https://www.alphaxiv.org/abs/2612.41448",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41448.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "matchedBy": [
+        "arxiv",
+        "vision/multimodal",
+        "frontier training",
+        "alphaxiv hot",
+        "language modeling"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Vision/Multimodal",
+      "categories": [
+        "Vision/Multimodal",
+        "Frontier Training"
+      ]
+    },
+    {
       "id": "2611.37952",
       "title": "Native Position Reindexing for Sparse Attention",
       "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang",
@@ -45313,6 +45342,34 @@
       ]
     },
     {
+      "id": "2612.41423",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "authors": "Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope",
+      "org": "",
+      "published": "2026-12-24",
+      "score": 82,
+      "paper": "https://arxiv.org/abs/2612.41423",
+      "source": "https://www.alphaxiv.org/abs/2612.41423",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.41423.jpg",
+      "firstSeenAt": "2026-12-26T02:59:09.618Z",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+      "matchedBy": [
+        "arxiv",
+        "benchmark",
+        "alphaxiv hot"
+      ],
+      "sources": [
+        "arxiv",
+        "alphaxiv"
+      ],
+      "category": "Benchmark",
+      "categories": [
+        "Benchmark"
+      ]
+    },
+    {
       "id": "2610.14163",
       "title": "AutoEnvScaling: Automating the Data Flywheel with Terminal Agents",
       "authors": "Simon Yu, Baolin Peng, Bo Liu, Zhengyan Shi, Zhaoyang Wang, Hao Cheng, Qianhui Wu, Wenlin Yao, Natasha Jaques, Weiyan Shi, Jianfeng Gao",
@@ -46410,7 +46467,7 @@
     },
     {
       "id": "2612.lognormal-mixtures-spread-basket-options",
-      "title": "Nonexistence of Closed-Form Formulas for Lognormal Scale Mixtures: Applications to Black–Scholes Spread and Basket Options",
+      "title": "No Closed-Form Formula for Black–Scholes Spread and Basket Options",
       "authors": "",
       "org": "",
       "published": "",
@@ -49709,7 +49766,7 @@
       "published": "2026-12-24",
       "score": 81,
       "paper": "https://arxiv.org/abs/2612.41368",
-      "source": "https://www.alphaxiv.org/abs/2612.41368",
+      "source": "https://huggingface.co/papers/2612.41368",
       "code": "",
       "project": "",
       "thumbnail": "./thumbs/2612.41368.jpg",
@@ -130359,6 +130416,32 @@
       ]
     },
     {
+      "id": "2612.40074",
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "authors": "Keuntae Kim, Beomseok Lee, Yong Suk Choi",
+      "org": "",
+      "published": "2026-12-23",
+      "score": 78,
+      "paper": "https://arxiv.org/abs/2612.40074",
+      "source": "https://huggingface.co/papers/2612.40074",
+      "code": "",
+      "project": "",
+      "thumbnail": "./thumbs/2612.40074.jpg",
+      "firstSeenAt": "2026-12-28T02:51:46.730Z",
+      "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers ($r = 0.69$ and $0.63$ with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow.",
+      "matchedBy": [
+        "hugging face daily",
+        "language modeling"
+      ],
+      "sources": [
+        "huggingface"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "2611.07025",
       "title": "LowRAM: Low-Rank Keys and Amortised Values for Composable KV Cache Compression at Test-Time",
       "authors": "Teresa Delgado, Hugo Hazard, Martin Benfeghoul, Jun Wang, Zafeirios Fountas",
@@ -201813,7 +201896,7 @@
       "published": "2026-12-24",
       "score": 78,
       "paper": "https://arxiv.org/abs/2612.41454",
-      "source": "https://www.alphaxiv.org/abs/2612.41454",
+      "source": "https://huggingface.co/papers/2612.41454",
       "code": "https://github.com/iPPLab/WAM-vs-VLA",
       "project": "",
       "thumbnail": "./thumbs/2612.41454.jpg",
@@ -290571,6 +290654,36 @@
       ]
     },
     {
+      "id": "pwc-137209",
+      "title": "llm-jp-4.2-8b-thinking",
+      "authors": "",
+      "org": "",
+      "published": "2026-12-25",
+      "score": 60,
+      "paper": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+      "source": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+      "code": "",
+      "project": "",
+      "thumbnail": "",
+      "firstSeenAt": "2026-12-28T02:51:46.730Z",
+      "summary": "LLM-jp-4.2-8b-thinking is an 8B model from the LLM-jp-4.2 series, with a post-training pipeline that combines supervised fine-tuning, preference optimization, expert reinforcement learning, and distillation. The release distinguishes these aligned models from base models trained only on pre- and mid-training.",
+      "matchedBy": [
+        "papers with code",
+        "Agents",
+        "Code Generation",
+        "Instruction Following",
+        "Language Modeling",
+        "language modeling"
+      ],
+      "sources": [
+        "paperswithcode"
+      ],
+      "category": "Language Modeling",
+      "categories": [
+        "Language Modeling"
+      ]
+    },
+    {
       "id": "pwc-137207",
       "title": "LLM-jp-Live-v1: Japanese Full-duplex Spoken Dialogue Model",
       "authors": "",
@@ -352743,32 +352856,6 @@
       "category": "Frontier Training",
       "categories": [
         "Frontier Training"
-      ]
-    },
-    {
-      "id": "2612.41423",
-      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-      "authors": "Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.41423v1",
-      "source": "https://arxiv.org/abs/2612.41423v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41423.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
-      "matchedBy": [
-        "arxiv",
-        "benchmark"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Benchmark",
-      "categories": [
-        "Benchmark"
       ]
     },
     {
@@ -549804,34 +549891,6 @@
       "categories": [
         "Vision/Multimodal",
         "Language Modeling"
-      ]
-    },
-    {
-      "id": "2612.41448",
-      "title": "Motion World Models for Robot Control",
-      "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo",
-      "org": "",
-      "published": "2026-12-24",
-      "score": 58,
-      "paper": "https://arxiv.org/abs/2612.41448v1",
-      "source": "https://arxiv.org/abs/2612.41448v1",
-      "code": "",
-      "project": "",
-      "thumbnail": "./thumbs/2612.41448.jpg",
-      "firstSeenAt": "2026-12-26T02:59:09.618Z",
-      "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
-      "matchedBy": [
-        "arxiv",
-        "vision/multimodal",
-        "frontier training"
-      ],
-      "sources": [
-        "arxiv"
-      ],
-      "category": "Vision/Multimodal",
-      "categories": [
-        "Vision/Multimodal",
-        "Frontier Training"
       ]
     },
     {
