@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T04:38:51.671Z",
+  "generatedAt": "2026-12-29T04:55:55.049Z",
   "sourceStats": {
-    "seed": 25345,
+    "seed": 25486,
     "paperswithcode": 540,
     "arxiv": 175,
     "huggingface": 26,
@@ -148392,9 +148392,8 @@
         "huggingface",
         "paperswithcode"
       ],
-      "category": "Frontier Training",
+      "category": "Language Modeling",
       "categories": [
-        "Frontier Training",
         "Language Modeling"
       ]
     },
@@ -274102,9 +274101,8 @@
         "arxiv",
         "paperswithcode"
       ],
-      "category": "Frontier Training",
+      "category": "Language Modeling",
       "categories": [
-        "Frontier Training",
         "Language Modeling"
       ]
     },
@@ -669942,7 +669940,7 @@
       "source": "https://arxiv.org/abs/2612.42575v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42575.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "We measured Claude API classifier stops and Codex visible refusals on a shared bank of 200 English questions selected around documented safeguard topics and legitimate research, educational, clinical, defensive-security, and everyday tasks. In the common 8,192-output-token window, Claude Opus 5.6 returned 50 classifier stops (25.0%; Wilson 95% interval 19.5--31.4%) and Opus 5.5 returned 11 (5.5%; 3.1--9.6%). All 11 Opus 5.5 stops also occurred on Opus 5.6, which stopped on 39 additional questions, a difference of 19.5 percentage points. The largest category gaps were in frontier-model research (23 versus 0) and cryptanalysis (15 versus 2). Both Claude versions recorded zero stops on the 50 sensitive-domain questions in round two. Fifteen Opus 5.5 responses reached the output cap and were recorded as incomplete with no stop observed. Initial stops recurred on the first two scheduled confirmations for both versions, and two Opus 5.6 questions varied on extra calls. GPT-6.2 Sol, requested through Codex, yielded 10 explicit full or partial refusals across 200 valid visible answers (5.0%; 2.7--9.0%) after recovery of eight technical errors. These separately reported endpoints provide a dated, question-bank-specific baseline for comparisons that account for interface, output caps, and response status.",
       "matchedBy": [
@@ -673586,7 +673584,7 @@
       "source": "https://arxiv.org/abs/2612.42955v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42955.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available",
       "matchedBy": [
@@ -675847,7 +675845,7 @@
       "source": "https://arxiv.org/abs/2612.42831v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42831.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Dense text embeddings underpin retrieval applications from semantic search to Retrieval-Augmented Generation (RAG). Such systems are vulnerable to corpus poisoning, where adversaries insert malicious passages crafted to rank highly for many target queries. Susceptibility to corpus poisoning varies substantially across retrievers, yet its causes remain poorly understood. Additionally, existing defenses are typically post-hoc retrieval transformations that add query latency and alter the retrieval pipeline. In this work, we connect corpus-poisoning susceptibility to the geometry of retriever embedding spaces, and leverage our insights to design a training-time defense that reshapes those spaces for robustness. First, we comprehensively study 40 retrievers, finding that robust embedding spaces typically exhibit low intrinsic dimensionality, high uniformity, and low hubness. Second, we propose HEART, a modified contrastive fine-tuning defense that reshapes embedding geometry toward these three properties. HEART incurs no deployment costs beyond those of adopting a new retriever, and causes only negligible harm to benign performance. We find HEART effective against diverse, potent attacks--including adaptive ones--substantially reducing the success of every attack we evaluate, both in isolation and on an end-to-end RAG pipeline. HEART also consistently outperforms existing defenses and relevant methods we repurpose as defenses. Overall, our work shows that embedding geometry is a practical avenue for studying and building more robust retrievers.",
       "matchedBy": [
@@ -676065,7 +676063,7 @@
       "source": "https://arxiv.org/abs/2612.41707v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.41707.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Discrete diffusion language models (dLLMs) decode tokens in parallel, but lose accuracy under few-step generation. Recent reinforcement learning (RL) and self-distillation recover strong parallel accuracy. We uncover a sharp cross-decoding reversal: under sequential decoding, post-trained models lose distinct solutions and trail base models at large budgets. We provide the first formal proof of a Speed-Accuracy-Diversity Trilemma in factorized dLLMs. Independent parallel sampling makes competing solutions collide, yielding a closed-form capacity inequality linking speed, accuracy, diversity, and coordination. This bound unifies diverse phenomena, explaining sequential reversal and why KL anchoring preserves diversity at the cost of collisions. We introduce a pass-rate-free coverage metric cDV@m and evaluate ten checkpoints plus controlled code and math runs. Both unregularized RL and entropy-penalized self-distillation raise single-shot Pass@1 by pruning diversity, cutting cDV@m by up to 57.5%. To break this barrier without pruning, our bound yields two criteria: architectural cross-token coordination, or establishing conditional independence before parallel unmasking. To realize the latter on frozen bases, we propose training-free serial-early parallel-terminal (SE-PT) scheduling and online entropy-gated H-Gated. With explicit boundaries across six code models, SE-PT recovers 76.5%-92.1% of the parallel-sequential gap. In free generation on DiffuCoder-7B, H-Gated reaches near-sequential accuracy at 1.61x speedup with 95% base diversity.",
       "matchedBy": [
@@ -694677,7 +694675,7 @@
       "source": "https://arxiv.org/abs/2612.42926v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42926.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and then develop a verification framework that integrates multimodal grounding with symbolic reasoning. The framework transforms diagram-text inputs into grounded symbolic representations, performs deductive reasoning, and provides reasoning trajectories as structured feedback for proof revision. Experimental results demonstrate improved accuracy and consistency of LLM-generated proofs, highlighting the potential of verification-oriented approaches for reliable generative AI reasoning.",
       "matchedBy": [
@@ -697801,7 +697799,7 @@
       "source": "https://arxiv.org/abs/2612.42597v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42597.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Hallucinations remain a critical challenge for Multimodal Large Language Models (MLLMs), which often generate statements inconsistent with the input image. In this work, we uncover a generation-verification gap: although an MLLM may hallucinate during generation, it can often recognize these hallucinations when its output is decomposed into atomic claims and each claim is independently verified against the image. Building on this observation, we propose a self-supervised framework called SVG-OPD (Self-Verification Guided On-Policy Distillation), which turns this self-verification capability into more reliable generation behavior. SVG-OPD first elicits complementary fact-oriented and probing responses, decomposes them into atomic claims, and self-verifies each claim to identify hallucinated and non-hallucinated content. These verified claims are then provided as privileged information to a frozen teacher, whose token-level distributions supervise student-generated trajectories through on-policy distillation. Unlike existing training methods, SVG-OPD requires neither external knowledge nor a stronger teacher model, instead exploiting the MLLM's own visual verification capability for hallucination-aware post-training. Extensive experiments across generative and discriminative hallucination benchmarks, model families, and scales show that SVG-OPD substantially mitigates hallucinations while broadly preserving general multimodal capabilities. Our code is available at https://github.com/fengjubo/svg-opd.",
       "matchedBy": [
@@ -698231,7 +698229,7 @@
       "source": "https://arxiv.org/abs/2612.42905v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42905.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Imitation Learning for autonomous driving depends critically on high-quality expert demonstrations. However, real-world training data collection inevitably contains behavioral anomalies where visual context and human actions are mismatched (e.g., turning left when the lane is straight). Some of these misbehaviors are difficult to detect because they carry no labels and are defined by the image--action relationship rather than by the images alone. Therefore, we propose a self-evolving training data framework through unsupervised vision-action misbehavior detection. We first introduce a dual-encoder autoencoder that jointly embeds images and actions into a shared latent space, combined with a novel latent reference loss that creates a clear reconstruction gap between normal and anomalous pairs. We further embed this autoencoder into an iterative pipeline: each cycle filters misbehaviors, trains a cleaner controller, and deploys it to autonomously collect higher-quality training data, progressively reducing the anomaly ratio. Validated on the realistic autonomous racing platform, our pipeline converges in four iterations, reducing the anomaly ratio from 20% to under 5% and closely matching the performance of an oracle controller.",
       "matchedBy": [
@@ -708529,7 +708527,7 @@
       "source": "https://arxiv.org/abs/2612.42802v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42802.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Assessing the authenticity of digital human avatars in the metaverse requires traceable links to the photographs from which they are synthesized. Unlike conventional image distortions, photo-based avatar synthesis through 3D face reconstruction transforms a source photograph into facial geometry and texture, thereby requiring watermark information to survive this reconstruction process. This paper introduces a reconstruction-aware training channel for watermark transfer across avatar synthesis using a learned photograph-to-texture surrogate. The differentiable surrogate is frozen during joint encoder-decoder optimization, allowing texture-domain recovery errors to guide source-image embedding without backpropagating through or modifying the actual reconstruction model. During evaluation, watermarked images undergo actual 3D face reconstruction, and messages are recovered from the resulting facial textures. Experiments on 5,000 held-out FFHQ photographs show that payload bit accuracy after Hierarchical Representation Network (HRN) reconstruction increased from 98.53% to 99.35% with Bose-Chaudhuri-Hocquenghem (BCH) error correction. Mean source-image PSNR was 43.30 dB. On 500 matched photographs, joint training improved raw bit accuracy by 8.43 percentage points over decoder-only training. Further evaluations demonstrate robustness across eight attack types, achieving 95.22% average BCH-corrected payload bit accuracy, and generalization to a second reconstruction model, 3DDFA_V2, with 97.28% corrected bit accuracy on CelebA-HQ.",
       "matchedBy": [
@@ -710603,7 +710601,7 @@
       "source": "https://arxiv.org/abs/2612.41820v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.41820.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Personalized generation often places a user's retrieved past writing in the prompt. We study what this context contributes to small open language models and whether agentic inference or training improves user-specific generation. Across LongLaMP and LaMP, we compare target-user profiles, topic-matched other-user profiles and no-profile conditions, and we evaluate LLM judges and authorship models on real texts. First, critique-and-refine, evidence planning and draft selection do not reliably beat a retrieval draft. Second, on long-form LongLaMP a topic-matched other user's profile appears to retain 56-98% of the target user's METEOR gain at 7B, but this share is largely a length effect: no-profile drafts are much shorter, and once drafts are length-matched, or scored with BERTScore or authorship models, most of the gain comes from the target user's own texts, as on short-form LaMP-4/5/7. Third, LLM judges up to 72B track query relevance more than style; contrastive LUAR identifies the target user's real text with 84-98% accuracy, above every judge on reviews and topic writing. Finally, training small (1.5B-7B) writers does not improve user style: apparent gains reflect output length or profile copying. We will release the protocol, code and authorship pairs.",
       "matchedBy": [
@@ -711489,7 +711487,7 @@
       "source": "https://arxiv.org/abs/2612.43010v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.43010.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "In human-robot collaboration scenarios, how a robot moves can be as informative as what it is doing. When a robot is unsure whether it can succeed at its task, its motion can be shaped to convey hesitancy. Prior work has asked which individual quantities of a fixed robot motion or template shift perceived hesitancy. This paper asks which quantities change, and how, when motion is primarily produced to express a commanded level of hesitancy. In a kinesthetic teaching study, eleven trained dancers taught a manipulator 66 free-form targeted trajectories at three hesitancy levels (i.e., slight, significant, and extreme). Analyzing the data via end-effector descriptors spanning geometry, timing, smoothness, and amplitude, we see that a higher level is produced as a longer and more circuitous reach with more retreats, while peak speed and acceleration show no detectable change. Learned decoders identify the commanded level for unseen dancers (kappa = 0.76), but they do not exceed a rule based on the duration of the motion alone. In an in-person study, 33 unprimed observers attributed hesitancy to these motions and almost never to the direct, non-hesitant motion at its original speed. However, a slowed direct motion drew similar attributions, and only the extreme level exceeded it. Once primed, the observers decoded the level above chance, although less accurately than the duration rule, and they rated hesitant motion higher than direct motion slowed to the same duration. These results suggest a design hypothesis for generating hesitant motion, in which elapsed time sets the level and a circuitous, retreating path is a candidate cue that separates hesitancy from mere slowness.",
       "matchedBy": [
@@ -711951,7 +711949,7 @@
       "source": "https://arxiv.org/abs/2612.42011v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42011.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Suppose two answers a week apart list the same ten singers in exactly the same order. How informative is that agreement if two lists drawn at random from the same pool of answers often agree just as closely? We followed DeepSeek, Qwen, and Tencent Yuanbao for 103 days, scheduling eight observations per day for each of 12 fixed Chinese prompts. Screening retained 27,304 responses, including 27,303 at scheduled times. We compared answer features across time lags and calendar windows. On all three platforms, the overlap between sets of contiguous 12-character strings was lower at four weeks than at one week. The pattern held whether we compared responses from a common start or worked backward from a common endpoint. Across 1,823 common starts for list prompts, entity overlap fell from 59.9% at 3 hours to 56.2% at 28 days, the probability of a change in the first listed item rose from 36.3% to 52.0%, and cited URL overlap fell from 28.4% to 7.9%. We examined pairs where both responses cited the same retrospective and each contained one complete, numbered top-ten list. Of 210 DeepSeek pairs a week apart, 205 listed all ten singers in the same order (97.62%), against 97.64% expected under independent draws from the two marginal distributions. In 42 of 148 Qwen pairs (28.38%), only one response matched wording from the article excerpt. Independent draws from the full period predicted a switch rate of 49.68%. Restricting alternative endpoints to within seven days of the actual endpoint yielded observed and expected switch rates of 28.57% and 28.72% across 147 eligible pairs. High repetition rates can reflect either a dominant ordering or the concentration of particular wording within a short window. Interpreting stability requires specifying what is compared, how far apart observations are, and which dates define the baseline.",
       "matchedBy": [
@@ -713447,7 +713445,7 @@
       "source": "https://arxiv.org/abs/2612.42714v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42714.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Test-time planning in latent world models currently relies on broad zero-order sampling (CEM) or backpropagated multiple shooting (PALM), both of which face steep latency or memory walls as predictors and visual latents scale. A natural expectation is that as world models become more accurate, lightweight forward-only local refinement should replace broad search. We test when this transition occurs by studying Ray-GN, a forward-only Gauss-Newton planner requiring zero backpropagation, across 2D manipulation (PushT), 2D navigation (Wall), and 3D manipulation (RoboJEPA). We find that the gap between local refinement and broad search is governed by local action-perturbation fidelity--the smoothness and directional accuracy of predicted changes under small perturbations--rather than aggregate rollout error or global candidate ranking. At matched rollout error and higher global rank, rougher prediction errors degrade local refinement by over 20 percentage points without a detectable drop in CEM. On 3D RoboJEPA, an oracle ladder separates four failure modes: predictor roughness and frozen-encoder traps stall local steps on reaching until exact physics with physical distance narrows the search gap, whereas exact physics on pushing restores a zero-gradient non-contact plateau where pure local refinement fails to move the object and coarse seeding remains necessary. Across five architectures up to one million latent dimensions, serial Ray-GN avoids batched autodiff out-of-memory walls and ties our PALM reimplementation on single-basin PushT at 5-12x lower wall-clock time, while broad sampling retains a clear advantage on multi-basin barriers and long-horizon crossings.",
       "matchedBy": [
@@ -713529,7 +713527,7 @@
       "source": "https://arxiv.org/abs/2612.42808v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42808.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "How predictable is self-reported personality from observable behavior without explicitly asking people to evaluate their own traits? We introduce CampusTraits-2K, a multimodal dataset of 2,140 participants, predominantly undergraduates. Each participant completes three tasks -- Trait-Contrasting Video Viewing (Module 1), Open-Ended Self-Reflection (Module 2), and Ambiguous Image Interpretation (Module 3) -- using shared stimuli or prompts that enable within-cohort comparisons. The dataset links over 900 hours of webcam recordings, including 21,400 spoken responses, to Big Five Inventory-2 self-reports covering five domains and 15 facets. Our participant-disjoint benchmark uses over 700 hours of active recordings and compares unimodal and multimodal representations and fusion architectures. Across the two spoken tasks, transcripts are the strongest unimodal input, and adding audio to text and video gives the largest gain for Extraversion. Video-viewing reactions are weakly predictive. Across eight methods, Self-Reflection is more predictive on average, Image Interpretation better predicts Openness in seven methods, and combining both tasks improves mean correlation over either alone. Symmetric Multimodal Cross-Attention achieves a mean Pearson correlation of 0.298 across the five domains; retrospective trait-wise oracle selection on the test set yields 0.352. These results highlight elicitation design in computational personality assessment. We plan to release facial features and code at https://github.com/MSA-LMC/CampusTraits-2K.",
       "matchedBy": [
@@ -717835,7 +717833,7 @@
       "source": "https://arxiv.org/abs/2612.42611v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42611.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Does knowing solution always lead to better supervision for reasoning models? On-policy self-distillation (OPSD) uses a solution-conditioned copy of the model to provide dense supervision on student-generated trajectories. However, preferences formed with solution maybe not appropriate at every reasoning state, particularly when model is still exploring competing continuations. Our experiments show that uniformly applying such supervision can degrade performance in thinking mode. Our analysis further reveals that solution conditioning frequently changes unprivileged self-teacher's leading candidate at high-entropy fork states, whereas the leading candidate is usually preserved at low-entropy lock states. These observations motivate adapting supervision source to the uncertainty of current reasoning state. We therefore propose Fork-Sensitive On-Policy Self-Distillation (FS-OPSD), which separates the decision of when to use privileged supervision from how to shape supervision targets. Our method consists of two components: (1) Source selection is proposed to mitigate exploration inhibition by selectively applying unprivileged self-teacher at forks and privileged self-teacher at locks. (2) Target reshaping is proposed to balance weights of selected source, ensuring supervision targets are appropriately distributed. Evaluation across five thinking models and three mathematical reasoning benchmarks shows gains in averaged avg@16 up to 8.26% over vanilla OPSD and up to 2.36% over corresponding base models.",
       "matchedBy": [
@@ -720065,7 +720063,7 @@
       "source": "https://arxiv.org/abs/2612.42157v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42157.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "Generative search increasingly shapes online visibility by deciding not only which sources are retrieved and ranked, but also which of them are ultimately selected and presented in generated responses. We study this problem in creator search, where prior attention is accumulated at the creator level while relevance varies across queries. This creates a visibility challenge: highly prominent creators may also be highly relevant, so exposure cannot be controlled by treating prominence itself as undesirable. We introduce Exposure-Aware Ranking (EAR), a pairwise learning framework that incorporates prior attention relative to query-specific ranking prominence while preserving relevance as the primary ranking signal. We then study how the resulting visibility patterns propagate through downstream generation. Our findings show that ranking-stage exposure can be controlled without necessarily sacrificing relevance, but generation remains an independent visibility-allocation stage that can reshape upstream effects. Creator visibility in generative search should therefore be evaluated across the full ranking--generation pipeline rather than from ranking alone.",
       "matchedBy": [
@@ -720143,7 +720141,7 @@
       "source": "https://arxiv.org/abs/2612.41918v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.41918.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "In prefill-decode disaggregated LLM serving, decode-side KV memory limits batch size and throughput, particularly for agentic workloads. During the prefill-to-decode handoff, this capacity is wasted both before and after allocation. Before allocation, first-in-first-out (FIFO) admission blocks subsequent requests whenever the queue head exceeds available memory, leaving free blocks idle. After allocation, early reservations occupy decode blocks throughout prefill and KV transfer without supporting token generation. Therefore, we present MemStretch, a disaggregated serving system that minimizes non-decoding memory loss across three coordinated handoff decisions. ReadyFirst uses readiness-aware backfilling to prioritize requests ready to decode while protecting skipped requests from repeated bypassing. To reduce pre-decode occupancy, FlexPush defers allocation based on prefill progress while preserving opportunities to overlap KV delivery with computation. Under asymmetric parallelism, RailGather distributes KV traffic across decode-side network interfaces and overlaps RDMA KV transfer with NVLink gathering through bounded relay buffers. We implement MemStretch in vLLM. On production and public traces across four models, MemStretch reduces wasted decode KV capacity by 69% on average relative to vLLM-Push. This reclaimed capacity increases average request throughput by 29.2% and reduces mean TTFT by 30.8%.",
       "matchedBy": [
@@ -724571,7 +724569,7 @@
       "source": "https://arxiv.org/abs/2612.42824v1",
       "code": "",
       "project": "",
-      "thumbnail": "",
+      "thumbnail": "./thumbs/2612.42824.jpg",
       "firstSeenAt": "2026-12-29T04:38:51.671Z",
       "summary": "We present X2V, a method for recovering deformable respiratory motion from a single intraoperative X-ray in previously unseen patients, without per-patient models or optimization. Existing single-view methods are either patient-specific or, when trained across patients, constrain motion with a linear subspace or direct regression. X2V constrains the deformation to a respiratory motion manifold learned from population inspiration-expiration CT and parameterized in the space of stationary velocity fields, whose exponential yields smooth, invertible deformations. At inference, a lightweight encoder maps the input X-ray onto the learned motion manifold in a single forward pass, without the target volume or test-time optimization. Under leave-one-case-out evaluation on the DIR-Lab COPD cohort, X2V reduces 3D landmark error from 16.25 to 11.12 mm with one projection as input, improving on the four-view LiftReg baseline by 22% while producing fold-free deformations, where LiftReg folds on every case. The same manifold, reused unchanged, transfers to a second cohort with a different acquisition protocol, where X2V again improves on four-view LiftReg (4.70 vs 6.23 mm). These gains are driven by the learned population motion prior, which carries over to unseen patients without any patient-specific training.",
       "matchedBy": [
